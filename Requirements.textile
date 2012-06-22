@@ -1,0 +1,6 @@
+Requirements
+1. Rooted android phone
+2. A terminal emulator installed on phone
+3. Busybox
+4. A working CWM based recovery installed
+5. Some patience
