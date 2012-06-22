@@ -1,0 +1,56 @@
+v1.0
+       Initial release.
+v1.1
+       Bug Fix: incorrect implementation of help command.
+v1.2
+       Bug Fix: changed script permissions from 777 to 755
+       Improvement: changed elapsed display of seconds only to minutes & seconds.
+v1.3
+       Bug Fix: error if /sbin/sh is not present (Reported by kamil004. Thanks!)
+v2.0
+       Fixed: various bugs and re-organized script.
+       Added: timezone modifier.
+       Improved: usage instructions screen.
+       Added: su detection.
+v2.1
+       Bug Fix: .android_secure partition not being backed-up correctly. (Reported by Kamil004. Thanks!)
+v2.2
+       Bug Fix: size calculation of .android_secure partition. (Reported by Kamil004. Thanks!)
+v2.3
+       Improvement: size calculation in .android_secure partition.
+v3.0
+       Bug Fix: unknown uid 0 (incorrect detection of root).
+       Added: sd-ext backup.
+       Added: battery level check.
+       Added: SD card check.
+       Improved: .android_secure backup.
+       Fixed: various bugs and re-organized script.
+v3.1
+       Bug Fix: SD card not found error on some devices. (Reported by tRippinthehead, x_one, varader0zs & hgoldner. Thanks!)
+       Re-organization of script and removal of bloat code.
+v3.2
+       Bug Fix: Incorrect detection of root.
+       Added: New logging mechanism.
+v3.3
+       Bug Fix: Incorrect sdcard mounting.
+       Bug Fix: Various fixes for busybox conflicts.
+       Improvement: Logging mechanism.
+v3.4
+       Bug Fix: Empty md5sum.
+       Bug Fix: Size calculation of sdcard.
+       Bug Fix: Script exiting before sd-ext and .android_secure partitions backed-up.
+v3.5
+       Bug Fix: Busyboxed 'which' command.
+       Removed some log lines for cleaning-up.
+v3.6
+       Removed: mount format detection bloat due to non-busyboxed version.
+v3.7
+       Busyboxed "cat" commands.
+       Added: Battery level detection for Xperia X10.
+       Re-positioned root detection.
+v4.0
+       Added: LED and vibrate notification on backup completion.
+       Bug Fix: Minor bug in "tar" detection.
+       Bug Fix: Cannot create log file. (Reported by papayayoghurt. Thanks!)
+v4.1
+       Bug Fix: Corrected size checking of .android_secure partition.
