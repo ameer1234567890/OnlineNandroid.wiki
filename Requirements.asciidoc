@@ -1,5 +1,0 @@
-1. Rooted android phone
-2. A terminal emulator installed on phone
-3. Busybox v1.20+
-4. A working CWM based recovery installed
-5. Some patience
