@@ -2,4 +2,4 @@ Welcome to the Online Nandroid wiki!
 * [[Requirements]]
 * [[Installation]]
 * [[Usage]]
-* [[PartitionLayoutFiles]]
+* [[Partition Layout Files]]
