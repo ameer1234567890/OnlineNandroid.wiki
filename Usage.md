@@ -47,7 +47,7 @@ onandroid --utc
 
 ### Backup Modes:
 ###### Good old backup mode (default).
-Example:
+* Example:
 ```shell
 onandroid -o
 OR
@@ -58,7 +58,7 @@ onandroid --old
 <br />
 
 ##### Split backup mode (CWM6+ only).
-Example:
+* Example:
 ```shell
 onandroid -l
 OR
@@ -69,7 +69,7 @@ onandroid --split
 <br />
 
 ##### CWM6 style incremental / dedupe backup mode.
-Example:
+* Example:
 ```shell
 onandroid -i
 OR
@@ -79,7 +79,7 @@ onandroid --incremental
 <br />
 
 ##### Garbage collect. For incremental backups (used for cleanup after deleting incremental backups).
-Example:
+* Example:
 ```shell
 onandroid -gc
 OR
@@ -89,7 +89,7 @@ onandroid --garbagecollect
 <br />
 
 ##### Advanced / Selective backup mode. For backing up only specific partitions.
-Example:
+* Example:
 ```shell
 onandroid -a PARTITIONS
 OR
