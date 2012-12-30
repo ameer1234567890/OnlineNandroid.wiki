@@ -34,6 +34,7 @@ onandroid -p
 OR
 onandroid --phone
 ```
+
 * Example: Use UTC (default) for backup file name
 ```shell
 onandroid -u
