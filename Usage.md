@@ -47,7 +47,7 @@ onandroid --utc
 <br />
 
 ### Backup Modes:
-###### Good old backup mode (default).
+##### Good old backup mode (default).
 * Example:
 ```shell
 onandroid -o
