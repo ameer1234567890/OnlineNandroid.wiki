@@ -147,4 +147,8 @@
   </tr>
 </table>
 
-* **EMMC Based devices** - Online Nandroid Officially Supports the below EMMC based devices. These devices require a patch file to be installed, in order for boot and recovery partitions to be detected properly. 
+<br />
+
+* **EMMC Based devices** - Online Nandroid Officially Supports the below EMMC based devices. These devices require a patch file to be installed, in order for boot and recovery partitions to be detected properly.
+* [List](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/codenames)  | [raw](https://raw.github.com/ameer1234567890/OnlineNandroid/master/part_layouts/codenames)
+* For Developers: The raw format list can be used as a reference for patch files. Patch files in raw format in github repository are in the form: `https://raw.github.com/ameer1234567890/OnlineNandroid/master/part_layouts/raw/partlayout4nandriod.codename`, where codename is the codename for the specific device.
