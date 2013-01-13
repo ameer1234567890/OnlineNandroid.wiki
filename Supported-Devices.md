@@ -1,4 +1,5 @@
-* Online Nandroid Officially Supports the below MTD based devices. These devices do not require any patch file to be installed.
+* **MTD Based Devices** - Online Nandroid Officially Supports the below MTD based devices. These devices do not require any patch file to be installed.
+
 <table>
   <tr>
     <th>Device</th><th>codename</th><th>Remarks</th>
@@ -145,3 +146,5 @@
     <td>Commtiva Z71</td><td>z71</td><td>&nbsp;</td>
   </tr>
 </table>
+
+* **EMMC Based devices** - Online Nandroid Officially Supports the below EMMC based devices. These devices require a patch file to be installed, in order for boot and recovery partitions to be detected properly. 
