@@ -22,7 +22,7 @@ onandroid -c NAME
 OR
 onandroid --custom NAME
 ```
-* Please be careful not to include characters not allowed in filenames.
+* Please be careful not to include characters not allowed in filenames. Spaces are not allowed.
 
 <br />
 <br />
