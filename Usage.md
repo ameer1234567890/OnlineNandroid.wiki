@@ -99,7 +99,6 @@ onandroid --advanced PARTITIONS
 * Partition letters / names can be found by typing ``onandroid -ah``
 
 <br />
-<br />
 
 ##### TWRP backup mode.
 * Example:
@@ -121,7 +120,6 @@ OR
 onandroid --twrp --md5-disable
 ```
 
-<br />
 <br />
 
 ##### update.zip Generation
