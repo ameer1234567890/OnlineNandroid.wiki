@@ -98,7 +98,7 @@
   <tr><td>Fuhu Nabi 2</td><td>mt799</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.mt799.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy Note II LTE</td><td>n7105</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.n7105.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy R GT-I9103</td><td>n1</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.n1.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
-  <tr><td>Google Nexus 4</td><td>mako</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.mako.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Google Nexus 4</td><td>occam</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.occam.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>HTC Desire C</td><td>golfu</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.golfu.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy Note II (Verizon)</td><td>i605</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.i605.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Motorola DROID X / Motorola MILESTONE X</td><td>shadow</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.shadow.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
@@ -129,7 +129,7 @@
   <tr><td>HTC Rezound</td><td>vigor</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.vigor.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy Ace GT-S5839i</td><td>s5839i</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.s5839i.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy Tab 10.1 SGH-T859 (T-Mobile)</td><td>p4tmo</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.p4tmo.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
-  <tr><td>Motorola Defy+</td><td>umts_jordan</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.umts_jordan.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Motorola Defy+ MB526</td><td>umts_jordan</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.umts_jordan.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>HTC Evo 4G LTE (Sprint)</td><td>jewel</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.jewel.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy Note 10.1 GT-N8000</td><td>p4noterf</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.p4noterf.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy Note 10.1 GT-N8013</td><td>n8013</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.n8013.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
