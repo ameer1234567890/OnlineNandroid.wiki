@@ -240,4 +240,34 @@
   <tr><td>Geeksphone One</td><td>one</td><td>&nbsp;</td></tr>
   <tr><td>Motorola MB501 CLIQ XT/Quench</td><td>zeppelin</td><td>&nbsp;</td></tr>
   <tr><td>Commtiva Z71</td><td>z71</td><td>&nbsp;</td></tr>
+  <tr><td>WonderMedia WM8850-E18E</td><td>wmid</td><td>&nbsp;</td></tr>
+  <tr><td>HTC Evo 4G PC36100 (Sprint)</td><td>supersonic</td><td>&nbsp;</td></tr>
+  <tr><td>HTC G1 (T-Mobile)</td><td>dream</td><td>&nbsp;</td></tr>
+  <tr><td>HTC Wildfire S</td><td>marvel</td><td>&nbsp;</td></tr>
+  <tr><td>Motorola DEXT MB220</td><td>morr</td><td>&nbsp;</td></tr>
+  <tr><td>ZTE Avail Z990G</td><td>roamer</td><td>&nbsp;</td></tr>
+  <tr><td>Google Nexus S 4G D720</td><td>sojus</td><td>&nbsp;</td></tr>
+  <tr><td>Dell Streak</td><td>streak</td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy S 4G SGH-T959V</td><td>t959v</td><td>&nbsp;</td></tr>
+  <tr><td>HTC HD mini</td><td>photon</td><td>&nbsp;</td></tr>
+  <tr><td>Huawei Activa 4G M920</td><td>hwm920</td><td>&nbsp;</td></tr>
+  <tr><td>Motorola DROID</td><td>sholes</td><td>&nbsp;</td></tr>
+  <tr><td>LG Optimus V VM670</td><td>thunderc</td><td>&nbsp;</td></tr>
+  <tr><td>Motorola CITRUS WX445 (Verizon)</td><td>cdma_ciena</td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Captivate (MTD) GT-I9000B</td><td>i9000b</td><td>&nbsp;</td></tr>
+  <tr><td>Huawei Ascend M860</td><td>m860</td><td>&nbsp;</td></tr>
+  <tr><td>Google Nexus S GT-I9020T</td><td>soju</td><td>&nbsp;</td></tr>
+  <tr><td>Google Nexus S GT-I9023</td><td>i9023</td><td>&nbsp;</td></tr>
+  <tr><td>Huawei Ascend P1 U9200</td><td>u9200</td><td>&nbsp;</td></tr>
+  <tr><td>HTC Explorer</td><td>pico</td><td>&nbsp;</td></tr>
+  <tr><td>LG Optimus Me P350</td><td>pecan</td><td>&nbsp;</td></tr>
+  <tr><td>Huawei Ascend G300</td><td>u8815</td><td>&nbsp;</td></tr>
+  <tr><td>Huawei U8160</td><td>u8160</td><td>&nbsp;</td></tr>
+  <tr><td>Huawei Mercury M886</td><td>hwm886</td><td>&nbsp;</td></tr>
+  <tr><td>Motorola FIRE XT XT531</td><td>xt531</td><td>&nbsp;</td></tr>
+  <tr><td>ZTE Skate</td><td>skate</td><td>&nbsp;</td></tr>
+  <tr><td>Pantech Crossover P8000</td><td>moon</td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy Epic 4G SPH-D700</td><td>d700</td><td>&nbsp;</td></tr>
+  <tr><td>Huawei Fusion 2 U8865</td><td>hwu8665</td><td>&nbsp;</td></tr>
+  <tr><td>LG Optimus GT540</td><td>swift</td><td>&nbsp;</td></tr>
 </table>
