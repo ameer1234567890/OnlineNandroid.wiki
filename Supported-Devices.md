@@ -181,6 +181,10 @@
   <tr><td>Samsung Infuse 4G SGH-I997R (Rogers)</td><td>i997r</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.i997r.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy S III 4G</td><td>i9305t</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.i9305t.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy Tab 2 10.1 (Wifi) GT-P5113</td><td>p5113</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.p5113.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy S III mini GT-I8190</td><td>golden</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.golden.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Sony Xperia Go ST27</td><td>lotus</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.lotus.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Amazon Kindle Fire</td><td>otter</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.otter.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>LG Optimus 4X HD P880</td><td>x3</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.x3.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
 </table>
 
 <br />
