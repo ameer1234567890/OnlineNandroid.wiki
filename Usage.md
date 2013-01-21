@@ -109,9 +109,9 @@ onandroid --twrp
 ```
 * By default, TWRP backup mode creates compressed backups. If uncompressed backups are required, use it like this:
 ```shell
-onandroid -w -ce
+onandroid -w -cd
 OR
-onandroid --twrp --compression-enable
+onandroid --twrp --compression-disable
 ```
 * By default, TWRP backup mode generates md5sum. If md5sums are not required, use it like this:
 ```shell
