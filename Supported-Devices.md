@@ -185,6 +185,7 @@
   <tr><td>Sony Xperia Go ST27</td><td>lotus</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.lotus.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Amazon Kindle Fire</td><td>otter</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.otter.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>LG Optimus 4X HD P880</td><td>x3</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.x3.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy S II (M) (Bell Mobility)</td><td>i9100m</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.i9100m.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
 </table>
 
 <br />
