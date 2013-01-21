@@ -30,7 +30,6 @@
   -s, --storage MEDIA           specify an alternate storage media to backup
   -e, --sd-ext-path PATH        specify path to sd-ext partition
   -r, --replace                 replace backup with same name
-  -z, --update-zip              create update.zip from backup
 ```
 
 <br />
@@ -193,8 +192,6 @@ onandroid --yaffs-override
 72 : md5sum not found in path
 73 : tar not found in path
 74 : dd not found in path
-75 : zip not found in path
-76 : update-binary not found in path
 80 : Could not change to backup path
 81 : Cannot create backup directory
 82 : Cannot delete backup directory
@@ -203,5 +200,4 @@ onandroid --yaffs-override
 85 : Cannot write to blobs directory
 86 : Not enough disk space
 87 : Could not change to backup directory
-88 : update.zip was not created
 ```
