@@ -186,6 +186,12 @@
   <tr><td>Amazon Kindle Fire</td><td>otter</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.otter.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>LG Optimus 4X HD P880</td><td>x3</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.x3.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy S II (M) (Bell Mobility)</td><td>i9100m</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.i9100m.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>HTC Incredible S</td><td>vivo</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.vivo.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Lenovo A2107A-H</td><td>a2107a</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.a2107a.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy S Advance GT-I9070</td><td>i9070</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.i9070.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy S Aviator SCH-R930</td><td>r930</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.r930.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Motorola DROID RAZR HD XT926</td><td>vanquish</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.vanquish.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Motorola DROID PRO XT610</td><td>venus2</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.venus2.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
 </table>
 
 <br />
