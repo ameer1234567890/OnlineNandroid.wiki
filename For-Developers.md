@@ -1,4 +1,4 @@
-### Update Functions:
+### Update Functions &amp; Patch File URLs:
 * Update Check URL: `https://raw.github.com/ameer1234567890/OnlineNandroid/master/version`
 * Download URL: `https://raw.github.com/ameer1234567890/OnlineNandroid/master/onandroid`
 * Changelog URL: `https://raw.github.com/ameer1234567890/OnlineNandroid/master/changelog`
