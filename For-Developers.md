@@ -1,8 +1,9 @@
 ### Update Functions:
-* Update Check URL: https://raw.github.com/ameer1234567890/OnlineNandroid/master/version
-* Download URL: https://raw.github.com/ameer1234567890/OnlineNandroid/master/onandroid
-* Changelog URL: https://raw.github.com/ameer1234567890/OnlineNandroid/master/changelog
-* Partition Layout File List URL: https://raw.github.com/ameer1234567890/OnlineNandroid/master/part_layouts/codenames
+* Update Check URL: `https://raw.github.com/ameer1234567890/OnlineNandroid/master/version`
+* Download URL: `https://raw.github.com/ameer1234567890/OnlineNandroid/master/onandroid`
+* Changelog URL: `https://raw.github.com/ameer1234567890/OnlineNandroid/master/changelog`
+* Partition Layout File List URL: `https://raw.github.com/ameer1234567890/OnlineNandroid/master/part_layouts/codenames`
+* Patch files in raw format: `https://raw.github.com/ameer1234567890/OnlineNandroid/master/part_layouts/raw/partlayout4nandriod.codename`, where codename is the codename for the specific device.
 
 <br />
 <br />
