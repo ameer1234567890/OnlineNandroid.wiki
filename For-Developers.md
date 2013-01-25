@@ -4,6 +4,7 @@
 * Changelog URL: `https://raw.github.com/ameer1234567890/OnlineNandroid/master/changelog`
 * Partition Layout File List URL: `https://raw.github.com/ameer1234567890/OnlineNandroid/master/part_layouts/codenames`
 * Patch files in raw format: `https://raw.github.com/ameer1234567890/OnlineNandroid/master/part_layouts/raw/partlayout4nandriod.codename`, where codename is the codename for the specific device.
+* Patch files in flashable zip format: `https://raw.github.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.codename.zip`, where codename is the codename for the specific device.
 
 <br />
 <br />
