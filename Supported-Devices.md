@@ -2,6 +2,7 @@
 
   * **WARNING: Do not flash a zip file which is not for your device. If you are unsure, ask me [here](https://github.com/ameer1234567890/OnlineNandroid/issues/2)**
   * For Developers: The raw format list can be used as a reference for patch files. Patch files in raw format in github repository are in the form: `https://raw.github.com/ameer1234567890/OnlineNandroid/master/part_layouts/raw/partlayout4nandriod.codename`, where codename is the codename for the specific device.
+  * An alternative list which is filterable, can be found [here](http://ameer1234567890.tk/on/).
 
 <table>
   <tr><th>Device</th><th>codename</th><th>Download</th><th>Remarks</th></tr>
