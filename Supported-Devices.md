@@ -193,6 +193,10 @@
   <tr><td>Samsung Galaxy S Aviator SCH-R930</td><td>r930</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.r930.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Motorola DROID RAZR HD XT926</td><td>vanquish</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.vanquish.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Motorola DROID PRO XT610</td><td>venus2</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.venus2.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>HTC Desire X</td><td>protou</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.protou.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>HTC MyTouch 4G Slide</td><td>doubleshot</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.doubleshot.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy Tab 2 7.0 GT-P3113</td><td>espressowifiue</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.espressowifiue.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Motorola ATRIX HD MB886 (AT&T)</td><td>mb886</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.mb886.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
 </table>
 
 <br />
