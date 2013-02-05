@@ -197,6 +197,9 @@
   <tr><td>HTC MyTouch 4G Slide</td><td>doubleshot</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.doubleshot.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy Tab 2 7.0 GT-P3113</td><td>espressowifiue</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.espressowifiue.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Motorola ATRIX HD MB886 (AT&T)</td><td>mb886</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.mb886.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Advan Vandroid S5</td><td>s5</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.s5.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Acer Iconia Tab A100</td><td>a100</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.a100.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy Tab 2 Wifi (GT-P5110)</td><td>p5110</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.p5110.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
 </table>
 
 <br />
