@@ -200,6 +200,15 @@
   <tr><td>Advan Vandroid S5</td><td>s5</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.s5.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Acer Iconia Tab A100</td><td>a100</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.a100.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy Tab 2 Wifi (GT-P5110)</td><td>p5110</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.p5110.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Motorola Triumph WX435 (Virgin Mobile USA)</td><td>triumph</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.triumph.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>LG Optimus G LG-E970 (AT&T)</td><td>e970</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.e970.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Exhilerate SGH-I577 (AT&T)</td><td>i577</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.i577.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy S II LTE SGH-I727R (Rogers)</td><td>i727r</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.i727r.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Sony Xperia J ST26(i/a)</td><td>jlo</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.jlo.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Matsunichi Le Pan S</td><td>oracle</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.oracle.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>ZTE Grand X V970</td><td>p175a20</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.p175a20.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>HTC Sensation XL</td><td>runnymede</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.runnymede.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Sony Xperia Tipo ST21(a/i)</td><td>tapioca</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.tapioca.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
 </table>
 
 <br />
