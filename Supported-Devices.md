@@ -49,7 +49,7 @@
   <tr><td>Samsung Galaxy Tab 2</td><td>p5100</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.p5100.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>LG Optimus 2X</td><td>p990</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.p990.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>LG Lucid 4G</td><td>cayman</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.cayman.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
-  <tr><td>ZTE Warp</td><td>warp</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.warp.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>ZTE Warp</td><td>arthur</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.arthur.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Motorola RAZR XT912 (CDMA)</td><td>cdma_spyder</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.cdma_spyder.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Motorola RAZR XT910 (UMTS)</td><td>umts_spyder</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.umts_spyder.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy Note II (International)</td><td>n7100</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.n7100.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
