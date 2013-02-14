@@ -209,6 +209,12 @@
   <tr><td>ZTE Grand X V970</td><td>p175a20</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.p175a20.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>HTC Sensation XL</td><td>runnymede</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.runnymede.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Sony Xperia Tipo ST21(a/i)</td><td>tapioca</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.tapioca.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Tianji X720D</td><td>x720d</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.x720d.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy S Duos GT-S7562</td><td>kyleopen</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.kyleopen.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Google Nexus 7 3G</td><td>tilapia</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.tilapia.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Alps U920+</td><td>e1911</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.e1911.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Jiayu G3</td><td>g3</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.g3.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Sony Xperia Miro ST23(a/i)</td><td>mesona</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.mesona.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
 </table>
 
 <br />
