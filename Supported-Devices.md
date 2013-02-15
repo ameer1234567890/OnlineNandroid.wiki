@@ -300,4 +300,5 @@
   <tr><td>Samsung Galaxy Epic 4G SPH-D700</td><td>d700</td><td>&nbsp;</td></tr>
   <tr><td>Huawei Fusion 2 U8865</td><td>hwu8665</td><td>&nbsp;</td></tr>
   <tr><td>LG Optimus GT540</td><td>swift</td><td>&nbsp;</td></tr>
+  <tr><td>Motorola Defy Mini XT320</td><td>tinboost</td><td>&nbsp;</td></tr>
 </table>
