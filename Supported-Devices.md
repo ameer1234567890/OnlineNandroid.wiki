@@ -161,7 +161,7 @@
   <tr><td>HTC One V</td><td>primou</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.primou.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy Note II SCH-R950 (Sprint)</td><td>r950</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.r950.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Motorola RAZR i XT890</td><td>smi</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.smi.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
-  <tr><td>Motorola Xoom (Wifi)</td><td>wingray</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.tervigon.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Motorola Xoom (Wifi)</td><td>wingray</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.wingray.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Asus Transformer Prime TF700T</td><td>tf700t</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.tf700t.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy Note II (Rogers)</td><td>i317m</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.i317m.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>LG Optimus G LS970</td><td>geehrc</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.geehrc.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
