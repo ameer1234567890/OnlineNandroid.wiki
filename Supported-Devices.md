@@ -215,6 +215,9 @@
   <tr><td>Alps U920+</td><td>e1911</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.e1911.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Jiayu G3</td><td>g3</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.g3.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Sony Xperia Miro ST23(a/i)</td><td>mesona</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.mesona.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>ZTE Warp Sequent (Boost Mobile)</td><td>warp2</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.warp2.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy Rush SPH-M830</td><td>prevail2spr</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.prevail2spr.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Pantech Flex P8010 (AT&T)</td><td>oscar</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.oscar.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
 </table>
 
 <br />
