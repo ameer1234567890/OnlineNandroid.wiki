@@ -218,6 +218,10 @@
   <tr><td>ZTE Warp Sequent (Boost Mobile)</td><td>warp2</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.warp2.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy Rush SPH-M830</td><td>prevail2spr</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.prevail2spr.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Pantech Flex P8010 (AT&T)</td><td>oscar</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.oscar.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Motorola Droid Razr Maxx (Verizon)</td><td>spyder</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.spyder.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Motorola Droid 2 (Verizon)</td><td>droid2</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.droid2.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Amazon Kindle Fire HD</td><td>otter2</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.otter2.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>LG Optimus L7 P700</td><td>p700</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.p700.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
 </table>
 
 <br />
