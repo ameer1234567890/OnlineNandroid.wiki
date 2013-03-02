@@ -233,6 +233,7 @@
   <tr><td>Huawei Ascend P1 U9200</td><td>u9200</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.u9200.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Konka W990</td><td>w990</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.w990.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Micromax Canvas 2 A110</td><td>a110</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.a110.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy S Relay 4G SGH-T699 (T-Mobile)</td><td>apexqtmo</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.apexqtmo.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
 </table>
 
 <br />
