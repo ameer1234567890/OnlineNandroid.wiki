@@ -222,6 +222,17 @@
   <tr><td>Motorola Droid 2 (Verizon)</td><td>droid2</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.droid2.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Amazon Kindle Fire HD</td><td>otter2</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.otter2.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>LG Optimus L7 P700</td><td>p700</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.p700.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>ZTE Blade III</td><td>atlas40</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.atlas40.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Huawei MediaPad</td><td>mediapad</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.mediapad.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>LG Optimus 3D P920H (Brazilian Carrier - TIM)</td><td>p920h</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.p920h.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Motorola Admiral XT603</td><td>pax</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.pax.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy S II SCH-R760 (U.S. Cellular)</td><td>r760</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.r760.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Cynus T2</td><td>s9081</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.s9081.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>LG Optimus LTE SU640</td><td>su640</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.su640.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Tinji I9300</td><td>tinjii9300</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.tinjii9300.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Huawei Ascend P1 U9200</td><td>u9200</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.u9200.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Konka W990</td><td>w990</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.w990.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Micromax Canvas 2 A110</td><td>a110</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.a110.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
 </table>
 
 <br />
