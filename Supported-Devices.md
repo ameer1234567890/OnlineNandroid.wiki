@@ -163,7 +163,7 @@
   <tr><td>Motorola Razr i XT890</td><td>smi</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.smi.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Motorola Xoom (Wifi)</td><td>wingray</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.wingray.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Asus Transformer Prime TF700T</td><td>tf700t</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.tf700t.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
-  <tr><td>Samsung Galaxy Note II (Rogers)</td><td>i317m</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.i317m.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy Note II SGH-I317M (Rogers)</td><td>t0ltecan</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.i317m.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>LG Optimus G LS970</td><td>geehrc</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.geehrc.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Sony Xperia T LT30(at/p)</td><td>mint</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.mint.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Arnova 10C G3</td><td>mw07</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.mw07.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
