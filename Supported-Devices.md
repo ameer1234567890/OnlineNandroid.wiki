@@ -86,7 +86,7 @@
   <tr><td>Motorola Xoom (3G)</td><td>everest</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.everest.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Motorola Droid 2 Global</td><td>droid2we</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.droid2we.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Barnes & Noble Nook Tablet</td><td>acclaim</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.acclaim.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
-  <tr><td>Samsung Galaxy Reverb</td><td>reverb</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.reverb.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy Reverb SPH-M950 (Virgin Mobile)</td><td>iconvmu</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.iconvmu.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>LG Spectrum</td><td>vs920</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.vs920.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>LG Nitro HD</td><td>p930</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.p930.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy 5 GT-I5500</td><td>europa</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.europa.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
