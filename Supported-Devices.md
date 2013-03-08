@@ -46,7 +46,7 @@
   <tr><td>Asus Transformer Pad TF300T</td><td>tf300t</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.tf300t.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Rugby Smart SGH-I847</td><td>apache</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.apache.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy Gio</td><td>gio</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.gio.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
-  <tr><td>Samsung Galaxy Tab 2</td><td>p5100</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.p5100.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy Tab 2</td><td>espresso10rf</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.espresso10rf.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>LG Optimus 2X</td><td>p990</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.p990.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>LG Lucid 4G</td><td>cayman</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.cayman.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>ZTE Warp</td><td>arthur</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.arthur.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
