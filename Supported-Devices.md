@@ -97,7 +97,7 @@
   <tr><td>Motorola Droid 4 (XT894)</td><td>maserati</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.maserati.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>HTC ThunderBolt 4G</td><td>mecha</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.mecha.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Fuhu Nabi 2</td><td>mt799</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.mt799.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
-  <tr><td>Samsung Galaxy Note II LTE</td><td>n7105</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.n7105.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy Note II LTE</td><td>t0lte</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.t0lte.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy R GT-I9103</td><td>n1</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.n1.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Google Nexus 4</td><td>mako</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.mako.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>HTC Desire C</td><td>golfu</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.golfu.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
