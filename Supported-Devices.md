@@ -155,7 +155,7 @@
   <tr><td>Sony Xperia P LT22</td><td>nypon</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.nypon.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>LG Optimus 3D P920</td><td>p920</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.p920.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Sony Xperia Sola MT27</td><td>pepper</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.pepper.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
-  <tr><td>Google Nexus 10</td><td>mantaray</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.mantaray.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Google Nexus 10</td><td>manta</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.manta.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Acer Iconia A200</td><td>picasso_e</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.picasso_e.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Pantech Burst P9070 (AT&amp;T)</td><td>presto</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.presto.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>HTC One V</td><td>primou</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.primou.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
