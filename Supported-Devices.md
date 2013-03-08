@@ -234,6 +234,8 @@
   <tr><td>Konka W990</td><td>w990</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.w990.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Micromax Canvas 2 A110</td><td>a110</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.a110.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy S Relay 4G SGH-T699 (T-Mobile)</td><td>apexqtmo</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.apexqtmo.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Huawei Ascend Y201 Pro U8666E</td><td>u666e</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.u666e.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy S II SCH-R760X (CDMA Generic)</td><td>r760x</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.r760x.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
 </table>
 
 <br />
