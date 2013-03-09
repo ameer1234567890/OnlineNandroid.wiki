@@ -27,7 +27,7 @@
   <tr><td>Samsung Galaxy S GT-I9000</td><td>GT-I9000</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.GT-I9000.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>LG G2x (T-Mobile)</td><td>p999</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.p999.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy 3 GT-I5800</td><td>i5800</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.i5800.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
-  <tr><td>Samsung Galaxy SL GT-I9003</td><td>i9003</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.i9003.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy SL GT-I9003</td><td>GT-I9003</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.GT-I9003.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy Tab GT-P1000</td><td>p1000</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.p1000.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Alcatel One Touch Ultra 995</td><td>cocktail</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.cocktail.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>LG Optimus L3</td><td>e400</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.e400.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
