@@ -24,7 +24,7 @@
   <tr><td>Samsung Galaxy Y</td><td>s5360</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.s5360.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Google Nexus 7</td><td>grouper</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.grouper.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy Mini GT-S5570</td><td>tass</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.tass.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
-  <tr><td>Samsung Galaxy S GT-I9000</td><td>i9000</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.i9000.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy S GT-I9000</td><td>GT-I9000</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.GT-I9000.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>LG G2x (T-Mobile)</td><td>p999</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.p999.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy 3 GT-I5800</td><td>i5800</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.i5800.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy SL GT-I9003</td><td>i9003</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.i9003.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
@@ -270,8 +270,7 @@
   <tr><td>HTC Droid Eris</td><td>desirec</td><td>&nbsp;</td></tr>
   <tr><td>Samsung Epic 4G</td><td>epicmtd</td><td>&nbsp;</td></tr>
   <tr><td>Samsung Fascinate</td><td>fascinatemtd</td><td>&nbsp;</td></tr>
-  <tr><td>Samsung Galaxy S (B) I9000B</td><td>galaxysbmtd</td><td>&nbsp;</td></tr>
-  <tr><td>Samsung Galaxy S I9000</td><td>galaxysmtd</td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy S GT-I9000 / GT-I9000B</td><td>galaxysmtd</td><td>&nbsp;</td></tr>
   <tr><td>Samsung Showcase</td><td>showcasemtd</td><td>&nbsp;</td></tr>
   <tr><td>Samsung Vibrant SGH-T959</td><td>vibrantmtd</td><td>&nbsp;</td></tr>
   <tr><td>LG Optimus One P500</td><td>p500</td><td>&nbsp;</td></tr>
@@ -303,7 +302,7 @@
   <tr><td>Motorola Droid</td><td>sholes</td><td>&nbsp;</td></tr>
   <tr><td>LG Optimus V VM670</td><td>thunderc</td><td>&nbsp;</td></tr>
   <tr><td>Motorola Citrus WX445 (Verizon)</td><td>cdma_ciena</td><td>&nbsp;</td></tr>
-  <tr><td>Samsung Captivate (MTD) GT-I9000B</td><td>i9000b</td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Captivate (MTD) GT-I9000B</td><td>GT-I9000B</td><td>&nbsp;</td></tr>
   <tr><td>Huawei Ascend M860</td><td>m860</td><td>&nbsp;</td></tr>
   <tr><td>Google Nexus S GT-I9020T</td><td>soju</td><td>&nbsp;</td></tr>
   <tr><td>Google Nexus S GT-I9023</td><td>i9023</td><td>&nbsp;</td></tr>
