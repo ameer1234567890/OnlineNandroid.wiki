@@ -296,7 +296,7 @@
   <tr><td>ZTE Avail Z990G</td><td>roamer</td><td>&nbsp;</td></tr>
   <tr><td>Google Nexus S 4G D720</td><td>sojus</td><td>&nbsp;</td></tr>
   <tr><td>Dell Streak</td><td>streak</td><td>&nbsp;</td></tr>
-  <tr><td>Samsung Galaxy S 4G SGH-T959V</td><td>t959v</td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy S 4G SGH-T959V</td><td>SGH-T959V</td><td>&nbsp;</td></tr>
   <tr><td>HTC HD mini</td><td>photon</td><td>&nbsp;</td></tr>
   <tr><td>Huawei Activa 4G M920</td><td>hwm920</td><td>&nbsp;</td></tr>
   <tr><td>Motorola Droid</td><td>sholes</td><td>&nbsp;</td></tr>
@@ -305,7 +305,7 @@
   <tr><td>Samsung Captivate (MTD) GT-I9000B</td><td>GT-I9000B</td><td>&nbsp;</td></tr>
   <tr><td>Huawei Ascend M860</td><td>m860</td><td>&nbsp;</td></tr>
   <tr><td>Google Nexus S GT-I9020T</td><td>soju</td><td>&nbsp;</td></tr>
-  <tr><td>Google Nexus S GT-I9023</td><td>i9023</td><td>&nbsp;</td></tr>
+  <tr><td>Google Nexus S GT-I9023</td><td>GT-I9023</td><td>&nbsp;</td></tr>
   <tr><td>Huawei Ascend P1 U9200</td><td>u9200</td><td>&nbsp;</td></tr>
   <tr><td>HTC Explorer</td><td>pico</td><td>&nbsp;</td></tr>
   <tr><td>LG Optimus Me P350</td><td>pecan</td><td>&nbsp;</td></tr>
@@ -315,7 +315,7 @@
   <tr><td>Motorola Fire XT XT531</td><td>xt531</td><td>&nbsp;</td></tr>
   <tr><td>ZTE Skate</td><td>skate</td><td>&nbsp;</td></tr>
   <tr><td>Pantech Crossover P8000</td><td>moon</td><td>&nbsp;</td></tr>
-  <tr><td>Samsung Galaxy Epic 4G SPH-D700</td><td>d700</td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy Epic 4G SPH-D700</td><td>SPH-D700</td><td>&nbsp;</td></tr>
   <tr><td>Huawei Fusion 2 U8665</td><td>hwu8665</td><td>&nbsp;</td></tr>
   <tr><td>LG Optimus GT540</td><td>swift</td><td>&nbsp;</td></tr>
   <tr><td>Motorola Defy Mini XT320</td><td>tinboost</td><td>&nbsp;</td></tr>
