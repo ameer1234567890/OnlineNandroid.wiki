@@ -31,7 +31,7 @@
   <tr><td>Samsung Galaxy Tab GT-P1000</td><td>GT-P1000</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.GT-P1000.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Alcatel One Touch Ultra 995</td><td>cocktail</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.cocktail.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>LG Optimus L3</td><td>e400</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.e400.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
-  <tr><td>Samsung Galaxy Tab 10.1 3G P7500</td><td>p4</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.p4.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy Tab 10.1 3G GT-P7500</td><td>p4</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.p4.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>HTC myTouch 4G (T-Mobile)</td><td>glacier</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.glacier.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>LG Revolution & LG Esteem</td><td>bryce</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.bryce.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Lenovo A750</td><td>a750</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.a750.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
