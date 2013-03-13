@@ -234,6 +234,9 @@
   <tr><td>Samsung Galaxy S Relay 4G SGH-T699 (T-Mobile)</td><td>apexqtmo</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.apexqtmo.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Huawei Ascend Y201 Pro U8666E</td><td>u666e</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.u666e.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy S II SCH-R760X (CDMA Generic)</td><td>SCH-R760X</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.SCH-R760X.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Huawei Ascend G300 U8815</td><td>u8815</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.u8815.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy S III SPH-L710 (Cspire)</td><td>d2spi</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.d2spi.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Motorola Razr M XT907</td><td>scorpion_mini</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.scorpion_mini.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
 </table>
 
 <br />
