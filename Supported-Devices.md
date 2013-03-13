@@ -8,7 +8,7 @@
   <tr><th>Device</th><th>codename</th><th>Download</th><th>Remarks</th></tr>
   <tr><td>Samsung Galaxy S III (International) GT-I9300</td><td>m0</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.m0.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy S III SGH-T999 (T-Mobile)</td><td>d2tmo</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.d2tmo.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
-  <tr><td>Motorola Atrix 4G</td><td>olympus</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.olympus.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Motorola Atrix 4G MB855</td><td>olympus</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.olympus.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Acer Iconia A500 / A501</td><td>picasso</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.picasso.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Motorola Photon 4G MB855</td><td>sunfire</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.sunfire.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>LG Optimus Black</td><td>p970</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.p970.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
