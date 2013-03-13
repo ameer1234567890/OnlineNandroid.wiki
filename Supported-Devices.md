@@ -140,7 +140,7 @@
   <tr><td>LG Marquee</td><td>ls855</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.ls855.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>LG Optimus M+</td><td>ms695</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.ms695.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy Note 10.1 GT-N8010</td><td>p4notewifiww</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.p4notewifiww.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
-  <tr><td>Motorola Droid 3 (Verizon)</td><td>solana</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.solana.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Motorola Droid 3 XT862 (Verizon)</td><td>solana</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.solana.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>HTC Desire Z</td><td>vision</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.vision.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>HTC Droid DNA</td><td>dlx</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.dlx.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>HTC One V</td><td>primoc</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.primoc.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
