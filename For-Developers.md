@@ -19,7 +19,6 @@
   -u, --utc                     generate backup name with UTC time (default)
   -i, --incremental             CWM6 style incremental backup mode
   -a, --advanced PARTITIONS     advanced / selective backup mode
-  -w, --twrp                    TWRP backup mode
   -l, --split                   split backup mode (CWM 6+ only)
   -o, --old                     good old backup mode (default)
   -gc, --garbage-collect        run garbage collect mode
