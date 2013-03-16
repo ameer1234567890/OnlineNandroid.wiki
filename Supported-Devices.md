@@ -220,6 +220,7 @@
   <tr><td>Motorola Droid 2 (Verizon)</td><td>droid2</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.droid2.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Amazon Kindle Fire HD</td><td>otter2</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.otter2.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>LG Optimus L7 P700</td><td>p700</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.p700.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+<tr><td>Bauhn AMID-9743G</td><td>amid-9743g</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.amid-9743g.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>ZTE Blade III</td><td>atlas40</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.atlas40.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Huawei MediaPad</td><td>mediapad</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.mediapad.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>LG Optimus 3D P920H (Brazilian Carrier - TIM)</td><td>p920h</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.p920h.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
