@@ -242,6 +242,7 @@
   <tr><td>Samsung Galaxy S III SCH-R530C (Cricket)</td><td>d2cri</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.d2cri.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Pantech Sky Vega Racer IM-A770K</td><td>ef34k</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.ef34k.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>HTC EVO Design 4G</td><td>kingdom</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.kingdom.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy Mini 2 GT-S6500 / GT-S6500D</td><td>jena</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.jena.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
 </table>
 
 <br />
