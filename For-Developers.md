@@ -101,6 +101,8 @@ Usage: onandroid -a <partitions>
   o: preload (for Samsung devices)
   u: .cust_backup (for Huawei devices)
   f: flexrom (for Acer devices)
+  h: custpack (for Alcatel devices)
+  i: mobile_info (for Alcatel devices)
   p: boot (for HP Touchpad)
   i: (cp)uid (for Acer devices)
   a: android_secure
