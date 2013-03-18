@@ -199,9 +199,7 @@ onandroid --yaffs-override
 69 : Killed by exit/kill signal
 70 : mkyaffs2image not found in path
 71 : dedupe not found in path
-72 : md5sum not found in path
-73 : tar not found in path
-74 : dd not found in path
+75 : busybox not found in path
 80 : Could not change to backup path
 81 : Cannot create backup directory
 82 : Cannot delete backup directory
