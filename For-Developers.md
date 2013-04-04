@@ -211,3 +211,9 @@ onandroid --yaffs-override
 86 : Not enough disk space
 87 : Could not change to backup directory
 ```
+
+<br />
+<br />
+
+### PID:
+* Online Nandroid outputs the PID (Process ID) which it is running under, to the file `/data/local/tmp/onandroid.pid` at the beginning of each run. This can be used to explicitly kill the Online Nandroid process via java or shell.
