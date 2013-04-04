@@ -243,6 +243,14 @@
   <tr><td>Pantech Sky Vega Racer IM-A770K</td><td>ef34k</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.ef34k.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>HTC EVO Design 4G</td><td>kingdom</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.kingdom.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy Mini 2 GT-S6500 / GT-S6500D</td><td>jena</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.jena.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy S II GT-I9100T</td><td>GT-I9100T</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.GT-I9100T.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>LG Optimus L5 E610</td><td>e610</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.e610.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>LG Spirit 4G MS870 (MetroPCS)</td><td>l1m</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.l1m.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Huawei U8825D</td><td>u8825d</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.u8825d.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>HTC DROID Incredible 2</td><td>vivow</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.vivow.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Sony Xperia Z C6603</td><td>yuga</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.yuga.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>HTC DROID Incredible 4G LTE</td><td>fireball</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.fireball.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Medion LifeTab S9714</td><td>kai</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.kai.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
 </table>
 
 <br />
