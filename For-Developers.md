@@ -234,6 +234,7 @@ onandroid --busybox-path /system/xbin/busybox
 /system/xbin/busybox
 ```
 * Note: This text file should contain the full path, including the file name of busybox binary, and should not contain a line feed or carriage return or both. Also, it is recommended for app developers to overwrite this file (if it exists), upon each run of the app or backup process and remove the file upon exit of the app or backup process.
+* **Note: It is recommended to use the onandroid.busybox file instead of the command line option. The command line option is deprecated and will be removed in a future version.**
 
 <br />
 <br />
