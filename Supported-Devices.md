@@ -342,4 +342,15 @@
   <tr><td>LG Optimus GT540</td><td>swift</td><td>&nbsp;</td></tr>
   <tr><td>Motorola Defy Mini XT320</td><td>tinboost</td><td>&nbsp;</td></tr>
   <tr><td>HTC Dream and Magic</td><td>dream_sapphire</td><td>&nbsp;</td></tr>
+  <tr><td>LG Optimus S</td><td>ls670</td><td>&nbsp;</td></tr>
+  <tr><td>HTC Wildfire S CDMA</td><td>marvelc</td><td>&nbsp;</td></tr>
+  <tr><td>Micromax A57</td><td>a57</td><td>&nbsp;</td></tr>
+  <tr><td>Micromax A52</td><td>a52</td><td>&nbsp;</td></tr>
+  <tr><td>Micromax A54</td><td>a54</td><td>&nbsp;</td></tr>
+  <tr><td>Micromax A25</td><td>a25</td><td>&nbsp;</td></tr>
+  <tr><td>LG Optimus Q L55C</td><td>gelato</td><td>&nbsp;</td></tr>
+  <tr><td>LG Univa E510</td><td>univa</td><td>&nbsp;</td></tr>
+  <tr><td>HTC HD2</td><td>leo</td><td>&nbsp;</td></tr>
+  <tr><td>Alcatel Venture</td><td>venture</td><td>&nbsp;</td></tr>
+  <tr><td>Huawei Ideos U8150</td><td>u8150</td><td>&nbsp;</td></tr>
 </table>
