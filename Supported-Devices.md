@@ -251,6 +251,11 @@
   <tr><td>Sony Xperia Z C6603</td><td>yuga</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.yuga.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>HTC DROID Incredible 4G LTE</td><td>fireball</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.fireball.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Medion LifeTab S9714</td><td>kai</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.kai.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>LG Spectrum VS920 (Verizon)</td><td>vd920</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.vd920.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>HTC One S C2</td><td>villec2</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.villec2.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Motorola Photon Q 4G LTE XT897</td><td>asanti_c</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.asanti_c.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Exhibit II 4G SGH-T679 (T-Mobile)</td><td>ancora_tmo</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.ancora_tmo.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>HTC One</td><td>m7</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.m7.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
 </table>
 
 <br />
