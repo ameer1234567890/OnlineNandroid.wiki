@@ -256,6 +256,9 @@
   <tr><td>Motorola Photon Q 4G LTE XT897</td><td>asanti_c</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.asanti_c.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Exhibit II 4G SGH-T679 (T-Mobile)</td><td>ancora_tmo</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.ancora_tmo.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>HTC One</td><td>m7</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.m7.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy Grand GT-I9082</td><td>baffin</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.baffin.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Huawei Ideos X5 U8800 Pro</td><td>u8800pro</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.u8800pro.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Huawei Honor U8860</td><td>u8860</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.u8860.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
 </table>
 
 <br />
