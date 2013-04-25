@@ -259,6 +259,8 @@
   <tr><td>Samsung Galaxy Grand GT-I9082</td><td>baffin</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.baffin.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Huawei Ideos X5 U8800 Pro</td><td>u8800pro</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.u8800pro.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Huawei Honor U8860</td><td>u8860</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.u8860.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Sony Xperia TX LT29i</td><td>hayabusa</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.hayabusa.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>HTC One (Sprint)</td><td>m7wls</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.m7wls.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
 </table>
 
 <br />
