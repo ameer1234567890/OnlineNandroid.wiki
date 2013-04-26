@@ -261,6 +261,8 @@
   <tr><td>Huawei Honor U8860</td><td>u8860</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.u8860.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Sony Xperia TX LT29i</td><td>hayabusa</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.hayabusa.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>HTC One (Sprint)</td><td>m7wls</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.m7wls.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy Note 10.1 LTE GT-N8020</td><td>p4notelte</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.p4notelte.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Fujitsu Stylistic M532</td><td>mx532</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.mx532.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
 </table>
 
 <br />
