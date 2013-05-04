@@ -263,6 +263,9 @@
   <tr><td>HTC One (Sprint)</td><td>m7wls</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.m7wls.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy Note 10.1 LTE GT-N8020</td><td>p4notelte</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.p4notelte.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Fujitsu Stylistic M532</td><td>mx532</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.mx532.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Huawei Honor 2 U9508</td><td>u9508</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.u9508.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>ZTE Optik V55</td><td>v55</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.v55.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy S IV SPH-L720 (Sprint)</td><td>jfltespr</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.jfltespr.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
 </table>
 
 <br />
