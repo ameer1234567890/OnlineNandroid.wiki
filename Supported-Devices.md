@@ -268,6 +268,12 @@
   <tr><td>Samsung Galaxy S IV SPH-L720 (Sprint)</td><td>jfltespr</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.jfltespr.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy S IV GT-I9505</td><td>jflte</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.jflte.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>LG Optimus L5 Dual E615</td><td>m4ds</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.m4ds.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy S IV (Bell Mobility)</td><td>jfltecan</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.jfltecan.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy S IV (US Cellular)</td><td>jflteusc</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.jflteusc.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy S IV (T-Mobile)</td><td>jfltetmo</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.jfltetmo.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy S IV (AT&T)</td><td>jflteatt</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.jflteatt.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy S IV GT-I9500 (International)</td><td>ja3g</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.ja3g.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>LG Optimus L9 P760</td><td>p760</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.p760.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
 </table>
 
 <br />
