@@ -274,6 +274,7 @@
   <tr><td>Samsung Galaxy S IV (AT&T)</td><td>jflteatt</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.jflteatt.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy S IV GT-I9500 (International)</td><td>ja3g</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.ja3g.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>LG Optimus L9 P760</td><td>p760</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.p760.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Pantech Discover P9090 (AT&T)</td><td>magnus</td><td><a href="https://github.com/ameer1234567890/OnlineNanDroid/blob/master/part_layouts/zip/part_detect_tool.magnus.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
 </table>
 
 <br />
