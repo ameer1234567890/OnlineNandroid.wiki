@@ -3,7 +3,7 @@
 <table>
   <tr><th>Recovery</th><th>Detection</th><th>Supported</th><th>Remarks</th></tr>
   <tr><td>ClockWorkMod (CWM)</td><td>Y</td><td>Y</td><td>&nbsp;</td></tr>
-  <tr><td>TeamWin Recovery Project (TWRP)</td><td>Y</td><td>Y</td><td>support via TWRP backup mode</td></tr>
+  <tr><td>TeamWin Recovery Project (TWRP)</td><td>Y</td><td>Y</td><td>via TWRP backup mode</td></tr>
   <tr>PhilZ Touch Recovery<td></td><td>Y</td><td>Y</td><td>&nbsp;</td></tr>
   <tr>AmonRA<td></td><td>Y</td><td>N</td><td>&nbsp;</td></tr>
   <tr>4EXT<td></td><td>Y</td><td>Y</td><td>&nbsp;</td></tr>
