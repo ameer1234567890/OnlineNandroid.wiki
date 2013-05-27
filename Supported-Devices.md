@@ -277,6 +277,7 @@
   <tr><td>Pantech Discover P9090 (AT&T)</td><td>magnus</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.magnus.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Huawei Premia 4G M931 (MetroPCS)</td><td>m931</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.m931.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy Young GT-S6312</td><td>roy</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.roy.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy S IV SCH-I545 (Verizon)</td><td>jfltevzw</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.jfltevzw.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
 </table>
 
 <br />
