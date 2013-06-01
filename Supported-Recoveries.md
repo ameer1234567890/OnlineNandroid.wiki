@@ -4,7 +4,7 @@
   <tr><th>Recovery</th><th>Detected?</th><th>Supported?</th><th>Remarks</th></tr>
   <tr><td>ClockWorkMod (CWM)</td><td>Yes</td><td>Yes</td><td>&nbsp;</td></tr>
   <tr><td>TeamWin Recovery Project(TWRP)</td><td>Yes</td><td>Yes</td><td>support via TWRP backup mode</td></tr>
-  <tr><td>PhilZ Touch Recovery</td><td>Yes</td><td>Yes</td><td>CWM based</td></tr>
+  <tr><td>PhilZ Touch Recovery</td><td>Yes</td><td>Yes</td><td>CWM based and can restore CWM and TWRP backups</td></tr>
   <tr><td>AmonRA</td><td>Yes</td><td>Yes</td><td>AmonRA 3.x and above supports restoring CWM backups</td></tr>
   <tr><td>4EXT</td><td>Yes</td><td>Yes</td><td>CWM backups are fully compatible with 4EXT</td></tr>
   <tr><td>Safestrap</td><td>Yes</td><td>No</td><td>&nbsp;</td></tr>
