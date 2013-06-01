@@ -104,7 +104,6 @@ Usage: onandroid -a <partitions>
   h: custpack (for Alcatel devices)
   i: mobile_info (for Alcatel devices)
   p: boot (for HP Touchpad)
-  i: (cp)uid (for Acer devices)
   a: android_secure
   x: sd-ext
 ```
