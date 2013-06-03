@@ -279,6 +279,7 @@
   <tr><td>Samsung Galaxy Young GT-S6312</td><td>roy</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.roy.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy S IV SCH-I545 (Verizon)</td><td>jfltevzw</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.jfltevzw.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Blu Dash 4.0</td><td>q203</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.q203.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy Note 8.0 GT-N5110</td><td>konawifi</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.konawifi.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
 </table>
 
 <br />
