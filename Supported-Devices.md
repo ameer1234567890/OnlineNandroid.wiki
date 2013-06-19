@@ -286,6 +286,7 @@
   <tr><td>Sony Xperia Tablet Z (Wifi)</td><td>sgp311</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.sgp311.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>HTC One (AT&T)</td><td>m7att</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.m7att.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Xiaomi MI 2</td><td>aries</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.aries.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Huawei Ascend Y300</td><td>y300</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.y300.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
 </table>
 
 <br />
