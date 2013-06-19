@@ -260,7 +260,7 @@
   <tr><td>Huawei Ideos X5 U8800 Pro</td><td>u8800pro</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.u8800pro.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Huawei Honor U8860</td><td>u8860</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.u8860.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Sony Xperia TX LT29i</td><td>hayabusa</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hayabusa.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
-  <tr><td>HTC One (Sprint)</td><td>m7wls</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.m7wls.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>HTC One (Sprint)</td><td>m7spr</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.m7spr.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy Note 10.1 LTE GT-N8020</td><td>p4notelte</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.p4notelte.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Fujitsu Stylistic M532</td><td>mx532</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.mx532.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Huawei Honor 2 U9508</td><td>u9508</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.u9508.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
