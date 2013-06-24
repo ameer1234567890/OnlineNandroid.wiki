@@ -291,6 +291,7 @@
   <tr><td>HTC One (Unlocked)</td><td>m7ul</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.m7ul.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy S II HD LTE SGH-I757M</td><td>SGH-I757M</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.SGH-I757M.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Motorola Droid Xyboard 10.1 MZ617 (Verizon)</td><td>pasteur</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.pasteur.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Motorola Xoom (Verizon)</td><td>stingray</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.stingray.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
 </table>
 
 <br />
