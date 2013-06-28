@@ -288,11 +288,16 @@
   <tr><td>Xiaomi MI 2</td><td>aries</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.aries.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Huawei Ascend Y300</td><td>y300</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.y300.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>HTC One (T-Mobile)</td><td>m7tmo</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.m7tmo.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
-  <tr><td>HTC One (Unlocked)</td><td>m7ul</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.m7ul.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>HTC One (GSM/LTE)</td><td>m7ul</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.m7ul.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Galaxy S II HD LTE SGH-I757M</td><td>SGH-I757M</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.SGH-I757M.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Motorola Droid Xyboard 10.1 MZ617 (Verizon)</td><td>pasteur</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.pasteur.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Motorola Xoom (Verizon)</td><td>stingray</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.stingray.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Samsung Fascinate SCH-I500 (Verizon)</td><td>i500</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.i500.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>LG Optimus L9 LG-P769</td><td>u2_tmo_us</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.u2_tmo_us.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>HTC One SV (GSM)</td><td>k2u</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.k2u.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>HTC One SV (LTE)</td><td>k2ul</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.k2ul.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>HTC One (GSM)</td><td>m7u</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.m7u.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Crane A088</td><td>crane-a088</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.crane-a088.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
 </table>
 
 <br />
