@@ -298,6 +298,8 @@
   <tr><td>HTC One SV (LTE)</td><td>k2ul</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.k2ul.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>HTC One (GSM)</td><td>m7u</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.m7u.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
   <tr><td>Crane A088</td><td>crane-a088</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.crane-a088.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Samsung Galaxy S IV (Cricket)</td><td>jfltecri</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.jfltecri.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
+  <tr><td>Lenovo K860</td><td>stuttgart</td><td><a href="https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.stuttgart.zip?raw=true">Download</a></td><td>&nbsp;</td></tr>
 </table>
 
 <br />
