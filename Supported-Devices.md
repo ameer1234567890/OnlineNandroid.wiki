@@ -220,7 +220,7 @@
 | Motorola Droid 2 (Verizon) | droid2 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.droid2.zip?raw=true) | &nbsp; |
 | Amazon Kindle Fire HD | otter2 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.otter2.zip?raw=true) | &nbsp; |
 | LG Optimus L7 P700 | p700 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.p700.zip?raw=true) | &nbsp; |
-<tr><td>Bauhn AMID-9743G | amid-9743g | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.amid-9743g.zip?raw=true) | &nbsp; |
+| Bauhn AMID-9743G | amid-9743g | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.amid-9743g.zip?raw=true) | &nbsp; |
 | ZTE Blade III | atlas40 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.atlas40.zip?raw=true) | &nbsp; |
 | Huawei MediaPad | mediapad | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.mediapad.zip?raw=true) | &nbsp; |
 | LG Optimus 3D P920H (Brazilian Carrier - TIM) | p920h | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.p920h.zip?raw=true) | &nbsp; |
