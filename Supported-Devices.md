@@ -301,6 +301,7 @@
 | Samsung Galaxy S IV (Cricket) | jfltecri | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.jfltecri.zip?raw=true) | &nbsp; |
 | Lenovo K860 | stuttgart | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.stuttgart.zip?raw=true) | &nbsp; |
 | Barnes & Noble Nook HD+ | ovation | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ovation.zip?raw=true) | &nbsp; |
+| Huawei Ascend G600 U8950-1 | u8950-1 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.u8950-1.zip?raw=true) | &nbsp; |
 
 ---
 
