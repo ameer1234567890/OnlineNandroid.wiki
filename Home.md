@@ -14,4 +14,4 @@ This wiki is the main source of documentation for **users** as well as **develop
 
 ## Questions or need help?
 
-Check out our [[Contact me]] page for different ways of getting in touch.
+Check out [[Frequently Asked Questions|Frequently-Asked-Questions]] or [[Contact me]] page for different ways of getting in touch.
