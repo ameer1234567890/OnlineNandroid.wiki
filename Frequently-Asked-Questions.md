@@ -34,6 +34,5 @@ A: Seriously... I ask myself this question all the time.
 
 ----
 
-Q: How do I reward / donate to Online Nandroid or its developer?
-
+Q: How do I reward / donate to Online Nandroid or its developer?    
 A: Since I do Online Nandroid mostly in my free time and allow its usage for free, I really appreciate your intention to reward / donate me. However, Paypal (world's most preferred way to get paid), does not allow sending money to Maldives, my country, and there are no payment gateways in Maldives which allows the same, unless I pay them, ofcourse. Thus, I am left with pretty much no option. But you can buy me something from [my ebay wishlist](http://my.ebay.com/wishlist/?userid=ameer_david) or buy me an [ebay Gift Card](http://giftcard.ebay.com/). Yes, I do buy stuff on ebay. If you are generous enough to actually send me some more money, [[contact me|Contact-me]] and I can provide you my bank account details for a wire transfer.
