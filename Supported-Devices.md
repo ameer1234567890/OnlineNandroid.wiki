@@ -303,6 +303,7 @@
 | Barnes & Noble Nook HD+ | ovation | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ovation.zip?raw=true) | &nbsp; |
 | Huawei Ascend G600 U8950-1 | u8950-1 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.u8950-1.zip?raw=true) | &nbsp; |
 | Huawei Ascend Y201 U8666E-51 | u8666e-51 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.u8666e-51.zip?raw=true) | &nbsp; |
+| Asus PadFone 2 A68 | a68 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.a68.zip?raw=true) | &nbsp; |
 
 ---
 
