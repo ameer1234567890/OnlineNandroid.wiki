@@ -163,7 +163,7 @@ onandroid --notification-disable
 /mnt/sdcard/clockworkmod/.default_backup_format
 ```
 
-* In addition, Online Nandroid introduces its own file (**.advanced_backup_partitions**) for specifying backup partitions for advanced / selective backup. This file should be populated with the partition letters in the same way as doing an advanced / selective backup. The file should be in the below location. The sd card mount point may vary.
+* In addition, Online Nandroid introduces its own file (.advanced_backup_partitions) for specifying backup partitions for advanced / selective backup. This file should be populated with the partition letters in the same way as doing an advanced / selective backup. The file should be in the below location. The sd card mount point may vary.
 ```shell
 /mnt/sdcard/clockworkmod/.advanced_backup_partitions
 ```
