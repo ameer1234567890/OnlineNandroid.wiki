@@ -25,3 +25,7 @@ Online Nandroid uses a file named ``partlayout4nandroid`` for detection unmounta
 	* efs partition, named as "efs", if the device has one.
 	* internal sd card, named as "emmc", if the device has one.
 	* All other mounted / mountable partitions.
+
+----
+
+* Note: If you have created or wants to create a partition layout file for your preferred device, you are most welcome to contact me and I shall be happy to include it in Online Nandroid's repository and any other places where I provide partition layout files.
