@@ -10,8 +10,8 @@ This wiki is the main source of documentation for **users** as well as **develop
 | [[Requirements|Requirements]] | [[Documentation for Developers|For-Developers]] | [[Supported Devices|Supported-Devices]] | [[Code Names for Versions of Online Nandroid|Code-Names-for-Versions-of-Online-Nandroid]] |
 | [[Installation Instructions|Installation]] | [[Partition Layout Files|Partition-Layout-Files]] | [[Supported Recoveries|Supported-Recoveries]] | [[How To Gather Information About Partition Layouts|How-To-Gather-Information-About-Partition-Layouts]] |
 | [[Usage Instructions|Usage]] | [[How To Detect Partition Layouts|How-To-Detect-Partition-Layouts]] | [[Mirrors|Mirrors]] | [[Interesting Facts about Online Nandroid|Interesting-Facts-about-Online-Nandroid]] |
-| How to install Online Nandroid and basics of how to use it | Documentation for developers who wants to include Online Nandroid in their ROMs and tools | Devices and recoveries supported by Online Nandroid | Miscellaneous technical information and resources about Online Nandroid |
 |  | [[Localization|Localization]] |  |
+| How to install Online Nandroid and basics of how to use it | Documentation for developers who wants to include Online Nandroid in their ROMs and tools | Devices and recoveries supported by Online Nandroid | Miscellaneous technical information and resources about Online Nandroid |
 
 ## Questions or need help?
 
