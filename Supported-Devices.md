@@ -306,6 +306,11 @@
 | Asus PadFone 2 A68 | a68 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.a68.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S IV Active GT-I9295 | jactivelte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.jactivelte.zip?raw=true) | &nbsp; |
 | LG Optimus Sol E730 | victor | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.victor.zip?raw=true) | &nbsp; |
+| Huawei Ascend Mate MT1-U06 | hwmt1-u06 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hwmt1-u06.zip?raw=true) | &nbsp; |
+| Samsung Rugby Pro SGH-I547 | comancheatt | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.comancheatt.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Admire 2 SCH-R830C | goghcri | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.goghcri.zip?raw=true) | &nbsp; |
+| Google Nexus 7 Razr | flo | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.flo.zip?raw=true) | &nbsp; |
+| Samsung Galaxy S IV GT-9505G (Google Edition) | jgedlte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.jgedlte.zip?raw=true) | &nbsp; |
 
 ---
 
