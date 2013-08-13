@@ -311,6 +311,9 @@
 | Samsung Galaxy Admire 2 SCH-R830C | goghcri | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.goghcri.zip?raw=true) | &nbsp; |
 | Google Nexus 7 Razr | flo | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.flo.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S IV GT-9505G (Google Edition) | jgedlte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.jgedlte.zip?raw=true) | &nbsp; |
+| Oppo Find 5 X909 | find5 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.find5.zip?raw=true) | &nbsp; |
+| Motorola Electrify 2 XT881 (US Cellular) | cdma_yangtze | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.cdma_yangtze.zip?raw=true) | &nbsp; |
+| HTC Butterfly | dlxu | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.dlxu.zip?raw=true) | &nbsp; |
 
 ---
 
