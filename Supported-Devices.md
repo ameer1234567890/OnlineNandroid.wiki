@@ -314,6 +314,9 @@
 | Oppo Find 5 X909 | find5 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.find5.zip?raw=true) | &nbsp; |
 | Motorola Electrify 2 XT881 (US Cellular) | cdma_yangtze | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.cdma_yangtze.zip?raw=true) | &nbsp; |
 | HTC Butterfly | dlxu | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.dlxu.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Beam GT-I8530 | GT-I8530 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.GT-I8530.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Note 8.0 LTE GT-N5120 | konalte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.konalte.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Tab 3 8.0 SM-T310 | lt01wifi | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.lt01wifi.zip?raw=true) | &nbsp; |
 
 ---
 
