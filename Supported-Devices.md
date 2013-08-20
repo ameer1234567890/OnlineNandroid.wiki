@@ -317,6 +317,7 @@
 | Samsung Galaxy Beam GT-I8530 | GT-I8530 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.GT-I8530.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Note 8.0 LTE GT-N5120 | konalte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.konalte.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Tab 3 8.0 SM-T310 | lt01wifi | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.lt01wifi.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Fit GT-S5670 | beni | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.beni.zip?raw=true) | &nbsp; |
 
 ---
 
