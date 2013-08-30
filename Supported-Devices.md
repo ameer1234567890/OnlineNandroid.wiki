@@ -319,6 +319,8 @@
 | Samsung Galaxy Tab 3 8.0 SM-T310 | lt01wifi | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.lt01wifi.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Fit GT-S5670 | beni | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.beni.zip?raw=true) | &nbsp; |
 | Samsung Transform Ultra (Boost Mobile) | SPH-M930BST | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.SPH-M930BST.zip?raw=true) | &nbsp; |
+| Acer CloudMobile S500 | a9 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.a9.zip?raw=true) | &nbsp; |
+| Samsung Galaxy S IV Mini GT-I9195 | serranolte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.serranolte.zip?raw=true) | &nbsp; |
 
 ---
 
