@@ -323,6 +323,10 @@
 | Samsung Galaxy S IV Mini GT-I9195 | serranolte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.serranolte.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S II Plus GT-I9105P | s2vep | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.s2vep.zip?raw=true) | &nbsp; |
 | Innos D9 | msm8625_d9 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.msm8625_d9.zip?raw=true) | &nbsp; |
+| Konka V981 | COSMOSx2 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.COSMOSx2.zip?raw=true) | &nbsp; |
+| LG Optimus F3 LS720 | fx3 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.fx3.zip?raw=true) | &nbsp; |
+| Sony Xperia Z Ultra C6802 | C6802 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.C6802.zip?raw=true) | &nbsp; |
+| ZTE Engage LT (Cricket) | N8000 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.N8000.zip?raw=true) | &nbsp; |
 
 ---
 
