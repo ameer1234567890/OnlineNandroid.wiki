@@ -7,4 +7,5 @@
 | PhilZ Touch Recovery | Yes | Yes | CWM based and can restore CWM and TWRP backups |
 | AmonRA | Yes | Yes | AmonRA 3.x and above supports restoring CWM backups |
 | 4EXT | Yes | Yes | CWM backups are fully compatible with 4EXT |
+| Cannibal Open Touch Recovery | No | Yes | CWM backups are fully compatible with COT Recovery |
 | Safestrap | Yes | No | &nbsp; |
