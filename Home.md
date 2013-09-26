@@ -4,8 +4,8 @@ This wiki is the main source of documentation for **users** as well as **develop
 
 ## Quick navigation
 
-| For Users  | For Developers | Support | Miscellaneous |
-| ---------- | -------------- | ------- | --------------|
+| For Users      | For Developers | Support        | Miscellaneous  |
+| -------------- | -------------- | -------------- | -------------- |
 | [[/images/users.png]] | [[/images/tools.png]] | [[/images/help.png]] | [[/images/database.png]] |
 | [[Requirements|Requirements]] | [[Documentation for Developers|For-Developers]] | [[Supported Devices|Supported-Devices]] | [[Code Names for Versions of Online Nandroid|Code-Names-for-Versions-of-Online-Nandroid]] |
 | [[Installation Instructions|Installation]] | [[Partition Layout Files|Partition-Layout-Files]] | [[Supported Recoveries|Supported-Recoveries]] | [[How To Gather Information About Partition Layouts|How-To-Gather-Information-About-Partition-Layouts]] |
