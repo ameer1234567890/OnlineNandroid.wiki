@@ -7,4 +7,4 @@ Code names given are girl names used widely in the Maldives.
 Below is a list of code names and their ultimate version numbers.
 * Aisha - Version 7.5x
 * Liusha - Version 8.xx
-* Shifu - Currently in beta.
+* Shifu - Version 9.xx
