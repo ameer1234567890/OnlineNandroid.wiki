@@ -97,6 +97,7 @@ Usage: onandroid -a <partitions>
   r: recovery
   w: wimax (for Samsung devices)
   l: appslog (for HTC and Sony (Ericsson) devices)
+  g: kernel
   s: system
   d: data
   c: cache
