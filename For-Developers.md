@@ -109,6 +109,7 @@ Usage: onandroid -a <partitions>
   h: custpack (for Alcatel devices)
   i: mobile_info (for Alcatel devices)
   p: boot (for HP Touchpad)
+  n: boot (for Nook Color)
   a: android_secure
   x: sd-ext
 ```
