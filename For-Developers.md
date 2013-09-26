@@ -217,6 +217,7 @@ onandroid --yaffs-override
 85 : Cannot write to blobs directory
 86 : Not enough disk space
 87 : Could not change to backup directory
+88 : Another instance already running
 ```
 
 <br />
