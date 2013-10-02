@@ -330,6 +330,9 @@
 | Sony Xperia SP C5303 | C5303 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.C5303.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Ace GT-S5830M | cooperve | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.cooperve.zip?raw=true) | &nbsp; |
 | Samsung Exhibit SGH-T599V (Canada) | codinavid | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.codinavid.zip?raw=true) | &nbsp; |
+| Bmorn Tablet m2 TP714AQ | fiber-a31std7m1g | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.fiber-a31std7m1g.zip?raw=true) | &nbsp; |
+| LG G2 (Verizon) | VS980 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.VS980.zip?raw=true) | &nbsp; |
+| LG Optimus G2 F320K | g2 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.g2.zip?raw=true) | &nbsp; |
 
 ---
 
