@@ -396,7 +396,7 @@
 | Dell Streak | streak | &nbsp; |
 | Samsung Galaxy S 4G SGH-T959V | SGH-T959V | &nbsp; |
 | HTC HD mini | photon | &nbsp; |
-| Huawei Activa 4G M920 | hwm920 | &nbsp; |
+| Huawei Activa 4G M920 | m920 | &nbsp; |
 | Motorola Droid | sholes | &nbsp; |
 | LG Optimus V VM670 | thunderc | &nbsp; |
 | Motorola Citrus WX445 (Verizon) | cdma_ciena | &nbsp; |
@@ -409,7 +409,7 @@
 | LG Optimus Me P350 | pecan | &nbsp; |
 | Huawei Ascend G300 | u8815 | &nbsp; |
 | Huawei U8160 | u8160 | &nbsp; |
-| Huawei Mercury M886 | hwm886 | &nbsp; |
+| Huawei Mercury M886 | m886 | &nbsp; |
 | Motorola Fire XT XT531 | xt531 | &nbsp; |
 | ZTE Skate | skate | &nbsp; |
 | Pantech Crossover P8000 | moon | &nbsp; |
