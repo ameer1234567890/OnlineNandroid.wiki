@@ -334,6 +334,7 @@
 | LG G2 (Verizon) | VS980 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.VS980.zip?raw=true) | &nbsp; |
 | LG Optimus G2 F320K | g2 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.g2.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Win GT-I8552 | delos3geur | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.delos3geur.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Note III (T-Mobile) | hltetmo | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hltetmo.zip?raw=true) | &nbsp; |
 
 ---
 
