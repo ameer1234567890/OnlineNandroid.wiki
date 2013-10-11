@@ -332,7 +332,7 @@
 | Samsung Exhibit SGH-T599V (Canada) | codinavid | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.codinavid.zip?raw=true) | &nbsp; |
 | Bmorn Tablet m2 TP714AQ | fiber-a31std7m1g | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.fiber-a31std7m1g.zip?raw=true) | &nbsp; |
 | LG G2 VS980 (Verizon) | VS980 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.VS980.zip?raw=true) | &nbsp; |
-| LG G2 F320K (LTE) | g2 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.g2.zip?raw=true) | &nbsp; |
+| LG G2 F320K (LTE) | F320K | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.F320K.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Win GT-I8552 | delos3geur | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.delos3geur.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Note III (T-Mobile) | hltetmo | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hltetmo.zip?raw=true) | &nbsp; |
 
