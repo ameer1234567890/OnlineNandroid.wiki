@@ -17,4 +17,4 @@ This wiki is the main source of documentation for **users** as well as **develop
 
 Check out [[Frequently Asked Questions|Frequently-Asked-Questions]] or [[Contact me]] page for different ways of getting in touch.
 
-PS: Icons designed by Aanisath Saeeda
+PS: Icons designed by Aani
