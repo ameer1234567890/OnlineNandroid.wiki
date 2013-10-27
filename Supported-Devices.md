@@ -347,6 +347,7 @@
 | Google Nexus 7 LTE | deb | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.deb.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Note III SM-N9005 (International) | hlte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hlte.zip?raw=true) | &nbsp; |
 | Motorola Droid Ultra XT1080 | obake-maxx | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.obake-maxx.zip?raw=true) | &nbsp; |
+| Sony Xperia ZR (Docomo) | SO-04E | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.SO-04E.zip?raw=true) | &nbsp; |
 
 ---
 
