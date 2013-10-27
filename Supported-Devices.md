@@ -342,6 +342,11 @@
 | HTC One (Verizon) | m7wlv | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.m7wlv.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Victory SPH-L300 | goghspr | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.goghspr.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Ring SPH-M840 (Virgin Mobile) | raybst | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.raybst.zip?raw=true) | &nbsp; |
+| ZTE Avid 4G N9120 | elden | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.elden.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Tab 3 7.0 SM-T210 | lt02wifi | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.lt02wifi.zip?raw=true) | &nbsp; |
+| Google Nexus 7 LTE | deb | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.deb.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Note III SM-N9005 (International) | hlte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hlte.zip?raw=true) | &nbsp; |
+| Motorola Droid Ultra XT1080 | obake-maxx | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.obake-maxx.zip?raw=true) | &nbsp; |
 
 ---
 
