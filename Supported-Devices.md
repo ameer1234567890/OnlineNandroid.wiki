@@ -283,7 +283,7 @@
 | Lenovo IdeaPad K1 | k1 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.k1.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Note 8.0 GT-N5100 | kona3g | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.kona3g.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Discover SGH-S730M | amazingtrf | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.amazingtrf.zip?raw=true) | &nbsp; |
-| Sony Xperia Tablet Z (Wifi) | sgp311 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.sgp311.zip?raw=true) | &nbsp; |
+| Sony Xperia Tablet Z (Wifi) SGP311 | pollux_windy | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.sgp311.zip?raw=true) | &nbsp; |
 | HTC One (AT&T) | m7att | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.m7att.zip?raw=true) | &nbsp; |
 | Xiaomi MI 2 | aries | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.aries.zip?raw=true) | &nbsp; |
 | Huawei Ascend Y300 | y300 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.y300.zip?raw=true) | &nbsp; |
