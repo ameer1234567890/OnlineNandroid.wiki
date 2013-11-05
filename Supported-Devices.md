@@ -336,7 +336,7 @@
 | Samsung Galaxy Win GT-I8552 | delos3geur | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.delos3geur.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Note III (T-Mobile) | hltetmo | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hltetmo.zip?raw=true) | &nbsp; |
 | Motorola Moto X XT1055 | ghost | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ghost.zip?raw=true) | &nbsp; |
-| Samsung Galaxy Express Samsung GT-I8730 | expresslte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.expresslte.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Express GT-I8730 | expresslte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.expresslte.zip?raw=true) | &nbsp; |
 | LG G2 (Worldwide) | D802 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.D802.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Note III (SK Telecom) N900S | hlteskt | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hlteskt.zip?raw=true) | &nbsp; |
 | HTC One (Verizon) | m7wlv | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.m7wlv.zip?raw=true) | &nbsp; |
