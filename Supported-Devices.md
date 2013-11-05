@@ -200,7 +200,7 @@
 | Samsung Galaxy Tab 2 Wifi GT-P5110 / GT-P5113 | espresso10wifi | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.espresso10wifi.zip?raw=true) | &nbsp; |
 | Motorola Triumph WX435 (Virgin Mobile USA) | triumph | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.triumph.zip?raw=true) | &nbsp; |
 | LG Optimus G E970 (AT&T) | e970 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.e970.zip?raw=true) | &nbsp; |
-| Samsung Exhilerate SGH-I577 (AT&T) | SGH-I577 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.SGH-I577.zip?raw=true) | &nbsp; |
+| Samsung Exhilarate SGH-I577 (AT&T) | SGH-I577 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.SGH-I577.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S II LTE SGH-I727R (Rogers) | SGH-I727R | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.SGH-I727R.zip?raw=true) | &nbsp; |
 | Sony Xperia J ST26(i/a) | jlo | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.jlo.zip?raw=true) | &nbsp; |
 | Matsunichi Le Pan S | oracle | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.oracle.zip?raw=true) | &nbsp; |
