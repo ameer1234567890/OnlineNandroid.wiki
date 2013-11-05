@@ -190,7 +190,7 @@
 | Lenovo A2107A-H | a2107a | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.a2107a.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S Advance GT-I9070 | janice | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.janice.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S Aviator SCH-R930 | SCH-R930 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.SCH-R930.zip?raw=true) | &nbsp; |
-| Motorola Droid Razr HD XT926 | vanquish | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.vanquish.zip?raw=true) | &nbsp; |
+| Motorola Droid Razr HD XT926 (Verizon) | vanquish | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.vanquish.zip?raw=true) | &nbsp; |
 | Motorola Droid Pro XT610 | venus2 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.venus2.zip?raw=true) | &nbsp; |
 | HTC Desire X | protou | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.protou.zip?raw=true) | &nbsp; |
 | HTC MyTouch 4G Slide | doubleshot | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.doubleshot.zip?raw=true) | &nbsp; |
@@ -351,6 +351,7 @@
 | Motorola Droid Mini XT1030 | obakem | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.obakem.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Note III SM-N900V (Verizon) | hltevzw | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hltevzw.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Mega SGH-I527 | meliuslteatt | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.meliuslteatt.zip?raw=true) | &nbsp; |
+| Motorola Droid Razr HD XT926 | vanquish_u | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.vanquish_u.zip?raw=true) | &nbsp; |
 
 ---
 
