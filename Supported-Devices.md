@@ -352,6 +352,9 @@
 | Samsung Galaxy Note III SM-N900V (Verizon) | hltevzw | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hltevzw.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Mega SGH-I527 | meliuslteatt | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.meliuslteatt.zip?raw=true) | &nbsp; |
 | Motorola Droid Razr HD XT925 | vanquish_u | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.vanquish_u.zip?raw=true) | &nbsp; |
+| Sony Xperia V LT25i | tsubasa | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.tsubasa.zip?raw=true) | &nbsp; |
+| Google Nexus 5 | hammerhead | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hammerhead.zip?raw=true) | &nbsp; |
+| Sony Xperia ZL C6503 | odin | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.odin.zip?raw=true) | &nbsp; |
 
 ---
 
