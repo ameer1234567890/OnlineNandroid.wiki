@@ -347,7 +347,7 @@
 | Google Nexus 7 LTE | deb | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.deb.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Note III SM-N9005 (International) | hlte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hlte.zip?raw=true) | &nbsp; |
 | Motorola Droid Ultra XT1080 | obake-maxx | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.obake-maxx.zip?raw=true) | &nbsp; |
-| Sony Xperia ZR SO-04E (Docomo) | dogo | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.dogo.zip?raw=true) | &nbsp; |
+| Sony Xperia ZR C5502 / C5503 / SO-04E (Docomo) | dogo | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.dogo.zip?raw=true) | &nbsp; |
 | Motorola Droid Mini XT1030 | obakem | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.obakem.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Note III SM-N900V (Verizon) | hltevzw | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hltevzw.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Mega SGH-I527 | meliuslteatt | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.meliuslteatt.zip?raw=true) | &nbsp; |
