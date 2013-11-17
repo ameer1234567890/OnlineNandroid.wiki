@@ -359,6 +359,9 @@
 | Samsung Galaxy Note 10.1 SM-P600 (Wifi) | lt03wifiue | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.lt03wifiue.zip?raw=true) | &nbsp; |
 | HTC Merge ADR6325 (Verizon) | lexikon | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.lexikon.zip?raw=true) | &nbsp; |
 | HTC One X+ (AT&T) | evitareul | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.evitareul.zip?raw=true) | &nbsp; |
+| LG G2 D800 (AT&T) | d800 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d800.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Note III SM-N900 (International Exynos) | ha3g | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ha3g.zip?raw=true) | &nbsp; |
+| Acer Iconia Tab A210 | picasso_e2 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.picasso_e2.zip?raw=true) | &nbsp; |
 
 ---
 
