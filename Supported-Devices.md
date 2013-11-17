@@ -327,7 +327,7 @@
 | LG Optimus F3 LS720 | fx3 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.fx3.zip?raw=true) | &nbsp; |
 | Sony Xperia Z Ultra C6802 / C6806 / C6833 (LTE) | togari | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.togari.zip?raw=true) | &nbsp; |
 | ZTE Engage LT (Cricket) | N8000 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.N8000.zip?raw=true) | &nbsp; |
-| Sony Xperia SP C5303 | C5303 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.C5303.zip?raw=true) | &nbsp; |
+| Sony Xperia SP C5302 / C5303 / C5306 | huashan | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.C5303.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Ace GT-S5830M | cooperve | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.cooperve.zip?raw=true) | &nbsp; |
 | Samsung Exhibit SGH-T599V (Canada) | codinavid | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.codinavid.zip?raw=true) | &nbsp; |
 | Bmorn Tablet m2 TP714AQ | fiber-a31std7m1g | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.fiber-a31std7m1g.zip?raw=true) | &nbsp; |
