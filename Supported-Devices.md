@@ -181,7 +181,7 @@
 | Samsung Galaxy S Glide SGH-I927R (Rogers) | SGH-I927R | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.SGH-I927R.zip?raw=true) | &nbsp; |
 | Samsung Infuse 4G SGH-I997R (Rogers) | SGH-I997R | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.SGH-I997R.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Tab 2 10.1 (Wifi) GT-P5113 | GT-P5113 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.GT-P5113.zip?raw=true) | &nbsp; |
-| Samsung Galaxy S III mini GT-I8190 | golden | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.golden.zip?raw=true) | &nbsp; |
+| Samsung Galaxy S III Mini GT-I8190 | golden | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.golden.zip?raw=true) | &nbsp; |
 | Sony Xperia Go ST27 | lotus | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.lotus.zip?raw=true) | &nbsp; |
 | Amazon Kindle Fire | otter | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.otter.zip?raw=true) | &nbsp; |
 | LG Optimus 4X HD P880 | x3 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.x3.zip?raw=true) | &nbsp; |
