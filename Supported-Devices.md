@@ -37,7 +37,7 @@
 | Lenovo A750 | a750 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.a750.zip?raw=true) | &nbsp; |
 | Samsung Galaxy W (Wonder) GT-I8150 | ancora | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ancora.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Ace GT-S5830 | cooper | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.cooper.zip?raw=true) | &nbsp; |
-| Samsung Galaxy Ace GT-S5830I | cooperev | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.cooperev.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Ace GT-S5830i | cooperev | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.cooperev.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S2 Hercules SGH-T989 (T-Mobile) | hercules | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hercules.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Tab 7.7 (3G) GT-P6800 | GT-P6800 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.GT-P6800.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Tab 7.7 (Wifi) GT-P6810 | GT-P6810 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.GT-P6810.zip?raw=true) | &nbsp; |
