@@ -362,6 +362,13 @@
 | LG G2 D800 (AT&T) | d800 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d800.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Note III SM-N900 (International Exynos) | ha3g | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ha3g.zip?raw=true) | &nbsp; |
 | Acer Iconia Tab A210 | picasso_e2 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.picasso_e2.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Ace Plus GT-S7500 | trebon | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.trebon.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Note III SM-N900P (Sprint) | hltespr | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hltespr.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Mega 6.3 GT-I9200 | melius3g | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.melius3g.zip?raw=true) | &nbsp; |
+| HTC Butterfly S0 | dlxpul | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.dlxpul.zip?raw=true) | &nbsp; |
+| Sony Xperia Z1 C6902 / C6903 / C6906 / C6943 | honami | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.honami.zip?raw=true) | &nbsp; |
+| Sony Xperia E C1504 / C1505 | nanhu | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.nanhu.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Xcover 2 GT-S7710 | skomer | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.skomer.zip?raw=true) | &nbsp; |
 
 ---
 
