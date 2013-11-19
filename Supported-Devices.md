@@ -369,6 +369,7 @@
 | Sony Xperia Z1 C6902 / C6903 / C6906 / C6943 | honami | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.honami.zip?raw=true) | &nbsp; |
 | Sony Xperia E C1504 / C1505 | nanhu | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.nanhu.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Xcover 2 GT-S7710 | skomer | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.skomer.zip?raw=true) | &nbsp; |
+| Sony Xperia TL LT30a/at (AT&T) | mintl | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.mintl.zip?raw=true) | &nbsp; |
 
 ---
 
