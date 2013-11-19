@@ -165,7 +165,7 @@
 | Asus Transformer Prime TF700T | tf700t | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.tf700t.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Note II SGH-I317M (Rogers) | t0ltecan | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.t0ltecan.zip?raw=true) | &nbsp; |
 | LG Optimus G LS970 | geehrc | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.geehrc.zip?raw=true) | &nbsp; |
-| Sony Xperia T LT30(at/p) | mint | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.mint.zip?raw=true) | &nbsp; |
+| Sony Xperia T LT30p | mint | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.mint.zip?raw=true) | &nbsp; |
 | Arnova 10C G3 | mw07 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.mw07.zip?raw=true) | &nbsp; |
 | Pantech Element P4100 (AT&amp;T) | p4100 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.p4100.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S Blaze 4G SGH-T769 (T-Mobile) | SGH-T769 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.SGH-T769.zip?raw=true) | &nbsp; |
