@@ -354,7 +354,7 @@
 | Motorola Droid Razr HD XT925 | vanquish_u | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.vanquish_u.zip?raw=true) | &nbsp; |
 | Sony Xperia V LT25i | tsubasa | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.tsubasa.zip?raw=true) | &nbsp; |
 | Google Nexus 5 | hammerhead | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hammerhead.zip?raw=true) | &nbsp; |
-| Sony Xperia ZL C6503 | odin | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.odin.zip?raw=true) | &nbsp; |
+| Sony Xperia ZL C6502 / C6503 / C6506 | odin | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.odin.zip?raw=true) | &nbsp; |
 | LG Optimus G Pro E980 | geefhd | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.geefhd.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Note 10.1 SM-P600 (Wifi) | lt03wifiue | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.lt03wifiue.zip?raw=true) | &nbsp; |
 | HTC Merge ADR6325 (Verizon) | lexikon | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.lexikon.zip?raw=true) | &nbsp; |
