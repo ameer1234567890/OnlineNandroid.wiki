@@ -4,6 +4,102 @@
   * For Developers: The raw format list can be used as a reference for patch files. Patch files in raw format in github repository are in the form: `https://raw.github.com/ameer1234567890/OnlineNandroid/master/part_layouts/raw/partlayout4nandroid.codename`, where codename is the codename for the specific device.
   * An alternative list which is sort-able and filter-able, can be found [here](http://ameer1234567890.tk/on/).
 
+* **MTD Based Devices** - Online Nandroid Officially Supports the below MTD based devices. These devices do not require any patch file to be installed.
+
+| Device | codename | Remarks |
+| ------ | -------- | ------- |
+| Sony Ericsson Xperia Active - ST17(i/a) | satsuma | &nbsp; |
+| Sony Ericsson Xperia Arc - LT15(i/a) | anzu | &nbsp; |
+| Sony Ericsson Xperia Arc S - LT18(i/a) | ayame | &nbsp; |
+| Sony Ericsson Xperia Live with Walkman - WT19(i/a) | coconut | &nbsp; |
+| Sony Ericsson Xperia Mini - ST15(i/a) | smultron | &nbsp; |
+| Sony Ericsson Xperia Mini Pro - SK17(i/a) | mango | &nbsp; |
+| Sony Ericsson Xperia Neo - MT15(i/a) | hallon | &nbsp; |
+| Sony Ericsson Xperia Neo V - MT11(i/a) | haida | &nbsp; |
+| Sony Ericsson Xperia Play GSM - R800(i/a) | zeus | &nbsp; |
+| Sony Ericsson Xperia Play CDMA - R800(x/a/at) | zeusc | &nbsp; |
+| Sony Ericsson Xperia Pro - MK16(i/a) | iyokan | &nbsp; |
+| Sony Ericsson Xperia Ray - ST18(i/a) | urushi | &nbsp; |
+| Sony Ericsson Xperia X10 (i/a) | es209ra | &nbsp; |
+| Sony Ericsson Xperia X8 | shakira | &nbsp; |
+| Sony Ericsson Xperia X10 Mini | robyn | &nbsp; |
+| Sony Ericsson Xperia X10 Mini Pro | mimmi | &nbsp; |
+| ZTE Blade | blade | &nbsp; |
+| HTC Desire | bravo | &nbsp; |
+| HTC Desire CDMA | bravoc | &nbsp; |
+| HTC Wildfire | buzz | &nbsp; |
+| LG Optimus Pro | c660 | &nbsp; |
+| Samsung Captivate (MTD) | captivatemtd | &nbsp; |
+| HTC Tatoo | click | &nbsp; |
+| Google Nexus S | crespo | &nbsp; |
+| Google Nexus S 4G | crespo4g | &nbsp; |
+| HTC Droid Eris | desirec | &nbsp; |
+| Samsung Epic 4G | epicmtd | &nbsp; |
+| Samsung Fascinate | fascinatemtd | &nbsp; |
+| Samsung Galaxy S GT-I9000 / GT-I9000B | galaxysmtd | &nbsp; |
+| Samsung Showcase | showcasemtd | &nbsp; |
+| Samsung Vibrant SGH-T959 | vibrantmtd | &nbsp; |
+| LG Optimus One P500 | p500 | &nbsp; |
+| HTC Hero | hero | &nbsp; |
+| HTC Hero (CDMA) | heroc | &nbsp; |
+| NVIDIA Tegra 250 Development Kit | harmony | &nbsp; |
+| HTC Droid Incredible (Verizon) | inc | &nbsp; |
+| HTC Legend | legend | &nbsp; |
+| HTC Aria | liberty | &nbsp; |
+| Samsung Mesmerize | mesmerizemtd | &nbsp; |
+| Motorola Cliq | morrison | &nbsp; |
+| Motorola Backflip | motus | &nbsp; |
+| Google Nexus One | passion | &nbsp; |
+| Geeksphone Zero | zero | &nbsp; |
+| Geeksphone One | one | &nbsp; |
+| Motorola MB501 CLIQ XT/Quench | zeppelin | &nbsp; |
+| Commtiva Z71 | z71 | &nbsp; |
+| WonderMedia WM8850-E18E | wmid | &nbsp; |
+| HTC Evo 4G PC36100 (Sprint) | supersonic | &nbsp; |
+| HTC G1 (T-Mobile) | dream | &nbsp; |
+| HTC Wildfire S | marvel | &nbsp; |
+| Motorola DEXT MB220 | morr | &nbsp; |
+| ZTE Avail Z990G | roamer | &nbsp; |
+| Google Nexus S 4G D720 | sojus | &nbsp; |
+| Dell Streak | streak | &nbsp; |
+| Samsung Galaxy S 4G SGH-T959V | SGH-T959V | &nbsp; |
+| HTC HD mini | photon | &nbsp; |
+| Huawei Activa 4G M920 | m920 | &nbsp; |
+| Motorola Droid | sholes | &nbsp; |
+| LG Optimus V VM670 | thunderc | &nbsp; |
+| Motorola Citrus WX445 (Verizon) | cdma_ciena | &nbsp; |
+| Samsung Captivate (MTD) GT-I9000B | GT-I9000B | &nbsp; |
+| Huawei Ascend M860 | m860 | &nbsp; |
+| Google Nexus S GT-I9020T | soju | &nbsp; |
+| Google Nexus S GT-I9023 | GT-I9023 | &nbsp; |
+| Huawei Ascend P1 U9200 | u9200 | &nbsp; |
+| HTC Explorer | pico | &nbsp; |
+| LG Optimus Me P350 | pecan | &nbsp; |
+| Huawei Ascend G300 | u8815 | &nbsp; |
+| Huawei U8160 | u8160 | &nbsp; |
+| Huawei Mercury M886 | m886 | &nbsp; |
+| Motorola Fire XT XT531 | xt531 | &nbsp; |
+| ZTE Skate | skate | &nbsp; |
+| Pantech Crossover P8000 | moon | &nbsp; |
+| Samsung Galaxy Epic 4G SPH-D700 | SPH-D700 | &nbsp; |
+| Huawei Fusion 2 U8665 | hwu8665 | &nbsp; |
+| LG Optimus GT540 | swift | &nbsp; |
+| Motorola Defy Mini XT320 | tinboost | &nbsp; |
+| HTC Dream and Magic | dream_sapphire | &nbsp; |
+| LG Optimus S | ls670 | &nbsp; |
+| HTC Wildfire S CDMA | marvelc | &nbsp; |
+| Micromax A57 | a57 | &nbsp; |
+| Micromax A52 | a52 | &nbsp; |
+| Micromax A54 | a54 | &nbsp; |
+| Micromax A25 | a25 | &nbsp; |
+| LG Optimus Q L55C | gelato | &nbsp; |
+| LG Univa E510 | univa | &nbsp; |
+| HTC HD2 | leo | &nbsp; |
+| Alcatel Venture | venture | &nbsp; |
+| Huawei Ideos U8150 | u8150 | &nbsp; |
+
+---
+
 | Device | codename | Download | Remarks |
 | ------ | -------- | -------- | ------- |
 | Samsung Galaxy S III (International) GT-I9300 | m0 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.m0.zip?raw=true) | &nbsp; |
@@ -370,99 +466,3 @@
 | Sony Xperia E C1504 / C1505 | nanhu | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.nanhu.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Xcover 2 GT-S7710 | skomer | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.skomer.zip?raw=true) | &nbsp; |
 | Sony Xperia TL LT30a/at (AT&T) | mintl | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.mintl.zip?raw=true) | &nbsp; |
-
----
-
-* **MTD Based Devices** - Online Nandroid Officially Supports the below MTD based devices. These devices do not require any patch file to be installed.
-
-| Device | codename | Remarks |
-| ------ | -------- | ------- |
-| Sony Ericsson Xperia Active - ST17(i/a) | satsuma | &nbsp; |
-| Sony Ericsson Xperia Arc - LT15(i/a) | anzu | &nbsp; |
-| Sony Ericsson Xperia Arc S - LT18(i/a) | ayame | &nbsp; |
-| Sony Ericsson Xperia Live with Walkman - WT19(i/a) | coconut | &nbsp; |
-| Sony Ericsson Xperia Mini - ST15(i/a) | smultron | &nbsp; |
-| Sony Ericsson Xperia Mini Pro - SK17(i/a) | mango | &nbsp; |
-| Sony Ericsson Xperia Neo - MT15(i/a) | hallon | &nbsp; |
-| Sony Ericsson Xperia Neo V - MT11(i/a) | haida | &nbsp; |
-| Sony Ericsson Xperia Play GSM - R800(i/a) | zeus | &nbsp; |
-| Sony Ericsson Xperia Play CDMA - R800(x/a/at) | zeusc | &nbsp; |
-| Sony Ericsson Xperia Pro - MK16(i/a) | iyokan | &nbsp; |
-| Sony Ericsson Xperia Ray - ST18(i/a) | urushi | &nbsp; |
-| Sony Ericsson Xperia X10 (i/a) | es209ra | &nbsp; |
-| Sony Ericsson Xperia X8 | shakira | &nbsp; |
-| Sony Ericsson Xperia X10 Mini | robyn | &nbsp; |
-| Sony Ericsson Xperia X10 Mini Pro | mimmi | &nbsp; |
-| ZTE Blade | blade | &nbsp; |
-| HTC Desire | bravo | &nbsp; |
-| HTC Desire CDMA | bravoc | &nbsp; |
-| HTC Wildfire | buzz | &nbsp; |
-| LG Optimus Pro | c660 | &nbsp; |
-| Samsung Captivate (MTD) | captivatemtd | &nbsp; |
-| HTC Tatoo | click | &nbsp; |
-| Google Nexus S | crespo | &nbsp; |
-| Google Nexus S 4G | crespo4g | &nbsp; |
-| HTC Droid Eris | desirec | &nbsp; |
-| Samsung Epic 4G | epicmtd | &nbsp; |
-| Samsung Fascinate | fascinatemtd | &nbsp; |
-| Samsung Galaxy S GT-I9000 / GT-I9000B | galaxysmtd | &nbsp; |
-| Samsung Showcase | showcasemtd | &nbsp; |
-| Samsung Vibrant SGH-T959 | vibrantmtd | &nbsp; |
-| LG Optimus One P500 | p500 | &nbsp; |
-| HTC Hero | hero | &nbsp; |
-| HTC Hero (CDMA) | heroc | &nbsp; |
-| NVIDIA Tegra 250 Development Kit | harmony | &nbsp; |
-| HTC Droid Incredible (Verizon) | inc | &nbsp; |
-| HTC Legend | legend | &nbsp; |
-| HTC Aria | liberty | &nbsp; |
-| Samsung Mesmerize | mesmerizemtd | &nbsp; |
-| Motorola Cliq | morrison | &nbsp; |
-| Motorola Backflip | motus | &nbsp; |
-| Google Nexus One | passion | &nbsp; |
-| Geeksphone Zero | zero | &nbsp; |
-| Geeksphone One | one | &nbsp; |
-| Motorola MB501 CLIQ XT/Quench | zeppelin | &nbsp; |
-| Commtiva Z71 | z71 | &nbsp; |
-| WonderMedia WM8850-E18E | wmid | &nbsp; |
-| HTC Evo 4G PC36100 (Sprint) | supersonic | &nbsp; |
-| HTC G1 (T-Mobile) | dream | &nbsp; |
-| HTC Wildfire S | marvel | &nbsp; |
-| Motorola DEXT MB220 | morr | &nbsp; |
-| ZTE Avail Z990G | roamer | &nbsp; |
-| Google Nexus S 4G D720 | sojus | &nbsp; |
-| Dell Streak | streak | &nbsp; |
-| Samsung Galaxy S 4G SGH-T959V | SGH-T959V | &nbsp; |
-| HTC HD mini | photon | &nbsp; |
-| Huawei Activa 4G M920 | m920 | &nbsp; |
-| Motorola Droid | sholes | &nbsp; |
-| LG Optimus V VM670 | thunderc | &nbsp; |
-| Motorola Citrus WX445 (Verizon) | cdma_ciena | &nbsp; |
-| Samsung Captivate (MTD) GT-I9000B | GT-I9000B | &nbsp; |
-| Huawei Ascend M860 | m860 | &nbsp; |
-| Google Nexus S GT-I9020T | soju | &nbsp; |
-| Google Nexus S GT-I9023 | GT-I9023 | &nbsp; |
-| Huawei Ascend P1 U9200 | u9200 | &nbsp; |
-| HTC Explorer | pico | &nbsp; |
-| LG Optimus Me P350 | pecan | &nbsp; |
-| Huawei Ascend G300 | u8815 | &nbsp; |
-| Huawei U8160 | u8160 | &nbsp; |
-| Huawei Mercury M886 | m886 | &nbsp; |
-| Motorola Fire XT XT531 | xt531 | &nbsp; |
-| ZTE Skate | skate | &nbsp; |
-| Pantech Crossover P8000 | moon | &nbsp; |
-| Samsung Galaxy Epic 4G SPH-D700 | SPH-D700 | &nbsp; |
-| Huawei Fusion 2 U8665 | hwu8665 | &nbsp; |
-| LG Optimus GT540 | swift | &nbsp; |
-| Motorola Defy Mini XT320 | tinboost | &nbsp; |
-| HTC Dream and Magic | dream_sapphire | &nbsp; |
-| LG Optimus S | ls670 | &nbsp; |
-| HTC Wildfire S CDMA | marvelc | &nbsp; |
-| Micromax A57 | a57 | &nbsp; |
-| Micromax A52 | a52 | &nbsp; |
-| Micromax A54 | a54 | &nbsp; |
-| Micromax A25 | a25 | &nbsp; |
-| LG Optimus Q L55C | gelato | &nbsp; |
-| LG Univa E510 | univa | &nbsp; |
-| HTC HD2 | leo | &nbsp; |
-| Alcatel Venture | venture | &nbsp; |
-| Huawei Ideos U8150 | u8150 | &nbsp; |
