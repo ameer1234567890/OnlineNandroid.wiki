@@ -21,9 +21,9 @@
 | Sony Ericsson Xperia Pro - MK16(i/a) | iyokan | &nbsp; |
 | Sony Ericsson Xperia Ray - ST18(i/a) | urushi | &nbsp; |
 | Sony Ericsson Xperia X10 (i/a) | es209ra | &nbsp; |
-| Sony Ericsson Xperia X8 | shakira | &nbsp; |
-| Sony Ericsson Xperia X10 Mini | robyn | &nbsp; |
-| Sony Ericsson Xperia X10 Mini Pro | mimmi | &nbsp; |
+| Sony Ericsson Xperia X8 E15(a/i) | shakira | &nbsp; |
+| Sony Ericsson Xperia X10 Mini E10(a/i) | robyn | &nbsp; |
+| Sony Ericsson Xperia X10 Mini Pro U20(a/i) | mimmi | &nbsp; |
 | ZTE Blade | blade | &nbsp; |
 | HTC Desire | bravo | &nbsp; |
 | HTC Desire CDMA | bravoc | &nbsp; |
