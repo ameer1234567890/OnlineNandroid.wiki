@@ -246,7 +246,7 @@
 | LG Optimus 3D SU760 | su760 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.su760.zip?raw=true) | &nbsp; |
 | Barnes & Noble Nook Color | encore | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.encore.zip?raw=true) | &nbsp; |
 | Sony Xperia Acro S LT26w | hikari | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hikari.zip?raw=true) | &nbsp; |
-| Sony Xperia U ST25 | kumquat | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.kumquat.zip?raw=true) | &nbsp; |
+| Sony Xperia U ST25(a/i) | kumquat | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.kumquat.zip?raw=true) | &nbsp; |
 | Sony Xperia S LT26i | nozomi | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.nozomi.zip?raw=true) | &nbsp; |
 | Sony Xperia P LT22i | nypon | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.nypon.zip?raw=true) | &nbsp; |
 | LG Optimus 3D P920 | p920 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.p920.zip?raw=true) | &nbsp; |
