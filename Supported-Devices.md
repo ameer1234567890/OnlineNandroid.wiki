@@ -21,9 +21,9 @@
 | Sony Ericsson Xperia Pro - MK16(i/a) | iyokan | &nbsp; |
 | Sony Ericsson Xperia Ray - ST18(i/a) | urushi | &nbsp; |
 | Sony Ericsson Xperia X10 (i/a) | es209ra | &nbsp; |
-| Sony Ericsson Xperia X8 | shakira | &nbsp; |
-| Sony Ericsson Xperia X10 Mini | robyn | &nbsp; |
-| Sony Ericsson Xperia X10 Mini Pro | mimmi | &nbsp; |
+| Sony Ericsson Xperia X8 E15(a/i) | shakira | &nbsp; |
+| Sony Ericsson Xperia X10 Mini E10(a/i) | robyn | &nbsp; |
+| Sony Ericsson Xperia X10 Mini Pro U20(a/i) | mimmi | &nbsp; |
 | ZTE Blade | blade | &nbsp; |
 | HTC Desire | bravo | &nbsp; |
 | HTC Desire CDMA | bravoc | &nbsp; |
@@ -246,11 +246,11 @@
 | LG Optimus 3D SU760 | su760 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.su760.zip?raw=true) | &nbsp; |
 | Barnes & Noble Nook Color | encore | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.encore.zip?raw=true) | &nbsp; |
 | Sony Xperia Acro S LT26w | hikari | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hikari.zip?raw=true) | &nbsp; |
-| Sony Xperia U ST25 | kumquat | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.kumquat.zip?raw=true) | &nbsp; |
+| Sony Xperia U ST25(a/i) | kumquat | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.kumquat.zip?raw=true) | &nbsp; |
 | Sony Xperia S LT26i | nozomi | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.nozomi.zip?raw=true) | &nbsp; |
-| Sony Xperia P LT22 | nypon | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.nypon.zip?raw=true) | &nbsp; |
+| Sony Xperia P LT22i | nypon | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.nypon.zip?raw=true) | &nbsp; |
 | LG Optimus 3D P920 | p920 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.p920.zip?raw=true) | &nbsp; |
-| Sony Xperia Sola MT27 | pepper | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.pepper.zip?raw=true) | &nbsp; |
+| Sony Xperia Sola MT27i | pepper | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.pepper.zip?raw=true) | &nbsp; |
 | Google Nexus 10 | manta | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.manta.zip?raw=true) | &nbsp; |
 | Acer Iconia A200 | picasso_e | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.picasso_e.zip?raw=true) | &nbsp; |
 | Pantech Burst P9070 (AT&amp;T) | presto | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.presto.zip?raw=true) | &nbsp; |
@@ -278,7 +278,7 @@
 | Samsung Infuse 4G SGH-I997R (Rogers) | SGH-I997R | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.SGH-I997R.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Tab 2 10.1 (Wifi) GT-P5113 | GT-P5113 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.GT-P5113.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S III Mini GT-I8190 | golden | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.golden.zip?raw=true) | &nbsp; |
-| Sony Xperia Go ST27 | lotus | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.lotus.zip?raw=true) | &nbsp; |
+| Sony Xperia Go ST27(a/i) | lotus | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.lotus.zip?raw=true) | &nbsp; |
 | Amazon Kindle Fire | otter | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.otter.zip?raw=true) | &nbsp; |
 | LG Optimus 4X HD P880 | x3 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.x3.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S II GT-I9100M (Bell Mobility) | GT-I9100M | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.GT-I9100M.zip?raw=true) | &nbsp; |
@@ -379,7 +379,7 @@
 | Lenovo IdeaPad K1 | k1 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.k1.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Note 8.0 GT-N5100 | kona3g | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.kona3g.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Discover SGH-S730M | amazingtrf | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.amazingtrf.zip?raw=true) | &nbsp; |
-| Sony Xperia Tablet Z (Wifi) SGP311 | pollux_windy | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.pollux_windy.zip?raw=true) | &nbsp; |
+| Sony Xperia Tablet Z (Wifi) SGP311 / SGP312 | pollux_windy | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.pollux_windy.zip?raw=true) | &nbsp; |
 | HTC One (AT&T) | m7att | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.m7att.zip?raw=true) | &nbsp; |
 | Xiaomi MI 2 | aries | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.aries.zip?raw=true) | &nbsp; |
 | Huawei Ascend Y300 | y300 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.y300.zip?raw=true) | &nbsp; |
@@ -467,5 +467,9 @@
 | Samsung Galaxy Xcover 2 GT-S7710 | skomer | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.skomer.zip?raw=true) | &nbsp; |
 | Sony Xperia TL LT30a/at (AT&T) | mintl | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.mintl.zip?raw=true) | &nbsp; |
 | Motorola Droid X (Verizon) | cdma_shadow | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.cdma_shadow.zip?raw=true) | &nbsp; |
+<<<<<<< HEAD
 | Samsung Samsung Galaxy Mega 6.3 GT-I9205 (LTE) | meliuslte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.meliuslte.zip?raw=true) | &nbsp; |
 | Sony Xperia SL LT26ii | nozomi2 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.nozomi2.zip?raw=true) | &nbsp; |
+=======
+| Samsung Samsung Galaxy Mega 6.3 GT-I9205 (LTE) | meliuslte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.meliuslte.zip?raw=true) | &nbsp; |
+>>>>>>> efb790bedd4876daa15622c5f0925ee5ca2a98ff
