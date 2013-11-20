@@ -248,7 +248,7 @@
 | Sony Xperia Acro S LT26w | hikari | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hikari.zip?raw=true) | &nbsp; |
 | Sony Xperia U ST25 | kumquat | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.kumquat.zip?raw=true) | &nbsp; |
 | Sony Xperia S LT26i | nozomi | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.nozomi.zip?raw=true) | &nbsp; |
-| Sony Xperia P LT22 | nypon | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.nypon.zip?raw=true) | &nbsp; |
+| Sony Xperia P LT22i | nypon | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.nypon.zip?raw=true) | &nbsp; |
 | LG Optimus 3D P920 | p920 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.p920.zip?raw=true) | &nbsp; |
 | Sony Xperia Sola MT27 | pepper | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.pepper.zip?raw=true) | &nbsp; |
 | Google Nexus 10 | manta | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.manta.zip?raw=true) | &nbsp; |
