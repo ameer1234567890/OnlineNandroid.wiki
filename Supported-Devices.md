@@ -469,3 +469,6 @@
 | Motorola Droid X (Verizon) | cdma_shadow | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.cdma_shadow.zip?raw=true) | &nbsp; |
 | Samsung Samsung Galaxy Mega 6.3 GT-I9205 (LTE) | meliuslte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.meliuslte.zip?raw=true) | &nbsp; |
 | Sony Xperia SL LT26ii | nozomi2 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.nozomi2.zip?raw=true) | &nbsp; |
+| Sony Xperia L C2104 / C2105 | taoshan | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.taoshan.zip?raw=true) | &nbsp; |
+| LG Optimus G E975 | e975 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.e975.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Note III SM-N900W8 (Rogers) | hltecan | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hltecan.zip?raw=true) | &nbsp; |
