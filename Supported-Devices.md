@@ -483,7 +483,6 @@
 | Samsung Galaxy Tab 3 10.1 GT-P5210 | santos10wifi | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.santos10wifi.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Mega 5.8 GT-I9152 | crater | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.crater.zip?raw=true) | &nbsp; |
 | Sony Xperia M C1904 / C1905 | nicki | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.nicki.zip?raw=true) | &nbsp; |
-| Samsung Galaxy Advance GT-I9070 | GT-I9070 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.GT-I9070.zip?raw=true) | &nbsp; |
 | Asus PadFone A66 | a66 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.a66.zip?raw=true) | &nbsp; |
 | Hisense Sero 7 Pro M470BSA | m470 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.m470.zip?raw=true) | &nbsp; |
 | LG myTouch E739 (T-Mobile) | e739 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.e739.zip?raw=true) | &nbsp; |
