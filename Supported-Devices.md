@@ -479,7 +479,7 @@
 | HTC One SV C525c (Boost Mobile) | k2cl | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.k2cl.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Express SGH-I437 (AT&T) | expressatt | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.expressatt.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Mega SGH-I527M (Rogers) | meliusltecan | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.meliusltecan.zip?raw=true) | &nbsp; |
-| Samsung Galaxy Mega SPH-L600 (Sprint) | meliusltecan | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.meliusltecan.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Mega SPH-L600 (Sprint) | meliusltespr | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.meliusltespr.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Tab 3 10.1 GT-P5210 | santos10wifi | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.santos10wifi.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Mega 5.8 GT-I9152 | crater | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.crater.zip?raw=true) | &nbsp; |
 | Sony Xperia M C1904 / C1905 | nicki | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.nicki.zip?raw=true) | &nbsp; |
