@@ -487,3 +487,6 @@
 | Hisense Sero 7 Pro M470BSA | m470 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.m470.zip?raw=true) | &nbsp; |
 | LG myTouch E739 (T-Mobile) | e739 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.e739.zip?raw=true) | &nbsp; |
 | LG Optimus 3D Max P720 | p720 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.p720.zip?raw=true) | &nbsp; |
+| Starmobile Icon | icon | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.icon.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Exhibit SGH-T599 (T-Mobile) | codinatmo | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.codinatmo.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Tab 7.7 LTE (Verizon) | SCH-I815 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.SCH-I815.zip?raw=true) | &nbsp; |
