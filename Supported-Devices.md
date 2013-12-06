@@ -492,3 +492,4 @@
 | Samsung Galaxy Tab 7.7 LTE (Verizon) | SCH-I815 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.SCH-I815.zip?raw=true) | &nbsp; |
 | LG Prada P940 | p940 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.p940.zip?raw=true) | &nbsp; |
 | ZTE Avail 2 Z992 | aviva | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.aviva.zip?raw=true) | &nbsp; |
+| HTC First | mystul | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.mystul.zip?raw=true) | &nbsp; |
