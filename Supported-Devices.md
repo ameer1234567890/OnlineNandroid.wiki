@@ -290,7 +290,7 @@
 | Motorola Droid Pro XT610 | venus2 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.venus2.zip?raw=true) | &nbsp; |
 | HTC Desire X | protou | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.protou.zip?raw=true) | &nbsp; |
 | HTC MyTouch 4G Slide | doubleshot | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.doubleshot.zip?raw=true) | &nbsp; |
-| Motorola Atrix HD MB886 (AT&T) | mb886 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.mb886.zip?raw=true) | &nbsp; |
+| Motorola Atrix HD MB886 (AT&T) | qinara | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.qinara.zip?raw=true) | &nbsp; |
 | Advan VanDroid S5 | s5 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.s5.zip?raw=true) | &nbsp; |
 | Acer Iconia Tab A100 | vangogh | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.vangogh.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Tab 2 Wifi GT-P5110 / GT-P5113 | espresso10wifi | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.espresso10wifi.zip?raw=true) | &nbsp; |
