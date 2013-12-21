@@ -512,3 +512,5 @@
 | Samsung Galaxy Tab 7.0 Plus GT-P6210 | GT-P6210 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.GT-P6210.zip?raw=true) | &nbsp; |
 | HTC Desire SV | magnids | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.magnids.zip?raw=true) | &nbsp; |
 | Prestigio MultiPhone 5300 Duo | pap5300duo | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.pap5300duo.zip?raw=true) | &nbsp; |
+| LG G2 LS980 (Sprint) | ls980 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ls980.zip?raw=true) | &nbsp; |
+| LG Optimus F7 LG870 | lg870 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.lg870.zip?raw=true) | &nbsp; |
