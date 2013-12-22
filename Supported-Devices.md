@@ -514,3 +514,5 @@
 | Prestigio MultiPhone 5300 Duo | pap5300duo | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.pap5300duo.zip?raw=true) | &nbsp; |
 | LG G2 LS980 (Sprint) | ls980 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ls980.zip?raw=true) | &nbsp; |
 | LG Optimus F7 LG870 | lg870 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.lg870.zip?raw=true) | &nbsp; |
+| LG Optimus F6 D500 | d500 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d500.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Star GT-S5282 | GT-S5282 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.GT-S5282.zip?raw=true) | &nbsp; |
