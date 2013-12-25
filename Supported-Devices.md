@@ -344,7 +344,7 @@
 | LG Spirit 4G MS870 (MetroPCS) | l1m | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.l1m.zip?raw=true) | &nbsp; |
 | Huawei U8825D | u8825d | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.u8825d.zip?raw=true) | &nbsp; |
 | HTC DROID Incredible 2 | vivow | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.vivow.zip?raw=true) | &nbsp; |
-| Sony Xperia Z C6602 / C6603 / C6606 | yuga | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.yuga.zip?raw=true) | &nbsp; |
+| Sony Xperia Z C6602 / C6603 / C6606 / C6616 | yuga | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.yuga.zip?raw=true) | &nbsp; |
 | HTC DROID Incredible 4G LTE | fireball | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.fireball.zip?raw=true) | &nbsp; |
 | Medion LifeTab S9714 | kai | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.kai.zip?raw=true) | &nbsp; |
 | LG Spectrum VS920 (Verizon) | vd920 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.vd920.zip?raw=true) | &nbsp; |
