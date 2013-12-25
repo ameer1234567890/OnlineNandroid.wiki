@@ -516,3 +516,8 @@
 | LG Optimus F7 LG870 | lg870 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.lg870.zip?raw=true) | &nbsp; |
 | LG Optimus F6 D500 | d500 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d500.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Star GT-S5282 | GT-S5282 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.GT-S5282.zip?raw=true) | &nbsp; |
+| ZTE Dave 4G T83 (Telstra) | demeter | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.demeter.zip?raw=true) | &nbsp; |
+| Samsung Galaxy S4 Active SGH-I537 (AT&T) | jactivelteatt | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.jactivelteatt.zip?raw=true) | &nbsp; |
+| LG G2 L-01F (DoCoMo) | l-01f | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.l-01f.zip?raw=true) | &nbsp; |
+| LG Esteem MS910 (MetroPCS) | ms910 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ms910.zip?raw=true) | &nbsp; |
+| Samsung Galaxy S II Plus GT-I9105 | s2ve | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.s2ve.zip?raw=true) | &nbsp; |
