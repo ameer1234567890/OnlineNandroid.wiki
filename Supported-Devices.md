@@ -416,7 +416,7 @@
 | Samsung Galaxy Fit GT-S5670 | beni | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.beni.zip?raw=true) | &nbsp; |
 | Samsung Transform Ultra (Boost Mobile) | SPH-M930BST | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.SPH-M930BST.zip?raw=true) | &nbsp; |
 | Acer CloudMobile S500 | a9 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.a9.zip?raw=true) | &nbsp; |
-| Samsung Galaxy S IV Mini GT-I9195 | serranolte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.serranolte.zip?raw=true) | &nbsp; |
+| Samsung Galaxy S IV Mini LTE GT-I9195 | serranolte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.serranolte.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S II Plus GT-I9105P | s2vep | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.s2vep.zip?raw=true) | &nbsp; |
 | Innos D9 | msm8625_d9 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.msm8625_d9.zip?raw=true) | &nbsp; |
 | Konka V981 | COSMOSx2 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.COSMOSx2.zip?raw=true) | &nbsp; |
