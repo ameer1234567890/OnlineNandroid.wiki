@@ -521,3 +521,5 @@
 | LG G2 L-01F (DoCoMo) | l-01f | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.l-01f.zip?raw=true) | &nbsp; |
 | LG Esteem MS910 (MetroPCS) | ms910 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ms910.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S II Plus GT-I9105 | s2ve | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.s2ve.zip?raw=true) | &nbsp; |
+| Samsung Galaxy S IV Mini GT-I9190 | serrano3g | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.serrano3g.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Music Duos GT-S6012 | ivory | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ivory.zip?raw=true) | &nbsp; |
