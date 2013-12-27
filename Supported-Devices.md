@@ -523,3 +523,6 @@
 | Samsung Galaxy S II Plus GT-I9105 | s2ve | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.s2ve.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S IV Mini GT-I9190 | serrano3g | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.serrano3g.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Music Duos GT-S6012 | ivory | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ivory.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Note III LTE SM-N900A | hlteatt | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hlteatt.zip?raw=true) | &nbsp; |
+| LG Optimus F3 MS659 (MetroPCS) | ms659 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ms659.zip?raw=true) | &nbsp; |
+| LG G2 D801 (T-Mobile) | d801 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d801.zip?raw=true) | &nbsp; |
