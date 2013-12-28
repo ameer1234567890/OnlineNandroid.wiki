@@ -104,7 +104,7 @@
 | ------ | -------- | -------- | ------- |
 | Samsung Galaxy S III (International) GT-I9300 | m0 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.m0.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S III SGH-T999 (T-Mobile) | d2tmo | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d2tmo.zip?raw=true) | &nbsp; |
-| Motorola Atrix 4G MB855 | olympus | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.olympus.zip?raw=true) | &nbsp; |
+| Motorola Atrix 4G MB855 / MB860 | olympus | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.olympus.zip?raw=true) | &nbsp; |
 | Acer Iconia A500 / A501 | picasso | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.picasso.zip?raw=true) | &nbsp; |
 | Motorola Photon 4G MB855 | sunfire | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.sunfire.zip?raw=true) | &nbsp; |
 | LG Optimus Black | p970 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.p970.zip?raw=true) | &nbsp; |
