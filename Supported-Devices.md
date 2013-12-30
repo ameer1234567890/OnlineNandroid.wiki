@@ -528,3 +528,4 @@
 | LG G2 D801 (T-Mobile) | d801 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d801.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Tab 2 10.1 SGH-T779 (T-Mobile) | espresso10tmo | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.espresso10tmo.zip?raw=true) | &nbsp; |
 | ZTE Vital N9810 (Sprint) | quantum | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.quantum.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Fame Duos GT-S6812B | nevisds | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.nevisds.zip?raw=true) | &nbsp; |
