@@ -534,3 +534,5 @@
 | Samsung Galaxy Fame GT-S6810P | nevisp | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.nevisp.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S IV LTE-A SHV-E330S | ks01lteskt | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ks01lteskt.zip?raw=true) | &nbsp; |
 | Motorola Milestone 3 ME863 | umts_solana | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.umts_solana.zip?raw=true) | &nbsp; |
+| Samsung Galaxy S III SCH-S968C (Straight Talk) | d2tfnvzw | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d2tfnvzw.zip?raw=true) | &nbsp; |
+| Kyocera Hydro Elite C6750 | kinetic | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.kinetic.zip?raw=true) | &nbsp; |
