@@ -23,6 +23,7 @@ Online Nandroid uses a file named ``partlayout4nandroid`` for detection unmounta
 	* datadata partition, named as "datadata", if the device has one.
 	* flexrom partition, named as "flexrom", if the device has one.
 	* efs partition, named as "efs", if the device has one.
+	* modem / radio partition, named as modem.
 	* internal sd card, named as "emmc", if the device has one.
 	* All other mounted / mountable partitions.
 
