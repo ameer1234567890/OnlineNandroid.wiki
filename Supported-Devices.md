@@ -536,3 +536,14 @@
 | Motorola Milestone 3 ME863 | umts_solana | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.umts_solana.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S III SCH-S968C (Straight Talk) | d2tfnvzw | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d2tfnvzw.zip?raw=true) | &nbsp; |
 | Kyocera Hydro Elite C6750 | kinetic | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.kinetic.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Note III SM-N900L (Korean Version) | hltelgt | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hltelgt.zip?raw=true) | &nbsp; |
+| ZTE Nubia 5 N5 | n5 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.n5.zip?raw=true) | &nbsp; |
+| LG LG Optimus L7 II P710 | p710 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.p710.zip?raw=true) | &nbsp; |
+| Coby Kyros MID9742-8 | crane_MID9742_sc3052 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.crane_MID9742_sc3052.zip?raw=true) | &nbsp; |
+| LG Optimus G2 LTE F320L (Korean) | f320l | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.f320l.zip?raw=true) | &nbsp; |
+| Enspert Lazer X40E | X40E | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.X40E.zip?raw=true) | &nbsp; |
+| ZTE Grand X LTE T81 | iliamna | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.iliamna.zip?raw=true) | &nbsp; |
+| Kyocera Hydro Edge (Boost Mobile) | C5215 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.C5215.zip?raw=true) | &nbsp; |
+| Motorola Moto G Dual XT1033 | falcon_umtsds | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.falcon_umtsds.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Note II GT-N7102 (China Unicom) | t03gchnduos | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.t03gchnduos.zip?raw=true) | &nbsp; |
+| LG G-Slate V909 (T-Mobile) | v909 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.v909.zip?raw=true) | &nbsp; |
