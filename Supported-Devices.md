@@ -540,7 +540,7 @@
 | ZTE Nubia 5 N5 | n5 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.n5.zip?raw=true) | &nbsp; |
 | LG LG Optimus L7 II P710 | p710 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.p710.zip?raw=true) | &nbsp; |
 | Coby Kyros MID9742-8 | crane_MID9742_sc3052 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.crane_MID9742_sc3052.zip?raw=true) | &nbsp; |
-| LG Optimus G2 LTE F320L (Korean) | f320l | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.f320l.zip?raw=true) | &nbsp; |
+| LG G2 LTE F320L (Korean) | f320l | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.f320l.zip?raw=true) | &nbsp; |
 | Enspert Lazer X40E | X40E | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.X40E.zip?raw=true) | &nbsp; |
 | ZTE Grand X LTE T81 | iliamna | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.iliamna.zip?raw=true) | &nbsp; |
 | Kyocera Hydro Edge (Boost Mobile) | C5215 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.C5215.zip?raw=true) | &nbsp; |
