@@ -547,3 +547,6 @@
 | Motorola Moto G Dual XT1033 | falcon_umtsds | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.falcon_umtsds.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Note II GT-N7102 (China Unicom) | t03gchnduos | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.t03gchnduos.zip?raw=true) | &nbsp; |
 | LG G-Slate V909 (T-Mobile) | v909 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.v909.zip?raw=true) | &nbsp; |
+| Samsung Galaxy S IV LTE+ GT-I9506 | ks01lte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ks01lte.zip?raw=true) | &nbsp; |
+| Asus Memo Pad 10 K00F | K00F | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.K00F.zip?raw=true) | &nbsp; |
+| Pantech Vega N˚6 IM-A860L | ef51l | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ef51l.zip?raw=true) | &nbsp; |
