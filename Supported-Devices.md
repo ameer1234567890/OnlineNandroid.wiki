@@ -550,3 +550,4 @@
 | Samsung Galaxy S IV LTE+ GT-I9506 | ks01lte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ks01lte.zip?raw=true) | &nbsp; |
 | Asus Memo Pad 10 K00F | K00F | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.K00F.zip?raw=true) | &nbsp; |
 | Pantech Vega N˚6 IM-A860L | ef51l | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ef51l.zip?raw=true) | &nbsp; |
+| ZTE Awe N800 (Virgin Mobile) | nex | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.nex.zip?raw=true) | &nbsp; |
