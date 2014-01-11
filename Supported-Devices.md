@@ -551,3 +551,5 @@
 | Asus Memo Pad 10 K00F | K00F | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.K00F.zip?raw=true) | &nbsp; |
 | Pantech Vega N˚6 IM-A860L | ef51l | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ef51l.zip?raw=true) | &nbsp; |
 | ZTE Awe N800 (Virgin Mobile) | nex | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.nex.zip?raw=true) | &nbsp; |
+| Samsung Galaxy S III Mini SM-G730V (Verizon) | goldenltevzw | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.goldenltevzw.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Ace 3 Duos GT-S7272 | logands | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.logands.zip?raw=true) | &nbsp; |
