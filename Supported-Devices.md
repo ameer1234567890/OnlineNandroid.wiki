@@ -555,3 +555,4 @@
 | Samsung Galaxy Ace 3 Duos GT-S7272 | logands | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.logands.zip?raw=true) | &nbsp; |
 | ZTE TMN Smart A60 | kiska | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.kiska.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S IV Mini SCH-I435 (Verizon) | serranoltevzw | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.serranoltevzw.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Proclaim SCH-S720C | SCH-S720C | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.SCH-S720C.zip?raw=true) | &nbsp; |
