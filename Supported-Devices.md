@@ -556,3 +556,11 @@
 | ZTE TMN Smart A60 | kiska | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.kiska.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S IV Mini SCH-I435 (Verizon) | serranoltevzw | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.serranoltevzw.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Proclaim SCH-S720C | SCH-S720C | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.SCH-S720C.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Stratosphere II SCH-I415 (Verizon) | aegis2vzw | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.aegis2vzw.zip?raw=true) | &nbsp; |
+| Samsung Galaxy S IV Mini Duos GT-I9192 | serranods | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.serranods.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Tab 3 7.0 SM-T211 | lt023g | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.lt023g.zip?raw=true) | &nbsp; |
+| Samsung Galaxy S IV SHV-E300K (Korean Version) | jaltektt | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.jaltektt.zip?raw=true) | &nbsp; |
+| Samsung Galaxy S III SHV-E210K (Korean Version) | c1ktt | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.c1ktt.zip?raw=true) | &nbsp; |
+| LG G Pad 8.3 V510 (Google Play Edition) | v510 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.v510.zip?raw=true) | &nbsp; |
+| ZTE Overture Z995 | becky | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.becky.zip?raw=true) | &nbsp; |
+| Samsung Galaxy S Duos 2 GT-S7582 | kyleprods | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.kyleprods.zip?raw=true) | &nbsp; |
