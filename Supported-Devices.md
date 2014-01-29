@@ -566,3 +566,4 @@
 | Samsung Galaxy S Duos 2 GT-S7582 | kyleprods | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.kyleprods.zip?raw=true) | &nbsp; |
 | Huawei Vitria Y301A2 (MetroPCS) | hwY301A2 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hwY301A2.zip?raw=true) | &nbsp; |
 | HTC Desire 601 | zara | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.zara.zip?raw=true) | &nbsp; |
+| Samsung Galaxy S III SPH-L710 (Virgin Mobile) | d2vmu | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d2vmu.zip?raw=true) | &nbsp; |
