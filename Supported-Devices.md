@@ -564,3 +564,6 @@
 | LG G Pad 8.3 V510 (Google Play Edition) | v510 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.v510.zip?raw=true) | &nbsp; |
 | ZTE Overture Z995 | becky | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.becky.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S Duos 2 GT-S7582 | kyleprods | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.kyleprods.zip?raw=true) | &nbsp; |
+| Huawei Vitria Y301A2 (MetroPCS) | hwY301A2 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hwY301A2.zip?raw=true) | &nbsp; |
+| HTC Desire 601 | zara | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.zara.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Note III LTE-A SM-N900S | hlteskt | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hlteskt.zip?raw=true) | &nbsp; |
