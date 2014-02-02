@@ -567,3 +567,8 @@
 | Huawei Vitria Y301A2 (MetroPCS) | Y301A2 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.Y301A2.zip?raw=true) | &nbsp; |
 | HTC Desire 601 | zara | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.zara.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S III SPH-L710 (Virgin Mobile) | d2vmu | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d2vmu.zip?raw=true) | &nbsp; |
+| LG Optimus F3 P659 | p659 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.p659.zip?raw=true) | &nbsp; |
+| Samsung Rugby Pro SGH-I547C (Canada) | comanchecan | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.comanchecan.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Tab 3 7.0 SM-T217S (Sprint) | lt02ltespr | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.lt02ltespr.zip?raw=true) | &nbsp; |
+| LG Optimus L9 P765 | p765 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.p765.zip?raw=true) | &nbsp; |
+| ZTE Boost Warp 4G N9510 | warplte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.warplte.zip?raw=true) | &nbsp; |
