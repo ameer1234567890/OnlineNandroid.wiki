@@ -572,3 +572,13 @@
 | Samsung Galaxy Tab 3 7.0 SM-T217S (Sprint) | lt02ltespr | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.lt02ltespr.zip?raw=true) | &nbsp; |
 | LG Optimus L9 P765 | p765 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.p765.zip?raw=true) | &nbsp; |
 | ZTE Boost Warp 4G N9510 | warplte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.warplte.zip?raw=true) | &nbsp; |
+| Huawei Prism II | u8686 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.u8686.zip?raw=true) | &nbsp; |
+| Huawei Valiant (MetroPCS) | Y301A1 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.Y301A1.zip?raw=true) | &nbsp; |
+| LG G Flex D958 | d958 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d958.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Note 10.1 SM-P601 | lt033g | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.lt033g.zip?raw=true) | &nbsp; |
+| Huawei Ascend G740-L00 | G740-L00 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.G740-L00.zip?raw=true) | &nbsp; |
+| LG Escape P870 | p870 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.p870.zip?raw=true) | &nbsp; |
+| Huawei Ascend D1 quad XL U9510E | u9510e | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.u9510e.zip?raw=true) | &nbsp; |
+| Samsung Galaxy S II (Virgin Mobile) | SPH-D710VMUB | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.SPH-D710VMUB.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Note III SM-N900R4 (US Cellular) | hlteusc | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hlteusc.zip?raw=true) | &nbsp; |
+| Sony Xperia Z1 Compact D5503 | D5503 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.D5503.zip?raw=true) | &nbsp; |
