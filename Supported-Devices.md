@@ -582,3 +582,12 @@
 | Samsung Galaxy S II (Virgin Mobile) | SPH-D710VMUB | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.SPH-D710VMUB.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Note III SM-N900R4 (US Cellular) | hlteusc | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hlteusc.zip?raw=true) | &nbsp; |
 | Sony Xperia Z1 Compact D5503 | D5503 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.D5503.zip?raw=true) | &nbsp; |
+| ZTE Flash N9500 (Sprint) | gordon | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.gordon.zip?raw=true) | &nbsp; |
+| LG Mach LS860 (Sprint) | ls860 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ls860.zip?raw=true) | &nbsp; |
+| LG Optimus F6 MS500 (MetroPCS) | ms500 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ms500.zip?raw=true) | &nbsp; |
+| Samsung Galaxy S IV Mini SCH-R890 (US Cellular) | serranolteusc | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.serranolteusc.zip?raw=true) | &nbsp; |
+| Samsung Galaxy S III Mini SM-G730W8 (Canada) | goldenltebmc | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.goldenltebmc.zip?raw=true) | &nbsp; |
+| Asus Transformer Pad TF701T | K00C | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.K00C.zip?raw=true) | &nbsp; |
+| Motorola Droid 2 Global (Verizon) | cdma_droid2we | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.cdma_droid2we.zip?raw=true) | &nbsp; |
+| LG Optimus Regard LW770 | lw770 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.lw770.zip?raw=true) | &nbsp; |
+| Sony Xperia Tablet Z LTE SGP321 | pollux | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.pollux.zip?raw=true) | &nbsp; |
