@@ -599,3 +599,4 @@
 | Samsung Galaxy Tab 3 7.0 SM-T215 | lt02lte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.lt02lte.zip?raw=true) | &nbsp; |
 | ZTE Blade Apex | oceanus | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.oceanus.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Tab 3 8.0 SM-T311 | lt013g | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.lt013g.zip?raw=true) | &nbsp; |
+| LG G2 D802T | d802t | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d802t.zip?raw=true) | &nbsp; |
