@@ -591,3 +591,11 @@
 | Motorola Droid 2 Global (Verizon) | cdma_droid2we | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.cdma_droid2we.zip?raw=true) | &nbsp; |
 | LG Optimus Regard LW770 | lw770 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.lw770.zip?raw=true) | &nbsp; |
 | Sony Xperia Tablet Z LTE SGP321 | pollux | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.pollux.zip?raw=true) | &nbsp; |
+| Kyocera Hydro XTRM (MetroPCS) | C6522N | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.C6522N.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Core Plus SM-G350 | cs02 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.cs02.zip?raw=true) | &nbsp; |
+| ZTE Force N9100 | hayes | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hayes.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Music GT-S6010 / GT-S6010L | ivoryss | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ivoryss.zip?raw=true) | &nbsp; |
+| Huawei Ascend Y201 Pro | u8666E-1 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.u8666E-1.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Tab 3 7.0 SM-T215 | lt02lte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.lt02lte.zip?raw=true) | &nbsp; |
+| ZTE Blade Apex | oceanus | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.oceanus.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Tab 3 8.0 SM-T311 | lt013g | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.lt013g.zip?raw=true) | &nbsp; |
