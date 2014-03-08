@@ -600,3 +600,8 @@
 | ZTE Blade Apex | oceanus | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.oceanus.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Tab 3 8.0 SM-T311 | lt013g | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.lt013g.zip?raw=true) | &nbsp; |
 | LG G2 D802T | d802t | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d802t.zip?raw=true) | &nbsp; |
+| Oppo Finder X907 | x907 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.x907.zip?raw=true) | &nbsp; |
+| ZTE Radiant Z740 | metis | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.metis.zip?raw=true) | &nbsp; |
+| Huawei Honor 3 HN3-U00 | hn3-u00 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hn3-u00.zip?raw=true) | &nbsp; |
+| Motorola IronRock XT626 | umts_irock | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.umts_irock.zip?raw=true) | &nbsp; |
+| Samsung Galaxy S IV Mini SGH-I257M | serranoltebmc | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.serranoltebmc.zip?raw=true) | &nbsp; |
