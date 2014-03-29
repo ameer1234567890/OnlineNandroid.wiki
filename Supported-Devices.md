@@ -610,3 +610,12 @@
 | Samsung Galaxy S IV SPH-L720T (Sprint) | jflterefreshspr | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.jflterefreshspr.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Trend Plus GT-S7580 | kylepro | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.kylepro.zip?raw=true) | &nbsp; |
 | Kindle Fire HD 8.9 | jem | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.jem.zip?raw=true) | &nbsp; |
+| ZTE Grand S Flex | iris | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.iris.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Tab Pro 8.4 SM-T320 | mondrianwifi | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.mondrianwifi.zip?raw=true) | &nbsp; |
+| Motorola Moto G XT1031 | falcon_cdma | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.falcon_cdma.zip?raw=true) | &nbsp; |
+| Asus PadFone Infinity A86 T004 | a86 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.a86.zip?raw=true) | &nbsp; |
+| LG Optimus L9 II D605 | d605 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d605.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Ace 3 GT-S7275R | loganrelte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.loganrelte.zip?raw=true) | &nbsp; |
+| Samsung Galaxy S IV Zoom SM-C101 | mproject3g | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.mproject3g.zip?raw=true) | &nbsp; |
+| LG G2 D803 | d803 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d803.zip?raw=true) | &nbsp; |
+| Asus PadFone Infinity A80 | a80 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.a80.zip?raw=true) | &nbsp; |
