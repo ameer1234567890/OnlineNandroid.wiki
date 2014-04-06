@@ -619,3 +619,9 @@
 | Samsung Galaxy S IV Zoom SM-C101 | mproject3g | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.mproject3g.zip?raw=true) | &nbsp; |
 | LG G2 D803 | d803 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d803.zip?raw=true) | &nbsp; |
 | Asus PadFone Infinity A80 | a80 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.a80.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Note Pro 12.2 SM-P900 | v1awifi | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.v1awifi.zip?raw=true) | &nbsp; |
+| Samsung Galaxy S III GT-I9300 (China) | m0chn | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.m0chn.zip?raw=true) | &nbsp; |
+| HTC One M8 831C | m8whl | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.m8whl.zip?raw=true) | &nbsp; |
+| Samsung Galaxy S III Mini SM-G730A | goldenlteatt | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.goldenlteatt.zip?raw=true) | &nbsp; |
+| Motorola Bravo MB520 | umts_kobe | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.umts_kobe.zip?raw=true) | &nbsp; |
+| LG G Flex D959 | d959 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d959.zip?raw=true) | &nbsp; |
