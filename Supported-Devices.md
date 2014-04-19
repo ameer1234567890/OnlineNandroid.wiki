@@ -625,3 +625,11 @@
 | Samsung Galaxy S III Mini SM-G730A | goldenlteatt | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.goldenlteatt.zip?raw=true) | &nbsp; |
 | Motorola Bravo MB520 | umts_kobe | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.umts_kobe.zip?raw=true) | &nbsp; |
 | LG G Flex D959 | d959 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d959.zip?raw=true) | &nbsp; |
+| LG Optimus L3 II E430 | e430 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.e430.zip?raw=true) | &nbsp; |
+| LG Spectrum II 4G VS930 (Verizon) | vs930 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.vs930.zip?raw=true) | &nbsp; |
+| Samsung Galaxy S 5 SM-G900F | klte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.klte.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Tab Pro 10.1 SM-T520 | picassowifi | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.picassowifi.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Discover SCH-R740C (Cricket) | amazing3gcri | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.amazing3gcri.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Pocket Plus GT-S5301 | coriplus | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.coriplus.zip?raw=true) | &nbsp; |
+| HTC One M8 | m8 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.m8.zip?raw=true) | &nbsp; |
+| LG G Flex D955 | d955 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d955.zip?raw=true) | &nbsp; |
