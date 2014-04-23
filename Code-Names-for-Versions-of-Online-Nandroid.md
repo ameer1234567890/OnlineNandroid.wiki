@@ -8,3 +8,4 @@ Below is a list of code names and their ultimate version numbers.
 * Aisha - Version 7.5x
 * Liusha - Version 8.xx
 * Shifu - Version 9.xx
+* Isha - Current beta
