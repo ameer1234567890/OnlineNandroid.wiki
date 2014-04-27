@@ -633,3 +633,8 @@
 | Samsung Galaxy Pocket Plus GT-S5301 | coriplus | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.coriplus.zip?raw=true) | &nbsp; |
 | HTC One M8 | m8 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.m8.zip?raw=true) | &nbsp; |
 | LG G Flex D955 | d955 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d955.zip?raw=true) | &nbsp; |
+| Samsung Galaxy S 5 SM-G900R4 (US Cellular) | klteusc | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.klteusc.zip?raw=true) | &nbsp; |
+| Samsung Galaxy S 5 SM-G900P (Sprint) | kltespr | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.kltespr.zip?raw=true) | &nbsp; |
+| LG Optimus F5 P875 | p875 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.p875.zip?raw=true) | &nbsp; |
+| LG Optimus L3 II Dual E435f | e435f | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.e435f.zip?raw=true) | &nbsp; |
+| Kyocera Torque E6710 | e6710 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.e6710.zip?raw=true) | &nbsp; |
