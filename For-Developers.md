@@ -29,6 +29,7 @@
 -md, --md5-disable            disable md5 generation (for TWRP only)
 -ce, --compression-enable     enable compression (for TWRP only)
 -cd, --compression-disable    disable compression (for TWRP only)
+-cg, --compression-gzip       enable compression and use gzip (TWRP only)
 -c, --custom NAME             specify a custom backup name
 -s, --storage MEDIA           specify an alternate storage media to backup
 -e, --sd-ext-path PATH        specify path to sd-ext partition
@@ -43,6 +44,7 @@
 -pp, --progress-percent         show percentage progress indicator (default)
 -pd, --progress-dot             show dot progress indicator
 -d, --device-id                 return device id used by TWRP
+-ds, --set-device-id            set device id used by TWRP
 -xd, --exclude-dalvik           exclude dalvik-cache from backup
 -xg, --exclude-gmusic           exclude Google Music files from backup
 ```
@@ -100,18 +102,19 @@ Usage: onandroid -a <partitions>
   w: wimax (for Samsung devices)
   l: appslog (for HTC and Sony (Ericsson) devices)
   g: kernel
+  q: modem
+  v: Trim Area / TA (for Sony devices)
   s: system
   d: data
   c: cache
   t: datadata (for some Samsung devices)
+  j: data/data (for HTC devices)
   e: efs (for Samsung devices)
   o: preload (for Samsung devices)
   u: .cust_backup (for Huawei devices)
   f: flexrom (for Acer devices)
   h: custpack (for Alcatel devices)
   i: mobile_info (for Alcatel devices)
-  p: boot (for HP Touchpad)
-  n: boot (for Nook Color)
   a: android_secure
   x: sd-ext
 ```
