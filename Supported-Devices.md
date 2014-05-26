@@ -2,7 +2,7 @@
 
   * **WARNING: Do not flash a zip file which is not for your device. If you are unsure, ask me [here](https://github.com/ameer1234567890/OnlineNandroid/issues/2)**
   * For Developers: The raw format list can be used as a reference for patch files. Patch files in raw format in github repository are in the form: `https://raw.github.com/ameer1234567890/OnlineNandroid/master/part_layouts/raw/partlayout4nandroid.codename`, where codename is the codename for the specific device.
-  * An alternative list which is sort-able and filter-able, can be found [here](http://ameer1234567890.tk/on/).
+  * An alternative list which is sort-able and filter-able, can be found [here](http://ameer.io/pages/on/).
 
 * **MTD Based Devices** - Online Nandroid Officially Supports the below MTD based devices. These devices do not require any patch file to be installed.
 
