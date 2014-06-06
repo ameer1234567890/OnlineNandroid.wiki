@@ -645,7 +645,7 @@
 | Samsung galaxy Grand 2 Duos SM-G7102T | ms013gdtv | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ms013gdtv.zip?raw=true) | &nbsp; |
 | LG G2 D805 | d805 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d805.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S 5 SM-G900T (T-Mobile) | kltetmo | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.kltetmo.zip?raw=true) | &nbsp; |
-| Sony Xperia Z2 D6502 / / D6543 | D6503 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.D6503.zip?raw=true) | &nbsp; |
+| Sony Xperia Z2 D6502 / D6503 / D6543 | sirius | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.sirius.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S II (Docomo) | SC-02C | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.SC-02C.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S 5 SM-G900W8 (Canada) | kltecan | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.kltecan.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Note III SM-N9007 | htdlte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.htdlte.zip?raw=true) | &nbsp; |
@@ -661,7 +661,7 @@
 | LG L90 D400 | d400 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d400.zip?raw=true) | &nbsp; |
 | LG G2 D805 | d805 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d805.zip?raw=true) | &nbsp; |
 | Oppo Find 7A | find7a | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.find7a.zip?raw=true) | &nbsp; |
-| Oppo N1 | N1 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.N1.zip?raw=true) | &nbsp; |
+| Oppo N1 | oppoN1 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.oppoN1.zip?raw=true) | &nbsp; |
 | Nokia X | nokiax | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.nokiax.zip?raw=true) | &nbsp; |
 | Nokia XL | nokiaxl | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.nokiaxl.zip?raw=true) | &nbsp; |
 | Motorola Moto E XT1021 | condor_umts | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.condor_umts.zip?raw=true) | &nbsp; |
