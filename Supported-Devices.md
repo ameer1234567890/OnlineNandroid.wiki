@@ -664,3 +664,11 @@
 | Oppo N1 | N1 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.N1.zip?raw=true) | &nbsp; |
 | Nokia X | nokiax | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.nokiax.zip?raw=true) | &nbsp; |
 | Nokia XL | nokiaxl | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.nokiaxl.zip?raw=true) | &nbsp; |
+| Motorola Moto E XT1021 | condor_umts | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.condor_umts.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Note 10.1 SM-P600 (2014 Edition) | lt03wifi | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.lt03wifi.zip?raw=true) | &nbsp; |
+| LG Optimus Vu P895 | p895 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.p895.zip?raw=true) | &nbsp; |
+| Sony Xperia Z2 Tablet SGP521 | castor | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.castor.zip?raw=true) | &nbsp; |
+| HTC One Mini | m4 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.m4.zip?raw=true) | &nbsp; |
+| Xiaomi MI 3W | cancro | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.cancro.zip?raw=true) | &nbsp; |
+| Motorola Moto G (Google Play Edition) | falcon_gpe | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.falcon_gpe.zip?raw=true) | &nbsp; |
+| Xiaomi Redmi 1SW | armani | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.armani.zip?raw=true) | &nbsp; |
