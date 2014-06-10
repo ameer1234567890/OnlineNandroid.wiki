@@ -581,7 +581,7 @@
 | Huawei Ascend D1 quad XL U9510E | u9510e | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.u9510e.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S II (Virgin Mobile) | SPH-D710VMUB | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.SPH-D710VMUB.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Note III SM-N900R4 (US Cellular) | hlteusc | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hlteusc.zip?raw=true) | &nbsp; |
-| Sony Xperia Z1 Compact D5503 | D5503 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.D5503.zip?raw=true) | &nbsp; |
+| Sony Xperia Z1 Compact D5503 | amami | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.amami.zip?raw=true) | &nbsp; |
 | ZTE Flash N9500 (Sprint) | gordon | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.gordon.zip?raw=true) | &nbsp; |
 | LG Mach LS860 (Sprint) | ls860 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ls860.zip?raw=true) | &nbsp; |
 | LG Optimus F6 MS500 (MetroPCS) | ms500 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ms500.zip?raw=true) | &nbsp; |
@@ -650,7 +650,6 @@
 | Samsung Galaxy S 5 SM-G900W8 (Canada) | kltecan | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.kltecan.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Note III SM-N9007 | htdlte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.htdlte.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Note Pro 12.2 LTE SM-P905 | viennalte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.viennalte.zip?raw=true) | &nbsp; |
-| Sony Xperia M C2004 / C2005 | C2005 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.C2005.zip?raw=true) | &nbsp; |
 | Huawei Ascend P2 P2-6011 | p2-6011 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.p2-6011.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S 5 SM-G900H | k3g | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.k3g.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Ace 3 3G GT-S7270L | logan | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.logan.zip?raw=true) | &nbsp; |
