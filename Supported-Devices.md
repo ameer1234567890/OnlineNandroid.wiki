@@ -671,3 +671,4 @@
 | Xiaomi MI 3W | cancro | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.cancro.zip?raw=true) | &nbsp; |
 | Motorola Moto G (Google Play Edition) | falcon_gpe | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.falcon_gpe.zip?raw=true) | &nbsp; |
 | Xiaomi Redmi 1SW | armani | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.armani.zip?raw=true) | &nbsp; |
+| Motorola Moto E Dual XT1022 / XT 1025 | condor_umtsds | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.condor_umtsds.zip?raw=true) | &nbsp; |
