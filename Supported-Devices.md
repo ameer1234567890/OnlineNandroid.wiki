@@ -671,7 +671,7 @@
 | Xiaomi MI 3W | cancro | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.cancro.zip?raw=true) | &nbsp; |
 | Motorola Moto G (Google Play Edition) | falcon_gpe | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.falcon_gpe.zip?raw=true) | &nbsp; |
 | Xiaomi Redmi 1SW | armani | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.armani.zip?raw=true) | &nbsp; |
-| Motorola Moto E Dual XT1022 / XT 1025 | condor_umtsds | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.condor_umtsds.zip?raw=true) | &nbsp; |
+| Motorola Moto E Dual XT1022 / XT1025 | condor_umtsds | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.condor_umtsds.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S 5 SM-G900A (AT&T) | klteatt | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.klteatt.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S III LTE SGH-T999L (T-Mobile) | d2ltetmo | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d2ltetmo.zip?raw=true) | &nbsp; |
 | Micromax Canvas Elanza A121 | a121 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.a121.zip?raw=true) | &nbsp; |
