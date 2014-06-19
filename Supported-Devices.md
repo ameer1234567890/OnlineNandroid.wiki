@@ -682,3 +682,5 @@
 | Huawei Ascend Y530 | hwy530 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hwy530.zip?raw=true) | &nbsp; |
 | LG L90 Dual D410 | d410 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d410.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S III LTE SHV-E210S | c1skt | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.c1skt.zip?raw=true) | &nbsp; |
+| LG L90 D415 (T-Mobile) | d415 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d415.zip?raw=true) | &nbsp; |
+| Samsung galaxy Tab Pro 8.4 SM-T325 | mondrianlte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.mondrianlte.zip?raw=true) | &nbsp; |
