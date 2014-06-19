@@ -329,7 +329,7 @@
 | Konka W990 | w990 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.w990.zip?raw=true) | &nbsp; |
 | Micromax Canvas 2 A110 | a110 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.a110.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S Relay 4G SGH-T699 (T-Mobile) | apexqtmo | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.apexqtmo.zip?raw=true) | &nbsp; |
-| Huawei Ascend Y201 Pro | hwu666epro | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hwu666epro.zip?raw=true) | &nbsp; |
+| Huawei Ascend Y201 Pro | hwu8666epro | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hwu8666epro.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S II SCH-R760X (CDMA Generic) | SCH-R760X | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.SCH-R760X.zip?raw=true) | &nbsp; |
 | Huawei Ascend G300 | hwu8815 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.hwu8815.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S III SPH-L710 (Cspire) | d2spi | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d2spi.zip?raw=true) | &nbsp; |
@@ -423,7 +423,7 @@
 | LG Optimus F3 LS720 | ls720 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ls720.zip?raw=true) | &nbsp; |
 | Sony Xperia Z Ultra C6802 / C6806 / C6843 / C6833 (LTE) | togari | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.togari.zip?raw=true) | &nbsp; |
 | ZTE Engage LT (Cricket) | N8000 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.N8000.zip?raw=true) | &nbsp; |
-| Sony Xperia SP C5302 / C5303 / C5306 | huashan | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.C5303.zip?raw=true) | &nbsp; |
+| Sony Xperia SP C5302 / C5303 / C5306 | huashan | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.huashan.zip?raw=true) | &nbsp; |
 | Samsung Galaxy Ace GT-S5830M | cooperve | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.cooperve.zip?raw=true) | &nbsp; |
 | Samsung Exhibit SGH-T599V (Canada) | codinavid | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.codinavid.zip?raw=true) | &nbsp; |
 | Bmorn Tablet m2 TP714AQ | fiber-a31std7m1g | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.fiber-a31std7m1g.zip?raw=true) | &nbsp; |
@@ -548,7 +548,7 @@
 | Samsung Galaxy Note II GT-N7102 (China Unicom) | t03gchnduos | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.t03gchnduos.zip?raw=true) | &nbsp; |
 | LG G-Slate V909 (T-Mobile) | v909 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.v909.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S IV LTE+ GT-I9506 | ks01lte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ks01lte.zip?raw=true) | &nbsp; |
-| Asus Memo Pad 10 K00F | K00F | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.K00F.zip?raw=true) | &nbsp; |
+| Asus Memo Pad 10 | me102a | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.me102a.zip?raw=true) | &nbsp; |
 | Pantech Vega N˚6 IM-A860L | ef51l | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ef51l.zip?raw=true) | &nbsp; |
 | ZTE Awe N800 (Virgin Mobile) | nex | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.nex.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S III Mini SM-G730V (Verizon) | goldenltevzw | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.goldenltevzw.zip?raw=true) | &nbsp; |
@@ -587,7 +587,7 @@
 | LG Optimus F6 MS500 (MetroPCS) | ms500 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ms500.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S IV Mini SCH-R890 (US Cellular) | serranolteusc | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.serranolteusc.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S III Mini SM-G730W8 (Canada) | goldenltebmc | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.goldenltebmc.zip?raw=true) | &nbsp; |
-| Asus Transformer Pad TF701T | K00C | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.K00C.zip?raw=true) | &nbsp; |
+| Asus Transformer Pad TF701T | tf701t | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.tf701t.zip?raw=true) | &nbsp; |
 | Motorola Droid 2 Global (Verizon) | cdma_droid2we | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.cdma_droid2we.zip?raw=true) | &nbsp; |
 | LG Optimus Regard LW770 | lw770 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.lw770.zip?raw=true) | &nbsp; |
 | Sony Xperia Tablet Z LTE SGP321 | pollux | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.pollux.zip?raw=true) | &nbsp; |
