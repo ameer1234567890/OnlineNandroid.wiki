@@ -675,3 +675,11 @@
 | Samsung Galaxy S 5 SM-G900A (AT&T) | klteatt | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.klteatt.zip?raw=true) | &nbsp; |
 | Samsung Galaxy S III LTE SGH-T999L (T-Mobile) | d2ltetmo | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d2ltetmo.zip?raw=true) | &nbsp; |
 | Micromax Canvas Elanza A121 | a121 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.a121.zip?raw=true) | &nbsp; |
+| HTC One M8 (Verizon) | m8wl | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.m8wl.zip?raw=true) | &nbsp; |
+| Sony Z1s (T-Mobile) | C6916 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.C6916.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Tab Pro 12.2 LTE SM-T905 | v2lte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.v2lte.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Ace II X GT-S7560M | kylessopen | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.kylessopen.zip?raw=true) | &nbsp; |
+| LG G2 Mini D620 | d620 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d620.zip?raw=true) | &nbsp; |
+| Huawei Ascend Y530 | y530 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.y530.zip?raw=true) | &nbsp; |
+| LG L90 Dual D410 | d410 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d410.zip?raw=true) | &nbsp; |
+| Samsung Galaxy S III LTE SHV-E210S | c1skt | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.c1skt.zip?raw=true) | &nbsp; |
