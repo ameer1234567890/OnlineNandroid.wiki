@@ -684,3 +684,7 @@
 | Samsung Galaxy S III LTE SHV-E210S | c1skt | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.c1skt.zip?raw=true) | &nbsp; |
 | LG L90 D415 (T-Mobile) | d415 | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.d415.zip?raw=true) | &nbsp; |
 | Samsung galaxy Tab Pro 8.4 SM-T325 | mondrianlte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.mondrianlte.zip?raw=true) | &nbsp; |
+| Asus Memo pad FHD10 | me302kl | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.me302kl.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Grand 2 LTE SM-G7105 | ms01lte | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.ms01lte.zip?raw=true) | &nbsp; |
+| Samsung Galaxy S 5 SM-G900R6 (Appalachian Wireless) | kltelra | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.kltelra.zip?raw=true) | &nbsp; |
+| Samsung Galaxy Tab 4 10.1 SM-T537A (AT&T) | matisselteatt | [Download](https://github.com/ameer1234567890/OnlineNandroid/blob/master/part_layouts/zip/part_detect_tool.matisselteatt.zip?raw=true) | &nbsp; |
