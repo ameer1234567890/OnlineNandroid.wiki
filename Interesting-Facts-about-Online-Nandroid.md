@@ -6,7 +6,7 @@
 * Online Nandroid was initially created for my personal use, since I could not bear with having to reboot and be offline every time I run a backup, which happens quite commonly. It was since released to public.
 * I do not remember why and how I selected the name "Online Nandroid".
 * I have 3 android devices on which I test any new versions of Online Nandroid.
-	* Sony Ericsson Xperia Pro - with CWM
+	* Samsung Relay 4G (Unlocked) - with CWM and TWRP
 	* Samsung Captivate Glide (Unlocked) - with CWM and TWRP
 	* MSI Windpad Enjoy 7 Plus - with no custom recovery, at the moment. I got this device recently.
 * XDA community and other helpful users do most of the testing for new versions of Online Nandroid.
