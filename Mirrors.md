@@ -1,6 +1,6 @@
 Online Nandroid's git repository is also mirrored at:
 * https://github.com/ameer1234567890/OnlineNandroid [Primary]
-* https://gitlab.com/ameer1234567890/OnlineNandroid
+* https://gitlab.com/ameer1234567890/onlinenandroid
 * https://bitbucket.org/ameer1234567890/onlinenandroid
 * https://git.sphere.ly/ameer1234567890/OnlineNandroid
 
