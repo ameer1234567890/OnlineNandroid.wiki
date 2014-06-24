@@ -688,3 +688,4 @@
 | Samsung Galaxy Grand 2 LTE SM-G7105 | ms01lte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ms01lte.zip) |
 | Samsung Galaxy S 5 SM-G900R6 (Appalachian Wireless) | kltelra | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.kltelra.zip) |
 | Samsung Galaxy Tab 4 10.1 SM-T537A (AT&T) | matisselteatt | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.matisselteatt.zip) |
+| Samsung Galaxy Note 3 Neo Duos SM-N7502 | hl3gds | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hl3gds.zip)|
