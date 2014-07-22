@@ -367,7 +367,7 @@
 | Samsung Galaxy S IV (Bell Mobility) | jfltecan | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.jfltecan.zip) |
 | Samsung Galaxy S IV (US Cellular) | jflteusc | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.jflteusc.zip) |
 | Samsung Galaxy S IV SGH-M919 (T-Mobile) | jfltetmo | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.jfltetmo.zip) |
-| Samsung Galaxy S IV (AT&T) | jflteatt | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.jflteatt.zip) |
+| Samsung Galaxy S IV SGH-I337 (AT&T) | jflteatt | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.jflteatt.zip) |
 | Samsung Galaxy S IV GT-I9500 (International) | ja3g | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ja3g.zip) |
 | LG Optimus L9 P760 | p760 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.p760.zip) |
 | Pantech Discover P9090 (AT&T) | magnus | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.magnus.zip) |
@@ -626,7 +626,7 @@
 | LG G Flex D959 | d959 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d959.zip) |
 | LG Optimus L3 II E430 | e430 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.e430.zip) |
 | LG Spectrum II 4G VS930 (Verizon) | vs930 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.vs930.zip) |
-| Samsung Galaxy S 5 SM-G900F | klte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.klte.zip) |
+| Samsung Galaxy S 5 SM-G900F / SM-G900I | klte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.klte.zip) |
 | Samsung Galaxy Tab Pro 10.1 SM-T520 | picassowifi | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.picassowifi.zip) |
 | Samsung Galaxy Discover SCH-R740C (Cricket) | amazing3gcri | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.amazing3gcri.zip) |
 | Samsung Galaxy Pocket Plus GT-S5301 | coriplus | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.coriplus.zip) |
