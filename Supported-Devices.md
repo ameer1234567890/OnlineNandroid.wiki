@@ -701,4 +701,4 @@
 | Samsung Galaxy Tab 4 8.0 LTE SM-T335 | milletlte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.milletlte.zip)|
 | Samsung Galaxy Tab 4 8.0 Wifi SM-T330NU | milletwifiue | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.milletwifiue.zip)|
 | Lenovo Vibe Z K910 | kiton | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.kiton.zip)|
-| Optimus L70 MS323 (MetroPCS) | LG | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.LG.zip)|
+| Optimus L70 MS323 (MetroPCS) | ms323 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ms323.zip)|
