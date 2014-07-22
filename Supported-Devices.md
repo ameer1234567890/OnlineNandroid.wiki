@@ -690,3 +690,15 @@
 | Samsung Galaxy Tab 4 10.1 SM-T537A (AT&T) | matisselteatt | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.matisselteatt.zip) |
 | Samsung Galaxy Note 3 Neo Duos SM-N7502 | hl3gds | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hl3gds.zip)|
 | OnePlus One | a0001 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.a0001.zip)|
+| Samsung galaxy S III SHW-M440S (Korean) | m0skt | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.m0skt.zip)|
+| Samsung Galaxy Tab 3 7.0 SM-T217A (AT&T) | lt02lteatt | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.lt02lteatt.zip)|
+| Samsung Galaxy Note 3 Neo SM-N750 | hl3g | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hl3g.zip)|
+| LG Volt LS740 | ls740 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ls740.zip)|
+| LG F70 D315 | d315 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d315.zip)|
+| Samsung Galaxy Ace Style SM-S765C (Straight Talk) | heat3gtfnvzw | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.heat3gtfnvzw.zip)|
+| Oppo Find7 | find7 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.find7.zip)|
+| Samsung Galaxy Grand 2 SM-G7102 | ms013g | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ms013g.zip)|
+| Samsung Galaxy Tab 4 8.0 LTE SM-T335 | milletlte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.milletlte.zip)|
+| Samsung Galaxy Tab 4 8.0 Wifi SM-T330NU | milletwifiue | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.milletwifiue.zip)|
+| Lenovo Vibe Z K910 | kiton | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.kiton.zip)|
+| Optimus L70 MS323 (MetroPCS) | LG | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.LG.zip)|
