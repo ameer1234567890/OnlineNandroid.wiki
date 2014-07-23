@@ -688,11 +688,11 @@
 | Samsung Galaxy Grand 2 LTE SM-G7105 | ms01lte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ms01lte.zip) |
 | Samsung Galaxy S 5 SM-G900R6 (Appalachian Wireless) | kltelra | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.kltelra.zip) |
 | Samsung Galaxy Tab 4 10.1 SM-T537A (AT&T) | matisselteatt | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.matisselteatt.zip) |
-| Samsung Galaxy Note 3 Neo Duos SM-N7502 | hl3gds | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hl3gds.zip)|
+| Samsung Galaxy Note III Neo Duos SM-N7502 | hl3gds | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hl3gds.zip)|
 | OnePlus One | a0001 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.a0001.zip)|
 | Samsung galaxy S III SHW-M440S (Korean) | m0skt | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.m0skt.zip)|
 | Samsung Galaxy Tab 3 7.0 SM-T217A (AT&T) | lt02lteatt | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.lt02lteatt.zip)|
-| Samsung Galaxy Note 3 Neo SM-N750 | hl3g | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hl3g.zip)|
+| Samsung Galaxy Note III Neo SM-N750 | hl3g | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hl3g.zip)|
 | LG Volt LS740 | ls740 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ls740.zip)|
 | LG F70 D315 | d315 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d315.zip)|
 | Samsung Galaxy Ace Style SM-S765C (Straight Talk) | heat3gtfnvzw | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.heat3gtfnvzw.zip)|
