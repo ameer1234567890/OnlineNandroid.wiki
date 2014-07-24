@@ -434,14 +434,14 @@
 | Motorola Moto X XT1052 / XT1053 / XT1055 / XT1056 / XT1058 / XT1060 | ghost | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ghost.zip) |
 | Samsung Galaxy Express GT-I8730 | expresslte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.expresslte.zip) |
 | LG G2 D802 (Worldwide) | d802 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d802.zip) |
-| Samsung Galaxy Note III (SK Telecom) N900S | hlteskt | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hlteskt.zip) |
+| Samsung Galaxy Note III N900S (SK Telecom) | hlteskt | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hlteskt.zip) |
 | HTC One (Verizon) | m7wlv | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.m7wlv.zip) |
 | Samsung Galaxy Victory SPH-L300 | goghspr | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.goghspr.zip) |
 | Samsung Galaxy Ring SPH-M840 (Virgin Mobile) | raybst | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.raybst.zip) |
 | ZTE Avid 4G N9120 | elden | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.elden.zip) |
 | Samsung Galaxy Tab 3 7.0 SM-T210 | lt02wifi | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.lt02wifi.zip) |
 | Google Nexus 7 LTE | deb | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.deb.zip) |
-| Samsung Galaxy Note III SM-N9005 (International) | hlte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hlte.zip) |
+| Samsung Galaxy Note III SM-N9000 / SM-N9002 / SM-N9005 (International) | hlte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hlte.zip) |
 | Motorola Droid Ultra XT1080 | obake-maxx | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.obake-maxx.zip) |
 | Sony Xperia ZR C5502 / C5503 / SO-04E (Docomo) | dogo | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.dogo.zip) |
 | Motorola Droid Mini XT1030 | obakem | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.obakem.zip) |
