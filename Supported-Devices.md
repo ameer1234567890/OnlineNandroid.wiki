@@ -665,7 +665,7 @@
 | Motorola Moto E XT1021 | condor_umts | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.condor_umts.zip) |
 | Samsung Galaxy Note 10.1 SM-P600 (2014 Edition) | lt03wifi | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.lt03wifi.zip) |
 | LG Optimus Vu P895 | p895 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.p895.zip) |
-| Sony Xperia Z2 Tablet SGP521 | castor | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.castor.zip) |
+| Sony Xperia Z2 Tablet SGP521 / SPG541 / SPG551 | castor | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.castor.zip) |
 | HTC One Mini | m4 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.m4.zip) |
 | Xiaomi MI 3W | cancro | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.cancro.zip) |
 | Motorola Moto G (Google Play Edition) | falcon_gpe | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.falcon_gpe.zip) |
