@@ -675,7 +675,7 @@
 | Samsung Galaxy S III LTE SGH-T999L (T-Mobile) | d2ltetmo | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d2ltetmo.zip) |
 | Micromax Canvas Elanza A121 | a121 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.a121.zip) |
 | HTC One M8 (Verizon) | m8wl | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.m8wl.zip) |
-| Sony Z1s C6916 (T-Mobile) | C6916 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.C6916.zip) |
+| Sony Xperia Z1s C6916 (T-Mobile) | honamis | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.honamis.zip) |
 | Samsung Galaxy Tab Pro 12.2 LTE SM-T905 | v2lte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.v2lte.zip) |
 | Samsung Galaxy Ace II X GT-S7560M | kylessopen | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.kylessopen.zip) |
 | LG G2 Mini D620 | d620 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d620.zip) |
