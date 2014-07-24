@@ -406,7 +406,7 @@
 | Samsung Rugby Pro SGH-I547 | comancheatt | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.comancheatt.zip) |
 | Samsung Galaxy Admire 2 SCH-R830C | goghcri | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.goghcri.zip) |
 | Google Nexus 7 Razr | flo | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.flo.zip) |
-| Samsung Galaxy S IV GT-9505G (Google Edition) | jgedlte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.jgedlte.zip) |
+| Samsung Galaxy S IV GT-9505G (Google Play Edition) | jgedlte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.jgedlte.zip) |
 | Oppo Find 5 X909 | find5 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.find5.zip) |
 | Motorola Electrify 2 XT881 (US Cellular) | cdma_yangtze | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.cdma_yangtze.zip) |
 | HTC Butterfly | dlxu | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.dlxu.zip) |
