@@ -102,7 +102,7 @@
 
 | Device | codename | Download |
 | ------ | -------- | -------- |
-| Samsung Galaxy S III (International) GT-I9300 | m0 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.m0.zip) |
+| Samsung Galaxy S III GT-I9300 (International) | m0 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.m0.zip) |
 | Samsung Galaxy S III SGH-T999 (T-Mobile) | d2tmo | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d2tmo.zip) |
 | Motorola Atrix 4G MB855 / MB860 | olympus | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.olympus.zip) |
 | Acer Iconia A500 / A501 | picasso | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.picasso.zip) |
