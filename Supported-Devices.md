@@ -194,7 +194,7 @@
 | HTC ThunderBolt 4G | mecha | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.mecha.zip) |
 | Fuhu Nabi 2 | mt799 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.mt799.zip) |
 | Samsung Galaxy Note II LTE GT-N7105 | t0lte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.t0lte.zip) |
-| Samsung Galaxy R GT-I9103 | n1 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.n1.zip) |
+| Samsung Galaxy R GT-I9103 | GT-I9103 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.GT-I9103.zip) |
 | Google Nexus 4 | mako | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.mako.zip) |
 | HTC Desire C | golfu | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.golfu.zip) |
 | Samsung Galaxy Note II SCH-I605 (Verizon) | t0ltevzw | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.t0ltevzw.zip) |
@@ -599,7 +599,7 @@
 | ZTE Blade Apex | oceanus | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.oceanus.zip) |
 | Samsung Galaxy Tab 3 8.0 SM-T311 | lt013g | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.lt013g.zip) |
 | LG G2 D802T | d802t | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d802t.zip) |
-| Oppo Finder X907 | x907 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.x907.zip) |
+| Oppo Finder X907 | finder | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.finder.zip) |
 | ZTE Radiant Z740 | metis | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.metis.zip) |
 | Huawei Honor 3 | hwhn3 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hwhn3.zip) |
 | Motorola IronRock XT626 | umts_irock | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.umts_irock.zip) |
@@ -658,8 +658,8 @@
 | Samsung Galaxy S 5 SM-G900V (Verizon) | kltevzw | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.kltevzw.zip) |
 | LG L90 D400 | d400 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d400.zip) |
 | LG G2 D805 | d805 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d805.zip) |
-| Oppo Find 7A | find7a | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.find7a.zip) |
-| Oppo N1 | oppoN1 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.oppoN1.zip) |
+| Oppo Find 7a | find7a | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.find7a.zip) |
+| Oppo N1 | n1 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.n1.zip) |
 | Nokia X | nokiax | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.nokiax.zip) |
 | Nokia XL | nokiaxl | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.nokiaxl.zip) |
 | Motorola Moto E XT1021 | condor_umts | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.condor_umts.zip) |
