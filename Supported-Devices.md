@@ -388,7 +388,7 @@
 | Samsung Galaxy S II HD LTE SGH-I757M | SGH-I757M | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.SGH-I757M.zip) |
 | Motorola Droid Xyboard 10.1 MZ617 (Verizon) | pasteur | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.pasteur.zip) |
 | Motorola Xoom (Verizon) | stingray | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.stingray.zip) |
-| Samsung Fascinate SCH-I500 (Verizon) | i500 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.i500.zip) |
+| Samsung Fascinate SCH-I500 (Verizon) | fascinate | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.fascinate.zip) |
 | LG Optimus L9 P769 | p769 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.p769.zip) |
 | HTC One SV GSM | k2u | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.k2u.zip) |
 | HTC One SV LTE | k2ul | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.k2ul.zip) |
