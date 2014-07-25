@@ -715,3 +715,4 @@
 | Huawei Ascend G6 4G | hwg535 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hwg535.zip)|
 | Samsung Galaxy Tab S 10.5 SM-T805 | chagalllte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.chagalllte.zip)|
 | HTC Desire 816 | a5ul | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.a5ul.zip)|
+| LG Optimus F6 D505 | d505 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d505.zip)|
