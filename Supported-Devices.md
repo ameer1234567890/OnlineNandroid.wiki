@@ -702,3 +702,16 @@
 | Samsung Galaxy Tab 4 8.0 Wifi SM-T330NU | milletwifiue | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.milletwifiue.zip)|
 | Lenovo Vibe Z K910 | kiton | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.kiton.zip)|
 | Optimus L70 MS323 (MetroPCS) | ms323 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ms323.zip)|
+| Samsung Galaxy S 5 Active SM-G870A (AT&T) | klteattactive | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.klteattactive.zip)|
+| Sony Xperia M2 D2303 / D2305 / D2306 | eagle | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.eagle.zip)|
+| Xiaomi MI Pad 7.9 | mocha | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.mocha.zip)|
+| LG Optimus Fuel L34C (Straight Talk) | l34c | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.l34c.zip)|
+| HTC Desire 816 Dual | a5dug | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.a5dug.zip)|
+| Samsung Galaxy Note III Neo LTE+ SM-N7505 | hllte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hllte.zip)|
+| LG Optimus G F180 | f180 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.f180.zip)|
+| Huawei Ascend G6 4G | hwg6 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hwg6.zip)|
+| Huawei MediaPad X1 7.0 | hw7d501l | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hw7d501l.zip)|
+| Asus PadFone X | t00d | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.t00d.zip)|
+| Huawei Ascend G6 4G | hwg535 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hwg535.zip)|
+| Samsung Galaxy Tab S 10.5 SM-T805 | chagalllte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.chagalllte.zip)|
+| HTC Desire 816 | a5ul | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.a5ul.zip)|
