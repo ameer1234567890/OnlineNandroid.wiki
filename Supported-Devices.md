@@ -716,3 +716,9 @@
 | Samsung Galaxy Tab S 10.5 SM-T805 | chagalllte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.chagalllte.zip)|
 | HTC Desire 816 | a5ul | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.a5ul.zip)|
 | LG Optimus F6 D505 | d505 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d505.zip)|
+| Huawei Ascend P7 | hwp7 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hwp7.zip)|
+| Lenovo SmartTabII10 | ii10 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ii10.zip)|
+| Motorola Moto G 4G XT1039 | peregrine | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.peregrine.zip)|
+| Samsung Galaxy Core GT-I8260 | arubaslimss | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.arubaslimss.zip)|
+| Toshiba Excite AT7 | tos13t7gt | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.tos13t7gt.zip)|
+| Samsung galaxy Tab Pro 12.2 SM-T900 | v2wifi | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.v2wifi.zip)|
