@@ -9,4 +9,4 @@ Below is a list of code names and their ultimate version numbers.
 * Liusha - Version 8.xx
 * Shifu - Version 9.xx
 * Isha - Version 9.5x
-* Mikko - Current alpha
+* Mikko - Current alpha/beta Version
