@@ -134,7 +134,7 @@
 | Samsung Galaxy W (Wonder) GT-I8150 | ancora | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ancora.zip) |
 | Samsung Galaxy Ace GT-S5830 | cooper | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.cooper.zip) |
 | Samsung Galaxy Ace GT-S5830i | cooperev | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.cooperev.zip) |
-| Samsung Galaxy S2 Hercules SGH-T989 (T-Mobile) | hercules | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hercules.zip) |
+| Samsung Galaxy S II Hercules SGH-T989 (T-Mobile) | hercules | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hercules.zip) |
 | Samsung Galaxy Tab 7.7 3G GT-P6800 | GT-P6800 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.GT-P6800.zip) |
 | Samsung Galaxy Tab 7.7 Wifi GT-P6810 | GT-P6810 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.GT-P6810.zip) |
 | Samsung Galaxy S II Skyrocket SGH-I727 (AT&amp;T) | skyrocket | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.skyrocket.zip) |
@@ -441,7 +441,7 @@
 | ZTE Avid 4G N9120 | elden | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.elden.zip) |
 | Samsung Galaxy Tab 3 7.0 Wifi SM-T210 | lt02wifi | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.lt02wifi.zip) |
 | Google Nexus 7 LTE | deb | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.deb.zip) |
-| Samsung Galaxy Note III SM-N9000 / SM-N9002 / SM-N9005 (International) | hlte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hlte.zip) |
+| Samsung Galaxy Note III SM-N9000 / SM-N9002 / SM-N9005 / SM-N900A (International) | hlte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hlte.zip) |
 | Motorola Droid Ultra XT1080 | obake-maxx | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.obake-maxx.zip) |
 | Sony Xperia ZR C5502 / C5503 / SO-04E (Docomo) | dogo | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.dogo.zip) |
 | Motorola Droid Mini XT1030 | obakem | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.obakem.zip) |
@@ -657,7 +657,6 @@
 | LG L90 D405 | d405 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d405.zip) |
 | Samsung Galaxy S 5 SM-G900V (Verizon) | kltevzw | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.kltevzw.zip) |
 | LG L90 D400 | d400 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d400.zip) |
-| LG G2 D805 | d805 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d805.zip) |
 | Oppo Find 7a | find7a | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.find7a.zip) |
 | Oppo N1 | n1 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.n1.zip) |
 | Nokia X | nokiax | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.nokiax.zip) |
@@ -701,7 +700,7 @@
 | Samsung Galaxy Tab 4 8.0 LTE SM-T335 | milletlte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.milletlte.zip)|
 | Samsung Galaxy Tab 4 8.0 Wifi SM-T330NU | milletwifiue | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.milletwifiue.zip)|
 | Lenovo Vibe Z K910 | kiton | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.kiton.zip)|
-| Optimus L70 MS323 (MetroPCS) | ms323 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ms323.zip)|
+| LG Optimus L70 MS323 (MetroPCS) | ms323 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ms323.zip)|
 | Samsung Galaxy S 5 Active SM-G870A (AT&T) | klteattactive | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.klteattactive.zip)|
 | Sony Xperia M2 D2303 / D2305 / D2306 | eagle | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.eagle.zip)|
 | Xiaomi MI Pad 7.9 | mocha | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.mocha.zip)|
