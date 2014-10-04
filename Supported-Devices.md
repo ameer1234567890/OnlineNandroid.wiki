@@ -731,3 +731,13 @@
 | Samsung Galaxy Note II SHV-E250L | t0ltelgt | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.t0ltelgt.zip)|
 | Pantech Vega N°6 IM-A860K | ef51k | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ef51k.zip)|
 | Kyocera Hydro Icon C6730 | C6730 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.C6730.zip)|
+| LG G Pro 2 D838 | d838 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d838.zip)|
+| LG G3 D851 (T-Mobile) | d851 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d851.zip)|
+| Samsung galaxy Tab 4 7.0 SM-T230 | degaswifi | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.degaswifi.zip)|
+| Samsung Galaxy S IV TD-LTE GT-I9507 | jftdd | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.jftdd.zip)|
+| Samsung Galaxy Chat GT-B5330 / GT-B5330B / GT-B5330L | zanin | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.zanin.zip)|
+| Samsung Galaxy S 5 Active SM-G860P (Sprint) | kltesprsports | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.kltesprsports.zip)|
+| Huawei Ascend Mate2 MT2L03 | hwMT2L03 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hwMT2L03.zip)|
+| Sony Xperia Z2 Tablet / SGP512 | SGP511 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.SGP511.zip)|
+| LG G Pad 7.0 V400 | v400 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.v400.zip)|
+| Huawei Ascend G526 | hwg526 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hwg526.zip)|
