@@ -741,3 +741,10 @@
 | Sony Xperia Z2 Tablet / SGP512 | SGP511 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.SGP511.zip)|
 | LG G Pad 7.0 V400 | v400 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.v400.zip)|
 | Huawei Ascend G526 | hwg526 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hwg526.zip)|
+| Motorola Moto G XT1064 (2014 Edition) | titan_umts | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.titan_umts.zip)|
+| Samsung Galaxy S 5 LTE-A SM-G900R7 | klteacg | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.klteacg.zip)|
+| Samsung Galaxy Pocket Neo GT-S5310 | corsicass | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.corsicass.zip)|
+| Sony Xperia E1 D2004 / D2005 | falconss | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.falconss.zip)|
+| Samsung Galaxy Tab 4 7.0 SM-T230NU | degaswifiue | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.degaswifiue.zip)|
+| Pantech Marauder ADR910L (Verizon) | adr910l | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.adr910l.zip)|
+| LG G3 D850 (AT&T) | d850 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d850.zip)|
