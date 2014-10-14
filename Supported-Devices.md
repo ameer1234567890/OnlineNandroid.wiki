@@ -748,3 +748,5 @@
 | Samsung Galaxy Tab 4 7.0 SM-T230NU | degaswifiue | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.degaswifiue.zip)|
 | Pantech Marauder ADR910L (Verizon) | adr910l | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.adr910l.zip)|
 | LG G3 D850 (AT&T) | d850 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d850.zip)|
+| Oppo Find 7u | find7u | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.find7u.zip)|
+| Samsung Galaxy Core LTE SM-G386F | afyonlte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.afyonlte.zip)|
