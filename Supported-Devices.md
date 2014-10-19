@@ -441,7 +441,7 @@
 | ZTE Avid 4G N9120 | elden | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.elden.zip) |
 | Samsung Galaxy Tab 3 7.0 Wifi SM-T210 | lt02wifi | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.lt02wifi.zip) |
 | Google Nexus 7 LTE | deb | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.deb.zip) |
-| Samsung Galaxy Note III SM-N9000 / SM-N9002 / SM-N9005 / SM-N900A (International) | hlte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hlte.zip) |
+| Samsung Galaxy Note III SM-N9000 / SM-N9002 / SM-N9005 (International) | hlte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hlte.zip) |
 | Motorola Droid Ultra XT1080 | obake-maxx | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.obake-maxx.zip) |
 | Sony Xperia ZR C5502 / C5503 / SO-04E (Docomo) | dogo | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.dogo.zip) |
 | Motorola Droid Mini XT1030 | obakem | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.obakem.zip) |
