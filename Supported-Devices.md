@@ -750,3 +750,4 @@
 | LG G3 D850 (AT&T) | d850 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d850.zip)|
 | Oppo Find 7u | find7u | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.find7u.zip)|
 | Samsung Galaxy Core LTE SM-G386F | afyonlte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.afyonlte.zip)|
+| Motorola Moto X XT1095 (Pure Edition) | victara | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.victara.zip)|
