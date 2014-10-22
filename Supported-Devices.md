@@ -751,3 +751,10 @@
 | Oppo Find 7u | find7u | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.find7u.zip)|
 | Samsung Galaxy Core LTE SM-G386F | afyonlte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.afyonlte.zip)|
 | Motorola Moto X XT1095 (Pure Edition) | victara | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.victara.zip)|
+| LG G3 F400S | d400s | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d400s.zip)|
+| Samsung Galaxy Alpha SM-G850F | slte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.slte.zip)|
+| LG G3 D855 | d855 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d855.zip)|
+| Samsung Galaxy Note 4 SM-N910T (T-Mobile) | trltetmo | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.trltetmo.zip)|
+| Samsung Galaxy S III SCH-S960L | d2tfnspr | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d2tfnspr.zip)|
+| Samsung Galaxy S III Neo GT-I9301I | s3ve3g | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.s3ve3g.zip)|
+| Samsung Galaxy S III Mini GT-I8200N (Value Edition) | goldenve3g | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.goldenve3g.zip)|
