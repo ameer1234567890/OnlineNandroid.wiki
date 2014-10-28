@@ -758,3 +758,9 @@
 | Samsung Galaxy S III SCH-S960L | d2tfnspr | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d2tfnspr.zip)|
 | Samsung Galaxy S III Neo GT-I9301I | s3ve3g | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.s3ve3g.zip)|
 | Samsung Galaxy S III Mini GT-I8200N (Value Edition) | goldenve3g | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.goldenve3g.zip)|
+| LG G3 VS985 (Verizon) | vs985 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.vs985.zip)|
+| Samsung Galaxy Gran Neo Duos GT-I9063T | baffinlitedtv | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.baffinlitedtv.zip)|
+| ZTE Max N9520 (Boost Mobile) | stormer | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.stormer.zip)|
+| Samsung Galaxy Tab 4 8.0 SM-T337A (AT&T) | milletlteatt | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.milletlteatt.zip)|
+| Samsung Galaxy Note 4 SM-N910P (Sprint) | trltespr | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.trltespr.zip)|
+| Samsung Galaxy Note 4 SM-N910F | trlte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.trlte.zip)|
