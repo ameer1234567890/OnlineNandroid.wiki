@@ -571,7 +571,7 @@
 | Samsung Rugby Pro SGH-I547C (Canada) | comanchecan | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.comanchecan.zip) |
 | Samsung Galaxy Tab 3 7.0 SM-T217S (Sprint) | lt02ltespr | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.lt02ltespr.zip) |
 | LG Optimus L9 P765 | p765 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.p765.zip) |
-| ZTE Boost Warp 4G N9510 | warplte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.warplte.zip) |
+| ZTE Warp 4G N9510 (Boost Mobile) | warplte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.warplte.zip) |
 | Huawei Prism II | hwu8686 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hwu8686.zip) |
 | Huawei Valiant (MetroPCS) | hwy301a1 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hwy301a1.zip) |
 | LG G Flex D958 | d958 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d958.zip) |
