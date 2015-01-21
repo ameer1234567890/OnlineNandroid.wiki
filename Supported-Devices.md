@@ -803,3 +803,8 @@
 | Samsung Galaxy Note Edge SM-N915T (T-Mobile) | tbltetmo | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.tbltetmo.zip)|
 | Samsung Galaxy Avant SM-G386T1 (Metro PCS) | afyonltemtr | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.afyonltemtr.zip)|
 | Samsung Galaxy Note 4 SM-N910U | trhplte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.trhplte.zip)|
+| Samsung Galaxy S 5 LTE-A SM-G901F | kccat6 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.kccat6.zip)|
+| Samsung Galaxy Express 2 SM-G3815 | wilcoxlte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.wilcoxlte.zip)|
+| Samsung Galaxy Grand Neo GT-I9060 | baffinlite | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.baffinlite.zip)|
+| Samsung galaxy Note 4 SM-N910W8 | trltecan | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.trltecan.zip)|
+| Samsung Galaxy Tab 4 10.1 SM-T530NU | matissewifiue | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.matissewifiue.zip)|
