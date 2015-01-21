@@ -626,7 +626,7 @@
 | LG G Flex D959 | d959 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d959.zip) |
 | LG Optimus L3 II E430 | e430 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.e430.zip) |
 | LG Spectrum II 4G VS930 (Verizon) | vs930 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.vs930.zip) |
-| Samsung Galaxy S 5 SM-G900F / SM-G900I | klte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.klte.zip) |
+| Samsung Galaxy S 5 SM-G900F / SM-G900I / SM-G900M | klte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.klte.zip) |
 | Samsung Galaxy Tab Pro 10.1 Wifi SM-T520 | picassowifi | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.picassowifi.zip) |
 | Samsung Galaxy Discover SCH-R740C (Cricket) | amazing3gcri | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.amazing3gcri.zip) |
 | Samsung Galaxy Pocket Plus GT-S5301 | coriplus | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.coriplus.zip) |
@@ -688,7 +688,7 @@
 | Samsung Galaxy S 5 SM-G900R6 (Appalachian Wireless) | kltelra | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.kltelra.zip) |
 | Samsung Galaxy Tab 4 10.1 SM-T537A (AT&T) | matisselteatt | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.matisselteatt.zip) |
 | Samsung Galaxy Note III Neo Duos SM-N7502 | hl3gds | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hl3gds.zip)|
-| OnePlus One | a0001 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.a0001.zip)|
+| OnePlus One | bacon | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.bacon.zip)|
 | Samsung galaxy S III SHW-M440S (Korea) | m0skt | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.m0skt.zip)|
 | Samsung Galaxy Tab 3 7.0 SM-T217A (AT&T) | lt02lteatt | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.lt02lteatt.zip)|
 | Samsung Galaxy Note III Neo SM-N750 | hl3g | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hl3g.zip)|
@@ -717,7 +717,7 @@
 | LG Optimus F6 D505 | d505 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d505.zip)|
 | Huawei Ascend P7 | hwp7 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hwp7.zip)|
 | Lenovo SmartTabII10 | ii10 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ii10.zip)|
-| Motorola Moto G 4G XT1039 | peregrine | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.peregrine.zip)|
+| Motorola Moto G 4G XT1039 / XT1045 | peregrine | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.peregrine.zip)|
 | Samsung Galaxy Core GT-I8260 | arubaslimss | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.arubaslimss.zip)|
 | Toshiba Excite AT7 | tos13t7gt | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.tos13t7gt.zip)|
 | Samsung galaxy Tab Pro 12.2 SM-T900 | v2wifi | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.v2wifi.zip)|
