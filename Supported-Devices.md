@@ -539,7 +539,7 @@
 | Samsung Galaxy Note III SM-N900L (Korea) | hltelgt | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hltelgt.zip) |
 | ZTE Nubia 5 N5 | n5 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.n5.zip) |
 | LG Optimus L7 II P710 | p710 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.p710.zip) |
-| Coby Kyros MID9742-8 | crane_MID9742_sc3052 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.crane_MID9742_sc3052.zip) |
+| Coby Kyros MID9742-8 | crane_MID9742 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.crane_MID9742.zip) |
 | LG G2 LTE F320L (Korea) | f320l | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.f320l.zip) |
 | Enspert Lazer X40E | X40E | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.X40E.zip) |
 | ZTE Grand X LTE T81 | iliamna | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.iliamna.zip) |
