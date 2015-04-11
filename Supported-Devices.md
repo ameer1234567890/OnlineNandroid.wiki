@@ -130,7 +130,6 @@
 | Samsung Galaxy Tab 10.1 3G GT-P7500 | p4 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.p4.zip) |
 | HTC myTouch 4G (T-Mobile) | glacier | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.glacier.zip) |
 | LG Revolution & LG Esteem | bryce | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.bryce.zip) |
-| Lenovo A750 | a750 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.a750.zip) |
 | Samsung Galaxy W (Wonder) GT-I8150 | ancora | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ancora.zip) |
 | Samsung Galaxy Ace GT-S5830 | cooper | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.cooper.zip) |
 | Samsung Galaxy Ace GT-S5830i | cooperev | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.cooperev.zip) |
@@ -192,7 +191,6 @@
 | Samsung Galaxy Note II SPH-L900 (Sprint) | t0ltespr | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.t0ltespr.zip) |
 | Motorola Droid 4 (XT894) | maserati | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.maserati.zip) |
 | HTC ThunderBolt 4G | mecha | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.mecha.zip) |
-| Fuhu Nabi 2 | mt799 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.mt799.zip) |
 | Samsung Galaxy Note II LTE GT-N7105 | t0lte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.t0lte.zip) |
 | Samsung Galaxy R GT-I9103 | GT-I9103 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.GT-I9103.zip) |
 | Google Nexus 4 | mako | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.mako.zip) |
@@ -272,7 +270,6 @@
 | LG Thrill 4G P925 (AT&amp;T) | p925 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.p925.zip) |
 | Sony Xperia Ion LT28(at/i/h) | aoba | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.aoba.zip) |
 | Toshiba AT100 | at100 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.at100.zip) |
-| Star V1277 | bird77 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.bird77.zip) |
 | Motorola XPRT MB612 (Sprint) | kronos | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.kronos.zip) |
 | Samsung Galaxy S Glide SGH-I927R (Rogers) | SGH-I927R | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.SGH-I927R.zip) |
 | Samsung Infuse 4G SGH-I997R (Rogers) | SGH-I997R | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.SGH-I997R.zip) |
@@ -283,7 +280,6 @@
 | LG Optimus 4X HD P880 | p880 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.p880.zip) |
 | Samsung Galaxy S II GT-I9100M (Bell Mobility) | GT-I9100M | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.GT-I9100M.zip) |
 | HTC Incredible S | vivo | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.vivo.zip) |
-| Lenovo A2107A-H | a2107a | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.a2107a.zip) |
 | Samsung Galaxy S Advance GT-I9070 | janice | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.janice.zip) |
 | Samsung Galaxy S Aviator SCH-R930 | SCH-R930 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.SCH-R930.zip) |
 | Motorola Droid Razr HD XT926 (Verizon) | vanquish | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.vanquish.zip) |
@@ -303,11 +299,8 @@
 | ZTE Grand X V970 | p175a20 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.p175a20.zip) |
 | HTC Sensation XL | runnymede | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.runnymede.zip) |
 | Sony Xperia Tipo ST21(a/i) | tapioca | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.tapioca.zip) |
-| Tianji X720D | x720d | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.x720d.zip) |
 | Samsung Galaxy S Duos GT-S7562 | kyleopen | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.kyleopen.zip) |
 | Google Nexus 7 3G | tilapia | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.tilapia.zip) |
-| Alps U920+ | e1911 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.e1911.zip) |
-| Jiayu G3 | g3 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.g3.zip) |
 | Sony Xperia Miro ST23(a/i) | mesona | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.mesona.zip) |
 | ZTE Warp Sequent (Boost Mobile) | warp2 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.warp2.zip) |
 | Samsung Galaxy Rush SPH-M830 (Sprint) | prevail2spr | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.prevail2spr.zip) |
@@ -316,18 +309,13 @@
 | Motorola Droid 2 (Verizon) | droid2 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.droid2.zip) |
 | Amazon Kindle Fire HD | otter2 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.otter2.zip) |
 | LG Optimus L7 P700 | p700 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.p700.zip) |
-| Bauhn AMID-9743G | amid-9743g | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.amid-9743g.zip) |
 | ZTE Blade III | atlas40 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.atlas40.zip) |
 | Huawei MediaPad | hwmediapad | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hwmediapad.zip) |
 | LG Optimus 3D P920H (TIM Brazil) | p920h | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.p920h.zip) |
 | Motorola Admiral XT603 | pax | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.pax.zip) |
 | Samsung Galaxy S II SCH-R760 (U.S. Cellular) | SCH-R760 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.SCH-R760.zip) |
-| Cynus T2 | s9081 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.s9081.zip) |
 | LG Optimus LTE SU640 | su640 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.su640.zip) |
-| Tinji I9300 | tinjii9300 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.tinjii9300.zip) |
 | Huawei Ascend P1 | hwu9200 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hwu9200.zip) |
-| Konka W990 | w990 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.w990.zip) |
-| Micromax Canvas 2 A110 | a110 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.a110.zip) |
 | Samsung Galaxy S Relay 4G SGH-T699 (T-Mobile) | apexqtmo | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.apexqtmo.zip) |
 | Huawei Ascend Y201 Pro | hwu8666epro | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hwu8666epro.zip) |
 | Samsung Galaxy S II SCH-R760X (CDMA Generic) | SCH-R760X | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.SCH-R760X.zip) |
