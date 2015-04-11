@@ -484,7 +484,7 @@
 | Huawei Ascend G510 | hwu8951 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hwu8951.zip) |
 | Huawei Fusion 2 | hwu8665 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hwu8665.zip) |
 | Samsung Galaxy Note 10.1 LTE SM-P605 | lt03lte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.lt03lte.zip) |
-| Haier HW-W910 | hw_w910 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hw_w910.zip) |
+| Haier HW-W910 | hw-w910 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hw-w910.zip) |
 | Samsung Galaxy Ace Duos GT-S6802 | GT-S6802 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.GT-S6802.zip) |
 | Samsung Galaxy Tab 7.0 Plus GT-P6210 | GT-P6210 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.GT-P6210.zip) |
 | HTC Desire SV | magnids | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.magnids.zip) |
