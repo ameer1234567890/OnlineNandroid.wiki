@@ -198,7 +198,6 @@
 | Motorola Droid X / Motorola Milestone X | shadow | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.shadow.zip) |
 | Acer Iconia A700 | picasso_mf | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.picasso_mf.zip) |
 | LG myTouch Q C800 (T-Mobile) | c800 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.c800.zip) |
-| Craig CMP741E | crane-evb | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.crane-evb.zip) |
 | Samsung Galaxy S III (MetroPCS) | d2mtr | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d2mtr.zip) |
 | Samsung Galaxy S III SCH-R530U (US Cellular) | d2usc | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d2usc.zip) |
 | LG Optimus Elite VM696 | m3s | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.m3s.zip) |
@@ -259,12 +258,10 @@
 | Samsung Galaxy Note II SGH-I317M (Rogers) | t0ltecan | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.t0ltecan.zip) |
 | LG Optimus G LS970 | ls970 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ls970.zip) |
 | Sony Xperia T LT30p | mint | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.mint.zip) |
-| Arnova 10C G3 | mw07 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.mw07.zip) |
 | Pantech Element P4100 (AT&amp;T) | p4100 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.p4100.zip) |
 | Samsung Galaxy S Blaze 4G SGH-T769 (T-Mobile) | SGH-T769 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.SGH-T769.zip) |
 | Asus Transformer Pad TF300TL LTE | tf300tl | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.tf300tl.zip) |
 | Samsung Galaxy S II GT-I9100P | GT-I9100P | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.GT-I9100P.zip) |
-| Sysbay MD7095 | md7095 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.md7095.zip) |
 | Asus Transformer Pad 3G TF300TG | tf300tg | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.tf300tg.zip) |
 | LG Thrill 4G P925 (AT&amp;T) | p925 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.p925.zip) |
 | Sony Xperia Ion LT28(at/i/h) | aoba | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.aoba.zip) |
@@ -376,7 +373,6 @@
 | HTC One SV GSM | k2u | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.k2u.zip) |
 | HTC One SV LTE | k2ul | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.k2ul.zip) |
 | HTC One GSM | m7u | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.m7u.zip) |
-| Crane A088 | crane-a088 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.crane-a088.zip) |
 | Samsung Galaxy S IV (Cricket) | jfltecri | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.jfltecri.zip) |
 | Lenovo K860 | stuttgart | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.stuttgart.zip) |
 | Barnes & Noble Nook HD+ | ovation | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ovation.zip) |
@@ -408,7 +404,6 @@
 | Sony Xperia SP C5302 / C5303 / C5306 | huashan | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.huashan.zip) |
 | Samsung Galaxy Ace GT-S5830M | cooperve | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.cooperve.zip) |
 | Samsung Exhibit SGH-T599V (Canada) | codinavid | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.codinavid.zip) |
-| Bmorn Tablet m2 TP714AQ | fiber-a31std7m1g | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.fiber-a31std7m1g.zip) |
 | LG G2 VS980 (Verizon) | vs980 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.vs980.zip) |
 | LG G2 LTE F320K | f320k | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.f320k.zip) |
 | Samsung Galaxy Win GT-I8552 | delos3geur | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.delos3geur.zip) |
@@ -521,7 +516,6 @@
 | Samsung Galaxy Note III SM-N900L (Korea) | hltelgt | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hltelgt.zip) |
 | ZTE Nubia 5 N5 | n5 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.n5.zip) |
 | LG Optimus L7 II P710 | p710 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.p710.zip) |
-| Coby Kyros MID9742-8 | crane_MID9742 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.crane_MID9742.zip) |
 | LG G2 LTE F320L (Korea) | f320l | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.f320l.zip) |
 | Enspert Lazer X40E | X40E | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.X40E.zip) |
 | ZTE Grand X LTE T81 | iliamna | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.iliamna.zip) |
