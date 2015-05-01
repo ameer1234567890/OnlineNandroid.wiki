@@ -784,3 +784,12 @@
 | Samsung Galaxy Grand Neo GT-I9060 | baffinlite | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.baffinlite.zip)|
 | Samsung galaxy Note 4 SM-N910W8 | trltecan | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.trltecan.zip)|
 | Samsung Galaxy Tab 4 10.1 SM-T530NU | matissewifiue | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.matissewifiue.zip)|
+| LG Tribute LS660 (Virgin Mobile) | ls660 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ls660.zip)|
+| Yu Yureka AO5510 | yureka | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.yureka.zip)|
+| Huawei Ascend Mate7 MT7 | hwmt7 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hwmt7.zip)|
+| LG G Pad 8.0 LTE V490 | v490 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.v490.zip)|
+| Samsung Galaxy Tab Note Pro 12.2 LTE SM-P905V (Verizon) | viennaltevzw | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.viennaltevzw.zip)|
+| Samsung Galaxy K Zoom SM-C115 | m2alte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.m2alte.zip)|
+| Samsung Galaxy Fresh GT-S7392 | kyleve | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.kyleve.zip)|
+| Samsung Galaxy S III Mini VE GT-I8200 | goldenvess3g | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.goldenvess3g.zip)|
+| HP Slate 7 HD | bonsai7 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.bonsai7.zip)|
