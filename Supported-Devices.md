@@ -697,7 +697,7 @@
 | Samsung Galaxy Core GT-I8260 | arubaslimss | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.arubaslimss.zip)|
 | Toshiba Excite AT7 | tos13t7gt | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.tos13t7gt.zip)|
 | Samsung galaxy Tab Pro 12.2 SM-T900 | v2wifi | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.v2wifi.zip)|
-| Samsung Galaxy Tab S 10.5" SM-T800 | chagallwifi | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.chagallwifi.zip)|
+| Samsung Galaxy Tab S 10.5 SM-T800 | chagallwifi | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.chagallwifi.zip)|
 | Samsung galaxy Tab 4 10.1 SM-T530 | matissewifi | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.matissewifi.zip)|
 | Huawei MediaPad 10 Link+ | hws10231l | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hws10231l.zip)|
 | Huawei Ascend P7 Mini | hwP7Mini | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hwP7Mini.zip)|
@@ -762,7 +762,6 @@
 | LG Optimus Zone 2 VS415PP | vs415pp | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.vs415pp.zip)|
 | Lenovo Tab S8 | S8 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.S8.zip)|
 | Huawei Honor 6 | hwh60 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hwh60.zip)|
-| Samsung Galaxy Note 4 SM-N910C | trelte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.trelte.zip)|
 | Huawei Ascend G620S | hwG620S | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hwG620S.zip)|
 | HTC Desire 816 | a5chl | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.a5chl.zip)|
 | LG Optimus G E973 | e973 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.e973.zip)|
