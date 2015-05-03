@@ -774,7 +774,7 @@
 | LG L Fino D295 | d295 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d295.zip)|
 | LG G Vista VS880 | vs880 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.vs880.zip)|
 | Samsung Galaxy Lite SGH-T399N (MetroPCS) | gardaltemtr | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.gardaltemtr.zip)|
-| HTC Desire 510 | a11ul8x26 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.a11ul8x26.zip)|
+| HTC Desire 510 | a11ul | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.a11ul.zip)|
 | Samsung Galaxy Note Edge SM-N915T (T-Mobile) | tbltetmo | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.tbltetmo.zip)|
 | Samsung Galaxy Avant SM-G386T1 (Metro PCS) | afyonltemtr | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.afyonltemtr.zip)|
 | Samsung Galaxy Note 4 SM-N910U | trhplte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.trhplte.zip)|
