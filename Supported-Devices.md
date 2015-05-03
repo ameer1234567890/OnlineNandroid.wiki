@@ -792,3 +792,13 @@
 | Samsung Galaxy Fresh GT-S7392 | kyleve | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.kyleve.zip)|
 | Samsung Galaxy S III Mini VE GT-I8200 | goldenvess3g | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.goldenvess3g.zip)|
 | HP Slate 7 HD | bonsai7 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.bonsai7.zip)|
+| Lenovo Vibe X2 | x2 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.x2.zip)|
+| Lenovo P70 | p70 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.p70.zip)|
+| Asus Memo Pad ME172V | me172v | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.me172v.zip)|
+| Huawei Ascend Y550 | hwy550 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hwy550.zip)|
+| Samsung Galaxy S III Neo+ GT-I9300I | s3ve3gds | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.s3ve3gds.zip)|
+| LG G3 Vigor LS885 (Sprint) | ls885 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ls885.zip)|
+| Motorola Master XT605 | umts_jorian | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.umts_jorian.zip)|
+| Sony Xperia E3 D2202 / D2203 / D2206 / D2243 | flamingoss | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.flamingoss.zip)|
+| Sony Xperia Z3 D6603 / D6633 / D6643 / D6653 / D6616 | leo | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.leo.zip)|
+| ZTE Kis 3 | kis3 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.kis3.zip)|
