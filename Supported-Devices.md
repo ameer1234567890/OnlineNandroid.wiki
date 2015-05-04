@@ -525,7 +525,7 @@
 | LG G-Slate V909 (T-Mobile) | v909 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.v909.zip) |
 | Samsung Galaxy S IV LTE+ GT-I9506 | ks01lte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ks01lte.zip) |
 | Asus Memo Pad 10 | me102a | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.me102a.zip) |
-| Pantech Vega NËš6 IM-A860L | ef51l | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ef51l.zip) |
+| Pantech Vega N°6 IM-A860L | ef51l | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ef51l.zip) |
 | ZTE Awe N800 (Virgin Mobile) | nex | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.nex.zip) |
 | Samsung Galaxy S III Mini SM-G730V (Verizon) | goldenltevzw | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.goldenltevzw.zip) |
 | Samsung Galaxy Ace 3 Duos GT-S7272 | logands | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.logands.zip) |
