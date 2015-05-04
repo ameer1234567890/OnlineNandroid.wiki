@@ -802,3 +802,18 @@
 | Sony Xperia E3 D2202 / D2203 / D2206 / D2243 | flamingoss | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.flamingoss.zip)|
 | Sony Xperia Z3 D6603 / D6633 / D6643 / D6653 / D6616 | leo | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.leo.zip)|
 | ZTE Kis 3 | kis3 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.kis3.zip)|
+| LG G3 LS990 (Sprint) | ls990 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ls990.zip)|
+| LG Transpyre VS810PP (Verizon) | vs810pp | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.vs810pp.zip)|
+| LG F60 D390n | d390n | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d390n.zip)|
+| LG Optimus F60 MS395 (MetroPCS) | ms395 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ms395.zip)|
+| HTC One M9 (AT&T) | himaulatt | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.himaulatt.zip)|
+| Kyocera Hydro Life C6530N | C6530N | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.C6530N.zip)|
+| HTC One M9 | himaul | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.himaul.zip)|
+| Pantech Vega Iron IM-A870VN | ef52s | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ef52s.zip)|
+| HTC Desire Eye | eyeul | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.eyeul.zip)|
+| Samsung Galaxy Note Edge SM-N915F | tblte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.tblte.zip)|
+| LG Optimus F60 MS395 (MetroPCS) | e2nam | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.e2nam.zip)|
+| HTC One M9 (Worldwide) | himauhl | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.himauhl.zip)|
+| Samsung Galaxy Centura SCH-S738C | amazing3gtrf | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.amazing3gtrf.zip)|
+| Samsung Galaxy Note 4 SM-N910V (Verizon) | trltevzw | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.trltevzw.zip)|
+| Amazon Kindle Fire HD 7 Tate | tate | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.tate.zip)|
