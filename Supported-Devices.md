@@ -817,3 +817,10 @@
 | Samsung Galaxy Centura SCH-S738C | amazing3gtrf | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.amazing3gtrf.zip)|
 | Samsung Galaxy Note 4 SM-N910V (Verizon) | trltevzw | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.trltevzw.zip)|
 | Amazon Kindle Fire HD 7 Tate | tate | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.tate.zip)|
+| Samsung Galaxy Tab Active 8.0 SM-T365 | rubenslte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.rubenslte.zip)|
+| Amazon Kindle Fire HDX 7 | thor | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.thor.zip)|
+| Samsung Galaxy Grand Prime SM-G530FZ | grandprimelte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.grandprimelte.zip)|
+| LG L65 Dual D285 | d285 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d285.zip)|
+| Samsung Galaxy S IV (NTT Docomo) | SC-04E | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.SC-04E.zip)|
+| Samsung Galaxy S 6 CDMA SM-G920P | zerofltespr | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.zerofltespr.zip)|
+| Samsung Galaxy S 6 Edge SM-G925F (Global) | zerolte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.zerolte.zip)|
