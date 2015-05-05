@@ -816,7 +816,7 @@
 | HTC One M9 (Worldwide) | himauhl | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.himauhl.zip)|
 | Samsung Galaxy Centura SCH-S738C | amazing3gtrf | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.amazing3gtrf.zip)|
 | Samsung Galaxy Note 4 SM-N910V (Verizon) | trltevzw | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.trltevzw.zip)|
-| Amazon Kindle Fire HD 7 Tate | tate | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.tate.zip)|
+| Amazon Kindle Fire HD 7 | tate | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.tate.zip)|
 | Samsung Galaxy Tab Active 8.0 SM-T365 | rubenslte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.rubenslte.zip)|
 | Amazon Kindle Fire HDX 7 | thor | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.thor.zip)|
 | Samsung Galaxy Grand Prime SM-G530FZ | grandprimelte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.grandprimelte.zip)|
