@@ -824,3 +824,10 @@
 | Samsung Galaxy S IV (NTT Docomo) | SC-04E | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.SC-04E.zip)|
 | Samsung Galaxy S 6 CDMA SM-G920P | zerofltespr | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.zerofltespr.zip)|
 | Samsung Galaxy S 6 Edge SM-G925F (Global) | zerolte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.zerolte.zip)|
+| LG Power L22C (Straigh Talk) | l22c | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.l22c.zip)|
+| Motorola Moto E 2nd Gen XT1526 | surnia_cdma | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.surnia_cdma.zip)|
+| Xiaomi Redmi 2 | redmi2 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.redmi2.zip)|
+| Samsung galaxy J1 SM-J100H | j13g | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.j13g.zip)|
+| HP Slate 21 Pro | ranger | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ranger.zip)|
+| Lenovo Yoga 2 Pro-1380L | YT2 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.YT2.zip)|
+| Kyocera Hydro Vibe C6725 | C6725 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.C6725.zip)|
