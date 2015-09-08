@@ -831,3 +831,17 @@
 | HP Slate 21 Pro | ranger | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ranger.zip)|
 | Lenovo Yoga 2 Pro-1380L | YT2 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.YT2.zip)|
 | Kyocera Hydro Vibe C6725 | C6725 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.C6725.zip)|
+| ZTE ZMax Z970 | draconis | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.draconis.zip)|
+| Huawei Honor 4C | hwchc | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hwchc.zip)|
+| Lenovo A7000 | a7000 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.a7000.zip)|
+| Samsung Galaxy Victory SPH-L300 (Virgin Mobile) | goghvmu | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.goghvmu.zip)|
+| Huawei Fusion 3 Y536A1 | hwY536A1 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.hwY536A1.zip)|
+| Asus ZenFone 2 Z00AD | Z00A | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.Z00A.zip)|
+| Huawei P8 | grace | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.grace.zip)|
+| ZTE Fit 4G Smart | P632A10 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.P632A10.zip)|
+| Samsung Galaxy Prevail SM-G360P | coreprimeltespr | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.coreprimeltespr.zip)|
+| Samsung Galaxy Ace Style SM-G357FZ | heatqlte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.heatqlte.zip)|
+| Sony Xperia Z3 Tablet Compact SGP621 | SGP621 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.SGP621.zip)|
+| Samsung Galaxy S 6 SM-G920F | zeroflte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.zeroflte.zip)|
+| Xiaomi Mi Note | virgo | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.virgo.zip)|
+| OnePlus Two | oneplus2 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.oneplus2.zip)|
