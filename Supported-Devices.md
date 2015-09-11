@@ -845,3 +845,21 @@
 | Samsung Galaxy S 6 SM-G920F | zeroflte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.zeroflte.zip)|
 | Xiaomi Mi Note | virgo | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.virgo.zip)|
 | OnePlus Two | oneplus2 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.oneplus2.zip)|
+| Kyocera Brigadier E6782 | E6782 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.E6782.zip)|
+| Sony Xperia Z3+ E6553 | ivyss | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ivyss.zip)|
+| Samsung Galaxy Mega 6.3 SGH-M819N (MetroPCS) | meliusltemtr | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.meliusltemtr.zip)|
+| Xiaomi Mi Note Pro | xleo | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.xleo.zip)|
+| Motorola Moto X Play XT1562 / XT1563 | lux | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.lux.zip)|
+| Samsung Galaxy Core Prime SM-G360F / G360G / G360GY / G360HU / G360M / G360P | core33g | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.core33g.zip)|
+| Motorola Moto G 4G 2nd Gen XT1072 | thea | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.thea.zip)|
+| Samsung Galaxy S6 Edge SM-G925V (Verizon) | zeroltevzw | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.zeroltevzw.zip)|
+| Motorola Moto E 2nd Gen XT1524 | surnia_umts | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.surnia_umts.zip)|
+| Motorola Moto G 3rd Gen | osprey_u2 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.osprey_u2.zip)|
+| Motorola Droid Turbo XT1254 (Verizon) | quark | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.quark.zip)|
+| Samsung Galaxy Alpha SM-G850W (Canada) | sltecan | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.sltecan.zip)|
+| Samsung Galaxy Note 3 Neo SM-N750K | frescoltektt | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.frescoltektt.zip)|
+| Samsung Galaxy J7 SM-J700H | j7e3g | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.j7e3g.zip)|
+| Samsung Galaxy S IV Mini GT-I9195I | serranovelte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.serranovelte.zip)|
+| HTC One M9 0PJA2 (Sprint) | himawhl | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.himawhl.zip)|
+| HTC Desire 510 0PCV1 | a11chl | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.a11chl.zip)|
+| LG G4 H811 (T-Mobile) | h811 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.h811.zip)|
