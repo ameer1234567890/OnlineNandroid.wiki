@@ -744,7 +744,7 @@
 | Nvidia Shield Tablet | shieldtablet | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.shieldtablet.zip)|
 | Samsung Galaxy Tab 10.1 LTE SM-T535 | matisselte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.matisselte.zip)|
 | Motorola Moto G XT1068 (2014 Edition) | titan_umtsds | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.titan_umtsds.zip)|
-| Samsung Galaxy S5 Mini SM-G800F | kminilte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.kminilte.zip)|
+| Samsung Galaxy S 5 Mini SM-G800F | kminilte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.kminilte.zip)|
 | Samsung Galaxy Tab S 8.4 LTE SM-T705 | klimtlte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.klimtlte.zip)|
 | LG L65 D280 | d820 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d820.zip)|
 | Samsung Galaxy Core 2 SM-G355HN | kanas3gnfc | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.kanas3gnfc.zip)|
