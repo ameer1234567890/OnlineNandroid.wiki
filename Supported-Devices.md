@@ -863,3 +863,24 @@
 | HTC One M9 0PJA2 (Sprint) | himawhl | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.himawhl.zip)|
 | HTC Desire 510 0PCV1 | a11chl | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.a11chl.zip)|
 | LG G4 H811 (T-Mobile) | h811 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.h811.zip)|
+| LG G3 Prime F460S | f460s | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.f460s.zip)|
+| LG G4 VS986 (Verizon) | vs986 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.vs986.zip)|
+| LG Volt 2 LS751 | ls751 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ls751.zip)|
+| Xiaomi Mi 4i | ferrari | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ferrari.zip)|
+| Samsung Galaxy Note 4 Duos SM-N9100 | trltechnzh | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.trltechnzh.zip)|
+| LG Optimus L70 D321 | d321 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d321.zip)|
+| Samsung Galaxy S6 Edge+ SM-G928T (T-Mobile) | zenltetmo | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.zenltetmo.zip)|
+| LG G3 D852 (Canada) | d852 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d852.zip)|
+| LG Optimus D3Q D520 (T-Mobile) | d520 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.d520.zip)|
+| LG G4 H815 | h815 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.h815.zip)|
+| Samsung Galaxy Core Prime SM-S820L (Verizon) | coreprimeltetfnvzw | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.coreprimeltetfnvzw.zip)|
+| LG Leon H345 | h345 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.h345.zip)|
+| Sony Xperia C3 D2533 | wukongss | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.wukongss.zip)|
+| Samsung Galaxy Camera EK-GC120 (Verizon) | gd1ltevzw | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.gd1ltevzw.zip)|
+| Samsung Galaxy S 5 Mini SM-G800H | kmini3g | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.kmini3g.zip)|
+| LG G Pad 7.0 V410 | v410 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.v410.zip)|
+| Samsung Galaxy Note Edge SM-N915R4 | tblteusc | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.tblteusc.zip)|
+| Google Nexus 9 LTE | flounder_lte | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.flounder_lte.zip)|
+| LG G4 LS991 (Sprint) | ls991 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ls991.zip)|
+| Samsung Galaxy Note Pro 12.2 3G SM-P901 | v1a3g | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.v1a3g.zip)|
+| LG G Stylo MS631 (MetroPCS) | ms631 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ms631.zip)|
