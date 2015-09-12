@@ -884,3 +884,4 @@
 | LG G4 LS991 (Sprint) | ls991 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ls991.zip)|
 | Samsung Galaxy Note Pro 12.2 3G SM-P901 | v1a3g | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.v1a3g.zip)|
 | LG G Stylo MS631 (MetroPCS) | ms631 | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.ms631.zip)|
+| Samsung Galaxy Alpha SM-G850A (AT&T) | slteatt | [Download](https://raw.githubusercontent.com/ameer1234567890/OnlineNandroid/master/part_layouts/zip/part_detect_tool.slteatt.zip)|
